@@ -5,6 +5,8 @@ CSS and vanilla JavaScript. Five project chapters, hero video and a WebGL dither
 renderer are enhanced with locally vendored GSAP and Lenis. Contact links work
 independently of the optional animation bundle.
 
+[How I built the dithered portfolio hero](https://madebyjoe.co/projects/portfolio-dither/?utm_source=github&utm_medium=referral&utm_campaign=portfolio&utm_content=project_readme) explains how the renderer turns project footage into a moving dot pattern.
+
 ## Develop
 
 Requires Python 3.9+ and Node.js 22. No package install or frontend framework is
