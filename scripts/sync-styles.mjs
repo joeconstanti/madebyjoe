@@ -60,7 +60,7 @@ const secondaryHeader = header
   .replace('href="#top" aria-label="madebyjoe, back to top"', 'href="/" aria-label="madebyjoe, home"')
   .replaceAll('href="#', 'href="/#');
 const pages = [['index.html', file, original, html]];
-const projectPages = ['samsung-space-selfie', 'audi-red-blue'].map(slug => `projects/${slug}/index.html`);
+const projectPages = ['samsung-space-selfie', 'audi-red-blue', 'portfolio-dither'].map(slug => `projects/${slug}/index.html`);
 const resourceGuides = [
   'take-anything-apart', 'drive-any-town', 'muse-uk', 'edit-first', 'riemann-home', 'hydrogen-3d',
 ].map(slug => `resources/${slug}/index.html`);
