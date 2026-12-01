@@ -17,6 +17,7 @@ FILES = (
       for slug, files in (
           ('take-anything-apart', ('watch.html', 'camera.html', 'prompt-watch.txt',
                                    'prompt-camera.txt', 'prompt-template.txt')),
+          ('mmorpg-cost', ('opus-5.5/index.html', 'gpt-6.2-sol/index.html', 'prompt.txt')),
           ('drive-any-town', ('anyroad.html', 'prompt.txt')),
           ('tiny-heathrow', ('tiny-heathrow.zip', 'prompt.txt')),
           ('muse-uk', ('muse-uk-starter-sheet.html', 'muse-uk-starter-sheet.pdf', 'prompts.txt')),

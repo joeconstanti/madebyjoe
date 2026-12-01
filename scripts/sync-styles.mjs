@@ -62,6 +62,7 @@ const secondaryHeader = header
 const pages = [['index.html', file, original, html]];
 const projectPages = ['samsung-space-selfie', 'audi-red-blue', 'portfolio-dither'].map(slug => `projects/${slug}/index.html`);
 const resourceGuides = [
+  'mmorpg-cost',
   '1808-sketchbook', 'star-catch',
   'tiny-heathrow',
   'take-anything-apart', 'drive-any-town', 'muse-uk', 'edit-first', 'riemann-home', 'hydrogen-3d',
