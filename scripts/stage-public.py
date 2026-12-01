@@ -17,6 +17,7 @@ FILES = (
       for slug, files in (
           ('take-anything-apart', ('watch.html', 'camera.html', 'prompt-watch.txt',
                                    'prompt-camera.txt', 'prompt-template.txt')),
+          ('ffmpeg-speaker-crop', ('crop-path.json', 'run-recipe.txt')),
           ('drive-any-town', ('anyroad.html', 'prompt.txt')),
           ('muse-uk', ('muse-uk-starter-sheet.html', 'muse-uk-starter-sheet.pdf', 'prompts.txt')),
           ('edit-first', ('edit-first.zip', 'prompt.txt')),
