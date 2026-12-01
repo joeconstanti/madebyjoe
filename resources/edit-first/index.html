@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Edit first, film later | Made by Joe</title>
+  <link rel="canonical" href="https://madebyjoe.co/resources/edit-first/">
   <link rel="icon" href="/img/j.jpg">
   <link rel="stylesheet" href="/css/archive.css">
   <link rel="stylesheet" href="/css/site-chrome.css">
@@ -61,6 +62,7 @@
         <p>Extract the ZIP and open a terminal inside the extracted folder. Run this command with Python 3.9 or later.</p>
         <pre><code>python3 swap.py example/draft_edit.json example/draft_words.json example/new_words.json -o new_edit.json --words-out new_captions.json</code></pre>
         <p>Use <code>example/new_words_line_missing.json</code> in place of <code>example/new_words.json</code> to see how the program reports a missing line. For your own video, put <code>swap.py</code>, <code>script.txt</code> and a <code>clips</code> folder together, then use the prompt in Claude Code.</p>
+        <p>When the edit is ready for portrait video, <a href="../ffmpeg-speaker-crop/">use the timed FFmpeg speaker crop recipe</a>.</p>
         <p>Inspired by <a href="https://www.youtube.com/shorts/yg6KRjokjaE">Riley Brown’s editing workflow</a>.</p>
       </div>
     </div>

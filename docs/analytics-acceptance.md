@@ -96,3 +96,40 @@ processes or if the report is unavailable. Google's
 [Traffic acquisition guide](https://support.google.com/analytics/answer/12923437)
 and [data freshness guide](https://support.google.com/analytics/answer/11198161)
 describe the report and processing windows.
+
+## 5. Resource and workshop actions
+
+In the clean visitor session, download `crop-path.json` from the FFmpeg recipe,
+then open the Makersclub deck link. Expect one `resource_download` and one
+`workshop_material_click` respectively. Check `link_domain`, `link_url` and
+the page location. Check `contact_intent` for both clipboard success and the
+mail link fallback. Use DebugView for event details, then use the processed
+campaign report to confirm attribution. Count `contact_intent` as intent to
+enquire. A click does not show that the visitor sent an email.
+
+## 6. Release measurement
+
+- Use **Hostname exactly matches madebyjoe.co** in historical GA4 reports.
+  Compare equal complete periods and record tag coverage changes. Check the
+  staff exclusion with the tagged visitor control in section 3.
+- When publishing a video or post, link to its matching resource. For example,
+  use `https://madebyjoe.co/resources/ffmpeg-speaker-crop/?utm_source=youtube&utm_medium=referral&utm_campaign=ffmpeg-speaker-crop&utm_content=description`.
+  Use the same campaign name for the same resource and use the platform and
+  placement values to distinguish links. The browser demo links for review use
+  the same pattern:
+  - `https://madebyjoe.co/resources/mmorpg-cost/?utm_source=youtube&utm_medium=referral&utm_campaign=mmorpg-cost&utm_content=description`
+  - `https://madebyjoe.co/resources/star-catch/?utm_source=youtube&utm_medium=referral&utm_campaign=star-catch&utm_content=description`
+
+  Track users, engaged sessions and
+  downloads by landing page and campaign.
+- After release, check that the public sitemap returns XML and robots.txt
+  returns plain text. In Search Console, check the sitemap's last read and
+  inspect the Resources hub, Samsung case study, dither case study and FFmpeg
+  recipe. If an HTML challenge appears, compare the request with Cloudflare
+  Security Events for verified Google requests before changing a rule.
+  Request indexing for priority URLs after a successful live test.
+- In the first complete 28-day period after release, compare Google web and
+  image impressions and clicks by canonical page, plus GA4 tagged visits and
+  events. Recheck mobile homepage usability on a mid-range phone, including
+  Archive, Resources and Contact while the hero starts. Record the device,
+  connection and timings before making changes to the hero.

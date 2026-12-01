@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FFmpeg timed speaker crop | Made by Joe</title>
+  <title>Crop wide interviews to vertical with FFmpeg | Made by Joe</title>
   <meta name="description" content="Compare a fixed centre crop with a timed 9:16 crop. Download the crop-path JSON and run both versions with ffmpeg-skill.">
   <link rel="canonical" href="https://madebyjoe.co/resources/ffmpeg-speaker-crop/">
   <link rel="icon" href="/img/j.jpg">
@@ -50,8 +50,8 @@
   <main id="content" class="resource-layout">
     <nav class="resource-nav" aria-label="Resources"><a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg> Viewer resources</a></nav>
     <div class="resource-intro">
-      <h1 class="resource-title">FFmpeg timed <em>speaker crop</em></h1>
-      <p>Turn a wide shot into a portrait clip that cuts between two speakers. You set the cut times and crop positions in JSON.</p>
+      <h1 class="resource-title">Crop wide interviews to <em>vertical</em> with FFmpeg</h1>
+      <p>Use FFmpeg to turn a wide interview into a vertical clip that cuts between two speakers. You set the cut times and crop positions in JSON.</p>
     </div>
     <div class="resource-content">
       <h2>Files and source footage</h2>
@@ -63,6 +63,7 @@
       <section class="resource-notes" aria-labelledby="run-recipe">
         <h2 id="run-recipe">Run the comparison</h2>
         <p>Install Python 3, FFmpeg and FFprobe. Put the extracted <a href="https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.34.0">ffmpeg-skill v4.34.0</a> source in a folder called <code>ffmpeg-skill</code>. Save the 1920 × 1080 Pexels clip as <code>wide.mp4</code> next to that folder and <code>crop-path.json</code>. Open a terminal there.</p>
+        <p><strong>Input:</strong> A 1920 × 1080 clip with two speakers in the same shot. <strong>Output:</strong> A 576 × 1024 clip that follows the active speaker at the times you specify.</p>
         <p>Render the timed crop.</p>
         <pre><code>python3 ffmpeg-skill/scripts/fit.py wide.mp4 \
   --aspect 9:16 --fit crop --height 1024 \
@@ -73,6 +74,7 @@
   --aspect 9:16 --fit crop --height 1024 \
   --output fixed.mp4</code></pre>
         <p>Both outputs are 576 × 1024. In <code>timed.mp4</code>, the crop starts on the left, cuts right at 2.60 s and returns left at 4.80 s. Each point sets the crop’s top-left pixel position at time <code>t</code> in seconds. <code>step</code> holds that position until the next point.</p>
+        <p>For the edit that comes before the crop, see <a href="../edit-first/">how to retime cuts and captions to a new recording</a>.</p>
       </section>
     </div>
   </main>

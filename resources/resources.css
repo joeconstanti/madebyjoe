@@ -63,8 +63,7 @@
   font-size: clamp(1rem, 1.5vw, 1.25rem);
 }
 
-.resource-content,
-.resource-list--index {
+.resource-content {
   grid-column: 7 / -1;
 }
 
@@ -96,6 +95,11 @@
   font-size: clamp(1.05rem, 1.55vw, 1.4rem);
   line-height: 1.2;
   transition: color .2s var(--ease);
+}
+
+.resource-groups {
+  display: grid;
+  gap: clamp(2rem, 4vw, 3rem);
 }
 
 .resource-list--index a {
@@ -200,13 +204,11 @@
 @media (max-width: 760px) {
   .resource-layout > .resource-title,
   .resource-intro,
-  .resource-content,
-  .resource-list--index {
+  .resource-content {
     grid-column: 1 / -1;
   }
 
-  .resource-content,
-  .resource-list--index {
+  .resource-content {
     margin-top: 2.2rem;
   }
 }
@@ -222,4 +224,10 @@
 .project-story video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
 .project-story figcaption { margin-top: .5rem; color: var(--muted); }
 .project-story p + p { margin-top: 1rem; }
-.project-story p a { text-decoration: underline; }
+.project-story p a,
+.project-contact { text-decoration: underline; }
+
+.project-film { margin-bottom: 2rem; }
+.project-film summary { cursor: pointer; padding-block: .75rem; }
+.project-film summary:hover { color: var(--signal); }
+.project-film video { margin-top: .5rem; }
