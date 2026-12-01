@@ -17,16 +17,17 @@ FILES = (
       for slug, files in (
           ('take-anything-apart', ('watch.html', 'camera.html', 'prompt-watch.txt',
                                    'prompt-camera.txt', 'prompt-template.txt')),
-          ('ffmpeg-speaker-crop', ('crop-path.json', 'run-recipe.txt')),
           ('drive-any-town', ('anyroad.html', 'prompt.txt')),
           ('muse-uk', ('muse-uk-starter-sheet.html', 'muse-uk-starter-sheet.pdf', 'prompts.txt')),
           ('1808-sketchbook', ('sketchbook-clue-viewer.zip',)),
           ('edit-first', ('edit-first.zip', 'prompt.txt')),
           ('code-anime', ('claude-opus-5-5/scene.html', 'gpt-6-2-sol/scene.html', 'PROMPT.txt')),
           ('riemann-home', ('explainer/index.html', 'prompt.txt')),
+          ('star-catch', ('star-catch-starter-kit.zip',)),
           ('hydrogen-3d', ('opus/index.html', 'sol/index.html', 'prompt.txt')),
           ('pottery-council', ('pottery-council-kit.zip', 'pottery-studio-brief.md',
                               'council-result.md', 'worksheet.md', 'headline-test.csv')),
+          ('ffmpeg-speaker-crop', ('crop-path.json', 'run-recipe.txt')),
       )
       for name in ('index.html', *files)),
     f'{AUDIT}/sported.html',
