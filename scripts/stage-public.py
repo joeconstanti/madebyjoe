@@ -29,6 +29,7 @@ FILES = (
           ('hydrogen-3d', ('opus/index.html', 'sol/index.html', 'prompt.txt')),
           ('pottery-council', ('pottery-council-kit.zip', 'pottery-studio-brief.md',
                               'council-result.md', 'worksheet.md', 'headline-test.csv')),
+          ('ffmpeg-speaker-crop', ('crop-path.json', 'run-recipe.txt')),
       )
       for name in ('index.html', *files)),
     f'{AUDIT}/sported.html',

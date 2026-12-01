@@ -1,0 +1,29 @@
+FFmpeg timed speaker crop
+
+1. Install Python 3, FFmpeg and FFprobe. Put the extracted ffmpeg-skill
+   v4.34.0 source in a folder called ffmpeg-skill.
+   https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.34.0
+
+2. Download the 1920 x 1080 version of Two People Talking by Artem Podrez.
+   https://www.pexels.com/video/two-people-talking-6585542/
+   Save it as wide.mp4 next to the ffmpeg-skill folder and crop-path.json.
+   https://madebyjoe.co/resources/ffmpeg-speaker-crop/crop-path.json
+   Open a terminal in that directory.
+
+3. Render the timed crop.
+
+   python3 ffmpeg-skill/scripts/fit.py wide.mp4 \
+     --aspect 9:16 --fit crop --height 1024 \
+     --crop-path crop-path.json \
+     --crop-path-interp step --output timed.mp4
+
+4. Render the fixed centre crop from the same clip.
+
+   python3 ffmpeg-skill/scripts/fit.py wide.mp4 \
+     --aspect 9:16 --fit crop --height 1024 \
+     --output fixed.mp4
+
+Both outputs are 576 x 1024. Compare them at 2.60 and 4.80 seconds.
+The timed crop steps from left to right, then back to the left.
+Each JSON point sets the crop window's top-left pixel at time t in seconds.
+Step interpolation holds that position until the next point.

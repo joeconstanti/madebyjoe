@@ -67,6 +67,7 @@ const resourceGuides = [
   'tiny-heathrow',
   'take-anything-apart', 'drive-any-town', 'muse-uk', 'edit-first', 'riemann-home', 'hydrogen-3d',
   'pottery-council', 'code-anime',
+  'ffmpeg-speaker-crop',
 ].map(slug => `resources/${slug}/index.html`);
 for (const name of ['archive.html', 'makersclub.html', '404.html', 'resources/index.html', ...resourceGuides, ...projectPages]) {
   const path = new URL(name, root);
