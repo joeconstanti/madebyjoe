@@ -125,7 +125,7 @@ def validate(root=ROOT):
             check_local_path(root, target, page.errors, f'Missing CSS asset: {reference}')
     tree = ET.parse(sources['sitemap.xml'])
     locations = [node.text for node in tree.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-    directories = ('resources/', 'resources/take-anything-apart/',
+    directories = ('resources/', 'resources/take-anything-apart/', 'resources/code-anime/',
                    'projects/samsung-space-selfie/', 'projects/audi-red-blue/',
                    'projects/portfolio-dither/')
     if locations != [CANONICAL, MAKERSCLUB_CANONICAL, CANONICAL + 'archive',

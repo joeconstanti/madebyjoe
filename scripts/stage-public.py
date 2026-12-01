@@ -20,6 +20,7 @@ FILES = (
           ('drive-any-town', ('anyroad.html', 'prompt.txt')),
           ('muse-uk', ('muse-uk-starter-sheet.html', 'muse-uk-starter-sheet.pdf', 'prompts.txt')),
           ('edit-first', ('edit-first.zip', 'prompt.txt')),
+          ('code-anime', ('claude-opus-5-5/scene.html', 'gpt-6-2-sol/scene.html', 'PROMPT.txt')),
           ('riemann-home', ('explainer/index.html', 'prompt.txt')),
           ('hydrogen-3d', ('opus/index.html', 'sol/index.html', 'prompt.txt')),
       )

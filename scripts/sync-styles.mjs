@@ -62,7 +62,7 @@ const secondaryHeader = header
 const pages = [['index.html', file, original, html]];
 const projectPages = ['samsung-space-selfie', 'audi-red-blue', 'portfolio-dither'].map(slug => `projects/${slug}/index.html`);
 const resourceGuides = [
-  'take-anything-apart', 'drive-any-town', 'muse-uk', 'edit-first', 'riemann-home', 'hydrogen-3d',
+  'take-anything-apart', 'drive-any-town', 'muse-uk', 'edit-first', 'code-anime', 'riemann-home', 'hydrogen-3d',
 ].map(slug => `resources/${slug}/index.html`);
 for (const name of ['archive.html', 'makersclub.html', '404.html', 'resources/index.html', ...resourceGuides, ...projectPages]) {
   const path = new URL(name, root);
