@@ -127,6 +127,7 @@ def validate(root=ROOT):
     locations = [node.text for node in tree.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
     directories = ('resources/', 'resources/code-anime/',
                    'resources/take-anything-apart/', 'resources/pottery-council/',
+                   'resources/star-catch/',
                    'projects/samsung-space-selfie/', 'projects/audi-red-blue/',
                    'projects/portfolio-dither/', 'resources/1808-sketchbook/')
     if locations != [CANONICAL, MAKERSCLUB_CANONICAL, CANONICAL + 'archive',

@@ -23,6 +23,7 @@ FILES = (
           ('edit-first', ('edit-first.zip', 'prompt.txt')),
           ('code-anime', ('claude-opus-5-5/scene.html', 'gpt-6-2-sol/scene.html', 'PROMPT.txt')),
           ('riemann-home', ('explainer/index.html', 'prompt.txt')),
+          ('star-catch', ('star-catch-starter-kit.zip',)),
           ('hydrogen-3d', ('opus/index.html', 'sol/index.html', 'prompt.txt')),
           ('pottery-council', ('pottery-council-kit.zip', 'pottery-studio-brief.md',
                               'council-result.md', 'worksheet.md', 'headline-test.csv')),
