@@ -63,6 +63,7 @@ const pages = [['index.html', file, original, html]];
 const projectPages = ['samsung-space-selfie', 'audi-red-blue', 'portfolio-dither'].map(slug => `projects/${slug}/index.html`);
 const resourceGuides = [
   '1808-sketchbook', 'star-catch',
+  'tiny-heathrow',
   'take-anything-apart', 'drive-any-town', 'muse-uk', 'edit-first', 'riemann-home', 'hydrogen-3d',
   'pottery-council', 'code-anime',
   'ffmpeg-speaker-crop',

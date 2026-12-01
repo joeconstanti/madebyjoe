@@ -126,6 +126,7 @@ def validate(root=ROOT):
     tree = ET.parse(sources['sitemap.xml'])
     locations = [node.text for node in tree.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
     directories = ('resources/', 'resources/code-anime/',
+                   'resources/tiny-heathrow/',
                    'resources/take-anything-apart/', 'resources/pottery-council/',
                    'resources/star-catch/',
                    'resources/ffmpeg-speaker-crop/',

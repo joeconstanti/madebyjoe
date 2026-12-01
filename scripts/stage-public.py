@@ -18,6 +18,7 @@ FILES = (
           ('take-anything-apart', ('watch.html', 'camera.html', 'prompt-watch.txt',
                                    'prompt-camera.txt', 'prompt-template.txt')),
           ('drive-any-town', ('anyroad.html', 'prompt.txt')),
+          ('tiny-heathrow', ('tiny-heathrow.zip', 'prompt.txt')),
           ('muse-uk', ('muse-uk-starter-sheet.html', 'muse-uk-starter-sheet.pdf', 'prompts.txt')),
           ('1808-sketchbook', ('sketchbook-clue-viewer.zip',)),
           ('edit-first', ('edit-first.zip', 'prompt.txt')),
