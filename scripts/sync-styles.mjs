@@ -64,6 +64,7 @@ const projectPages = ['samsung-space-selfie', 'audi-red-blue', 'portfolio-dither
 const resourceGuides = [
   '1808-sketchbook',
   'take-anything-apart', 'drive-any-town', 'muse-uk', 'edit-first', 'riemann-home', 'hydrogen-3d',
+  'star-catch',
   'pottery-council',
 ].map(slug => `resources/${slug}/index.html`);
 for (const name of ['archive.html', 'makersclub.html', '404.html', 'resources/index.html', ...resourceGuides, ...projectPages]) {
