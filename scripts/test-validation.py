@@ -196,6 +196,7 @@ class ValidationTests(unittest.TestCase):
     def test_staging_excludes_private_files_and_rejects_checkout(self):
         (self.root / 'PRIVATE.md').write_text('Do not publish')
         (self.root / 'resources/hydrogen-3d/private.html').write_text('Do not publish')
+        (self.root / 'resources/1808-sketchbook/source-notes.txt').write_text('Do not publish')
         audits = self.root / 'clients/audits'
         (audits / 'private.html').write_text('Do not publish')
         (audits / 'sported-assets/local/raw.json').write_text('Do not publish')
@@ -209,6 +210,8 @@ class ValidationTests(unittest.TestCase):
                           'css', 'fonts', 'img', 'js', 'media', 'clients', 'resources', 'projects'})
         self.assertTrue((destination / 'resources/hydrogen-3d/sol/index.html').is_file())
         self.assertFalse((destination / 'resources/hydrogen-3d/private.html').exists())
+        sketchbook = destination / 'resources/1808-sketchbook'
+        self.assertEqual({p.name for p in sketchbook.iterdir()}, {'index.html', 'sketchbook-clue-viewer.zip'})
         expected = {'audits/sported.html', 'audits/sported-assets/sported-live-homepage-hero.png',
                     'audits/sported-assets/sported-logo.png'}
         expected.update(f'audits/sported-assets/{environment}/{page}-{device}.json'
