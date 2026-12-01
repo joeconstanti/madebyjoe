@@ -125,16 +125,22 @@ def validate(root=ROOT):
             check_local_path(root, target, page.errors, f'Missing CSS asset: {reference}')
     tree = ET.parse(sources['sitemap.xml'])
     locations = [node.text for node in tree.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-    directories = ('resources/', 'resources/code-anime/',
-                   'resources/tiny-heathrow/',
-                   'resources/take-anything-apart/', 'resources/pottery-council/',
-                   'resources/star-catch/',
-                   'resources/ffmpeg-speaker-crop/',
-                   'projects/samsung-space-selfie/', 'projects/audi-red-blue/',
-                   'projects/portfolio-dither/', 'resources/1808-sketchbook/')
-    if locations != [CANONICAL, MAKERSCLUB_CANONICAL, CANONICAL + 'archive',
-                     *(CANONICAL + route for route in directories)]:
-        page.errors.append('Unexpected canonical sitemap URLs')
+    hub = Page()
+    hub_path = check_local_path(root, root / 'resources/index.html', page.errors,
+                                'Missing resource hub: /resources/')
+    if hub_path:
+        hub.feed(hub_path.read_text(encoding='utf-8'))
+    # Each relative directory link in the hub points to a public resource landing page.
+    resource_routes = {
+        'resources/' + reference for reference, is_asset in hub.references
+        if not is_asset and re.fullmatch(r'[a-z0-9-]+/', reference)
+    }
+    directories = {'resources/', 'projects/samsung-space-selfie/',
+                   'projects/audi-red-blue/', 'projects/portfolio-dither/'} | resource_routes
+    expected = {CANONICAL, MAKERSCLUB_CANONICAL, CANONICAL + 'archive',
+                *(CANONICAL + route for route in directories)}
+    if set(locations) != expected or len(locations) != len(expected):
+        page.errors.append('Sitemap must list each canonical page and resource hub landing page once')
     if page.canonicals != [CANONICAL]:
         page.errors.append('Expected exactly one homepage canonical matching the sitemap URL in the head')
     makersclub = Page()
@@ -157,7 +163,7 @@ def validate(root=ROOT):
         elif url.fragment and unquote(url.fragment) not in archive.ids:
             archive.errors.append(f'Missing archive fragment: {reference}')
     page.errors.extend(archive.errors)
-    for route in directories:
+    for route in sorted(directories):
         target = check_local_path(root, root / route / 'index.html', page.errors,
                                   f'Missing sitemap page: /{route}')
         if not target:

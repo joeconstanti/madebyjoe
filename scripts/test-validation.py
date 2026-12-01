@@ -33,6 +33,15 @@ class ValidationTests(unittest.TestCase):
             result = self.run_script(*args)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_resource_hub_link_requires_matching_sitemap_entry(self):
+        sitemap = self.root / 'sitemap.xml'
+        sitemap.write_text(sitemap.read_text().replace(
+            '  <url><loc>https://madebyjoe.co/resources/mmorpg-cost/</loc></url>\n', ''))
+        result = self.run_script('python3', 'scripts/validate-site.py')
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('Sitemap must list each canonical page and resource hub landing page once',
+                      result.stderr)
+
     def test_validator_reads_staged_files_instead_of_checkout(self):
         destination = Path(self.temp.name) / 'public'
         result = self.run_script('python3', 'scripts/stage-public.py', str(destination))
