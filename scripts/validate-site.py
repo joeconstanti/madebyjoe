@@ -126,6 +126,7 @@ def validate(root=ROOT):
     tree = ET.parse(sources['sitemap.xml'])
     locations = [node.text for node in tree.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
     directories = ('resources/', 'resources/take-anything-apart/', 'resources/pottery-council/',
+                   'resources/tiny-heathrow/',
                    'projects/samsung-space-selfie/', 'projects/audi-red-blue/',
                    'projects/portfolio-dither/')
     if locations != [CANONICAL, MAKERSCLUB_CANONICAL, CANONICAL + 'archive',
