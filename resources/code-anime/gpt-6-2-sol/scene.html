@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Train</title>
+<style>
+html,body{margin:0;height:100%;background:#131321}
+body{display:grid;place-items:center}
+canvas{display:block;width:min(100vw,100vh);height:auto}
+</style>
+</head>
+<body>
+<canvas width="1080" height="1080" role="img" aria-label="A red fox watches a train cross a valley as sunset gives way to a starry night."></canvas>
+<script>
+'use strict';
+const size = 1080;
+const screen = document.querySelector('canvas').getContext('2d', {alpha:false});
+let ctx = screen;
+let seed = 2873;
+const random = () => ((seed = (Math.imul(seed,1664525)+1013904223) >>> 0) / 4294967296);
+const range = (a,b) => a+(b-a)*random();
+const pick = values => values[Math.floor(random()*values.length)];
+const tau = Math.PI*2;
+const clamp = x => Math.max(0,Math.min(1,x));
+function ease(a,b,x) {
+  x = clamp((x-a)/(b-a));
+  return x*x*(3-2*x);
+}
+function layer(paint) {
+  const previous = ctx;
+  const surface = new OffscreenCanvas(size,size);
+  ctx = surface.getContext('2d');
+  paint();
+  ctx = previous;
+  return surface;
+}
+function shape(color, path) {
+  ctx.fillStyle = color;
+  ctx.fill(new Path2D(path));
+}
+function line(color,width,path) {
+  ctx.strokeStyle = color;
+  ctx.lineWidth = width;
+  ctx.lineCap = 'round';
+  ctx.stroke(new Path2D(path));
+}
+function oval(x,y,rx,ry,color,angle=0) {
+  ctx.beginPath();
+  ctx.ellipse(x,y,rx,ry,angle,0,tau);
+  ctx.fillStyle = color;
+  ctx.fill();
+}
+function gradient(y0,y1,stops) {
+  const g = ctx.createLinearGradient(0,y0,0,y1);
+  stops.forEach(([at,color]) => g.addColorStop(at,color));
+  return g;
+}
+function glow(x,y,r,inner,outer='transparent', squash=1) {
+  ctx.save();
+  ctx.translate(x,y);
+  ctx.scale(1,squash);
+  const g = ctx.createRadialGradient(0,0,0,0,0,r);
+  g.addColorStop(0,inner);
+  g.addColorStop(1,outer);
+  oval(0,0,r,r,g);
+  ctx.restore();
+}
+const skyColors = [
+  [0,[63,55,100],[12,17,42]],
+  [.29,[141,91,131],[29,30,63]],
+  [.52,[230,141,141],[61,48,83]],
+  [.69,[255,194,138],[111,69,98]],
+  [.87,[255,222,163],[141,87,105]],
+  [1,[247,164,122],[89,58,88]]
+];
+const sunsetClouds = layer(() => {
+  const bands = [
+    [-130,166,578,44], [317,226,525,29], [795,120,350,20],
+    [610,337,528,42], [-112,350,424,25], [76,455,496,14],
+    [655,472,460,12], [245,520,300,8]
+  ];
+  for (const [x,y,w,h] of bands) {
+    for (let i=0;i<230;i++) {
+      const u = random();
+      const taper = Math.sin(Math.PI*u)**.65;
+      const yy = y + Math.sin(u*7)*h*.25 + (random()-.5)*h*taper;
+      const rx = range(5,55)*(.4+taper);
+      oval(x+u*w,yy,rx,range(.5,5)*(.35+taper),
+        pick(['#78496b24','#98577232','#cb7a813b','#ef9a9137','#ffceab45']),-.041);
+    }
+    for (let i=0;i<105;i++) {
+      const u = random();
+      const xx = x+w*u;
+      const yy = y+Math.sin(u*7)*h*.25+h*range(.14,.54)*Math.sin(u*Math.PI);
+      line(pick(['#ffd9ae60','#ffc2a943','#ffe6bb46']),range(.4,2),`M ${xx} ${yy} q 10 1 ${range(14,63)} -2`);
+    }
+  }
+});
+const stars = Array.from({length:165},()=>[range(16,1064),range(15,492),range(.42,1.65),random(),range(0,tau)]);
+const windows = [];
+const landscape = layer(() => {
+  const ridges = [
+    ['M0 536 Q65 501 128 500 Q203 440 252 444 Q294 427 330 459 Q393 467 453 507 Q495 498 523 525 Q577 501 625 505 Q676 464 726 460 Q771 415 829 430 Q863 415 898 449 Q939 466 965 500 Q1021 491 1080 513','#ac7890','#d29798'],
+    ['M0 521 Q58 525 119 482 Q167 447 221 479 Q266 488 311 522 Q367 548 405 542 Q469 531 536 576 Q593 558 649 541 Q702 499 757 521 Q803 505 869 541 Q963 442 1011 479 Q1045 481 1080 470','#8f6b87','#b1808d'],
+    ['M0 543 Q84 505 146 535 Q191 539 248 578 Q332 568 396 607 Q483 615 555 592 Q650 554 714 569 Q778 535 835 547 Q937 518 1000 548 Q1030 530 1080 528','#6c637c','#927989'],
+    ['M0 579 Q111 528 178 589 Q264 598 314 630 Q369 650 469 641 Q554 631 638 621 Q706 589 761 595 Q822 567 875 589 Q984 570 1080 580','#4c586a','#7d7480'],
+    ['M0 632 Q109 579 196 630 Q259 658 330 677 Q437 688 511 671 Q617 653 699 658 Q789 621 861 641 Q937 594 1080 620','#414f59','#6a6f73']
+  ];
+  for (const [ridge,a,b] of ridges) {
+    const path = new Path2D(ridge+' L1080 1080 H0 Z');
+    ctx.fillStyle = gradient(450,830,[[0,a],[.55,b],[1,'#364548']]);
+    ctx.fill(path);
+    ctx.save();
+    ctx.clip(path);
+    for (let i=0;i<1300;i++) {
+      const x=range(0,1080), y=range(443,811);
+      oval(x,y,range(1,38),range(.28,2.3),pick(['#eee0c410','#3c344416','#ffcbaf12','#45445912']),range(-.22,.12));
+    }
+    ctx.restore();
+  }
+  shape(gradient(630,906,[[0,'#977f86'],[.48,'#bd9796'],[1,'#6e737e']]),
+    'M 601 639 C 470 672 714 676 678 705 C 643 738 398 733 403 787 C 408 832 657 813 802 977 L 998 975 C 865 836 535 814 518 781 C 495 747 694 749 716 709 C 735 676 525 671 618 641 Z');
+  for (let i=0;i<5100;i++) {
+    const x=range(0,1080),y=range(598,868);
+    const bank = 635+27*Math.sin(x*.005);
+    if (y<bank || (x>417 && x<710 && random()<.37)) continue;
+    oval(x,y,range(.5,8),range(.4,1.5),pick(['#a39a792d','#222e3643','#c8a6852a','#a6a08f30']),-.17);
+  }
+  line('#b69b803f',3,'M1080 675 Q942 671 822 701 T647 765 Q606 781 625 807');
+  line('#ccb08c4a',2,'M1080 714 Q925 736 821 734 T698 788');
+  for (let i=0;i<84;i++) {
+    const x=range(726,1055), y=range(654,777);
+    const band = 688 + (x-726)*.14 + 12*Math.sin(x*.024);
+    if (Math.abs(y-band)>range(10,44)) continue;
+    const s=range(.43,1.07);
+    ctx.save();
+    ctx.translate(x,y);
+    ctx.scale(s,s);
+    shape(pick(['#c0957c','#a98278','#baa090','#8c7473']), 'M0 0 H17 V10 H0Z');
+    shape('#645364','M-2 0 L5 -7 H15 L20 0Z');
+    shape('#72606a','M17 0 L20 -1 V7 L17 10Z');
+    for (const wx of [3,11]) {
+      ctx.fillStyle='#635362';
+      ctx.fillRect(wx,3,3.3,3.6);
+      windows.push([x+wx*s,y+3*s,s,range(.23,.85)]);
+    }
+    ctx.restore();
+  }
+  shape('#b39b87','M887 709 V692 H901 V707 Z M891 695 V676 H897 V695 Z');
+  shape('#594e61','M889 679 L894 666 L899 679Z M884 694 L892 686 L904 693Z');
+  windows.push([893,681,.85,.63]);
+  // The viaduct follows the grade above the river.
+  const bridge = new Path2D('M213 759 L1080 607 L1080 621 L215 774 Z');
+  for(let x=244;x<1100;x+=67) {
+    const y=797-(x-244)*.176;
+    bridge.addPath(new Path2D(`M${x-7} ${y+34} L${x-3} ${y-14} Q${x} ${y-40} ${x+33} ${y-47} Q${x+62} ${y-51} ${x+66} ${y-24} L${x+70} ${y+19} L${x+57} ${y+20} L${x+56} ${y-22} Q${x+53} ${y-41} ${x+33} ${y-38} Q${x+10} ${y-34} ${x+9} ${y-12} L${x+7} ${y+33}Z`));
+  }
+  ctx.fillStyle = gradient(605,831,[[0,'#8e7d7c'],[.54,'#777076'],[1,'#434a56']]);
+  ctx.fill(bridge);
+  line('#d3a98c',2,'M213 759 L1080 607');
+  line('#444653',3,'M213 763 L1080 611');
+});
+const valleyTint = layer(() => {
+  ctx.drawImage(landscape,0,0);
+  ctx.globalCompositeOperation='source-in';
+  ctx.fillStyle='#101a36';
+  ctx.fillRect(0,0,size,size);
+});
+const hillEdge = 'M0 806 C118 799 170 770 267 782 C402 792 431 857 567 891 C760 940 895 957 1080 932';
+const hill = layer(() => {
+  shape(gradient(775,1080,[[0,'#666448'],[.16,'#3e4b3c'],[.55,'#273b38'],[1,'#15252e']]),hillEdge+' V1080 H0Z');
+  line('#d2a66d',1.6,hillEdge);
+  const edge = new Path2D(hillEdge+' V1080 H0Z');
+  ctx.save();
+  ctx.clip(edge);
+  for(let i=0;i<8400;i++){
+    const x=range(0,1080), y=range(773,1080);
+    const s=range(.35,1.65)*(1+(y-775)/230);
+    const drift=range(-7,7);
+    line(pick(['#b0a36a33','#d2a26e36','#83906450','#111e284a','#47706555','#e7bb8038']),range(.5,1.4),
+      `M${x} ${y} q${drift*.3} ${-s*3} ${drift} ${-s*6}`);
+  }
+  ctx.restore();
+  for(let i=0;i<500;i++){
+    const x=range(0,1080);
+    // Sample the upper contour of the hill.
+    let lo=760,hi=1000;
+    for(let j=0;j<9;j++){
+      const mid=(lo+hi)/2;
+      if(ctx.isPointInPath(edge,x,mid)) hi=mid;
+      else lo=mid;
+    }
+    const y=hi+range(0,9);
+    line(pick(['#ab925e','#87794f','#d0a06d','#615e44']),range(.4,1.3),
+      `M${x} ${y} q0 -4 ${range(-5,6)} ${range(-13,-4)}`);
+  }
+});
+const stalks = Array.from({length:168},()=>{
+  const x=range(-24,1100);
+  return [x,range(980,1110),range(23,119),range(-28,24),range(0,tau),random()];
+});
+const grain = layer(()=>{
+  const pixels=ctx.createImageData(size,size);
+  for(let i=0;i<pixels.data.length;i+=4){
+    const v=random()<.5?20:255;
+    pixels.data[i]=v;
+    pixels.data[i+1]=v;
+    pixels.data[i+2]=v;
+    pixels.data[i+3]=range(0,20);
+  }
+  ctx.putImageData(pixels,0,0);
+});
+function fox(t) {
+  ctx.save();
+  ctx.translate(284,789);
+  oval(-24,7,107,12,'#1f292b70');
+  const sway=Math.sin(t*tau/5)*2;
+  const body = gradient(-116,5,[[0,'#e88c45'],[.39,'#b45130'],[1,'#733b37']]);
+  shape(body,'M-45 -58 C-57 -30 -62 -4 -46 3 Q-3 11 23 1 C34 -10 29 -23 17 -36 L15 -88 Q7 -107 -14 -109 C-31 -99 -27 -81 -45 -58Z');
+  shape('#edac77','M7 -99 C5 -87 7 -69 3 -57 Q12 -58 12 -50 Q23 -65 20 -93Z');
+  shape('#59353a','M12 -56 Q21 -48 20 -12 Q29 -10 30 -5 Q23 0 12 -3 L6 -20Z');
+  shape('#db864d','M-44 -54 Q-29 -66 -27 -84 Q-23 -68 -31 -54 Q-17 -56 -12 -65 Q-18 -48 -43 -36Z');
+  ctx.save();
+  ctx.rotate(sway*.009);
+  shape(gradient(-35,20,[[0,'#e58749'],[.44,'#b35331'],[1,'#813e39']]),
+    'M-20 -7 C-46 21 -109 30 -135 5 C-145 -6 -141 -23 -127 -37 C-126 -17 -84 -13 -69 -21 C-50 -31 -24 -31 -20 -7Z');
+  shape('#f2c598','M-127 -37 C-126 -22 -101 -16 -87 -17 L-97 -11 L-88 -8 L-100 -4 L-93 1 L-104 5 L-99 10 L-114 17 Q-129 14 -135 5 C-145 -6 -141 -23 -127 -37Z');
+  line('#f5b374',1.7,'M-127 -36 C-123 -21 -91 -14 -76 -19 Q-51 -29 -40 -25');
+  line('#9d493654',1.7,'M-131 5 Q-102 20 -68 10 M-79 -8 Q-60 -11 -51 -15');
+  ctx.restore();
+  ctx.translate(0,sway*.4);
+  shape('#a95038','M0 -123 Q6 -143 21 -156 L21 -117 Z');
+  shape('#edb38a','M10 -124 L18 -146 L18 -120 Z');
+  shape(gradient(-161,-94,[[0,'#f6ae62'],[.58,'#d66d39'],[1,'#a54a34']]),
+    'M-24 -121 Q-31 -144 -20 -163 Q-6 -155 2 -132 C16 -132 18 -122 22 -119 Q29 -116 45 -115 L49 -109 Q44 -101 30 -99 L16 -94 L4 -98 L-4 -91 C-23 -98 -30 -108 -24 -121Z');
+  shape('#9d493d','M-23 -127 Q-26 -143 -19 -155 Q-10 -149 -5 -133 L-13 -136Z');
+  shape('#efb089','M-22 -144 Q-19 -143 -12 -136 L-8 -133 L-16 -132Z');
+  shape('#f5ca9e','M3 -115 Q15 -109 22 -111 Q30 -113 48 -112 L47 -107 Q40 -101 29 -99 L16 -94 L9 -98 L2 -96 L-3 -103Z');
+  shape('#442832','M43 -116 Q50 -117 50 -111 Q49 -109 45 -109Z');
+  const blink = Math.abs((t+1)%6-3)<.09;
+  line('#542e33',2,blink?'M13 -118 L19 -118':'M12 -120 Q16 -123 19 -119');
+  if(!blink) oval(17,-119,1.5,1.65,'#362731');
+  line('#ffc080',1.4,'M-23 -121 Q-29 -144 -20 -162 M2 -132 Q11 -131 15 -126');
+  line('#e4844e',1.8,'M-33 -71 Q-39 -57 -44 -49');
+  ctx.restore();
+}
+function train(t,night) {
+  const x = 25+1285*ease(0,1,(t-2.6)/12.5);
+  const y = 759-(x-213)*.1753;
+  if(x<210 || x>1250) return;
+  ctx.save();
+  ctx.translate(x,y);
+  ctx.rotate(-.1735);
+  if(night>.01) glow(25,-6,75,`rgba(255,197,120,${night*.32})`,'transparent',.19);
+  for(let j=3;j>=0;j--){
+    const bx=-42*j;
+    shape(j===0?'#493b47':'#574652',`M${bx-33} -3 V-13 Q${bx-33} -17 ${bx-28} -17 H${bx-1} Q${bx+4} -17 ${bx+4} -12 L${bx+4} -3Z`);
+    line('#a0847e',1.2,`M${bx-28} -17 H${bx-1}`);
+    for(let k=0;k<4;k++){
+      ctx.fillStyle=night>.23?'#ffcc83':'#eab991';
+      ctx.globalAlpha=.66+night*.34;
+      ctx.fillRect(bx-28+k*7,-12,4,4);
+    }
+    ctx.globalAlpha=1;
+    oval(bx-26,-2,2.7,2.7,'#332932');
+    oval(bx-4,-2,2.7,2.7,'#332932');
+  }
+  oval(4,-9,2,1.5,'#ffdf9b');
+  ctx.restore();
+}
+function frame(ms) {
+  const t=((ms-start)/1000)%20;
+  const night=ease(3,14,t);
+  const dawn=ease(17.8,20,t);
+  const dim=night*(1-dawn);
+  const sky=gradient(0,760,skyColors.map(([at,a,b])=>[at,`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*dim)).join(',')})`]));
+  ctx.fillStyle=sky;
+  ctx.fillRect(0,0,size,size);
+  const sunY=455+107*dim;
+  ctx.globalAlpha=1-dim;
+  glow(578,sunY,304,'#ffe5b0bd','transparent',.63);
+  glow(578,sunY,89,'#fff3c6ab');
+  oval(578,sunY,49,49,'#fff0c5');
+  ctx.globalAlpha=1;
+  for(const [x,y,r,threshold,phase] of stars){
+    const a=ease(threshold*.69,.96,dim)*(.71+.25*Math.sin(t*2+phase));
+    if(a<.02) continue;
+    oval(x,y,r,r,`rgba(255,230,202,${a})`);
+    if(r>1.56) {
+      line(`rgba(255,226,198,${a*.44})`,.75,`M${x-4} ${y} h8 M${x} ${y-5} v10`);
+    }
+  }
+  ctx.globalAlpha=1-dim*.75;
+  ctx.drawImage(sunsetClouds,0,0);
+  ctx.globalAlpha=1;
+  ctx.drawImage(landscape,0,0);
+  ctx.globalAlpha=dim*.54;
+  ctx.drawImage(valleyTint,0,0);
+  ctx.globalAlpha=1;
+  for(const [x,y,s,delay] of windows){
+    const a=ease(delay,delay+.16,dim);
+    if(a<=0) continue;
+    glow(x+1.5*s,y+1.5*s,9*s,`rgba(255,165,89,${a*.65})`);
+    ctx.fillStyle=`rgba(255,204,123,${a})`;
+    ctx.fillRect(x,y,3.3*s,3.6*s);
+  }
+  train(t,dim);
+  ctx.drawImage(hill,0,0);
+  ctx.filter=`brightness(${1-dim*.29}) saturate(${1-dim*.22})`;
+  fox(t);
+  ctx.filter='none';
+  ctx.fillStyle=`rgba(16,24,52,${dim*.34})`;
+  ctx.fill(new Path2D(hillEdge+' V1080 H0Z'));
+  for(const [x,y,h,lean,phase,flower] of stalks){
+    const dx=lean+7*Math.sin(t*tau/5+phase);
+    const tip=x+dx;
+    line(flower>.86?'#716853':'#243638',1.6,`M${x} ${y} Q${x+dx*.08} ${y-h*.54} ${tip} ${y-h}`);
+    if(flower>.86){
+      for(let i=0;i<3;i++) oval(tip+(i-1)*3,y-h+i%2*2,2.5,1.6,dim>.5?'#988180':'#d3a18a',-.35);
+    }
+  }
+  ctx.globalAlpha=.55;
+  ctx.drawImage(grain,0,0);
+  ctx.globalAlpha=1;
+  requestAnimationFrame(frame);
+}
+const start=performance.now();
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
