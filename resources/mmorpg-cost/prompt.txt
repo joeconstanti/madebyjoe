@@ -1,0 +1,12 @@
+Build a small browser MMO-style 3D world slice as ONE self-contained file, index.html, in this folder. Use Three.js from https://cdn.jsdelivr.net/npm/three@0.160.0/ (import map). No other files, no build step, no external models or textures: make everything from code.
+
+It must have:
+- a third-person hero you move with WASD (camera follows; drag the mouse to orbit)
+- a small hilly island with trees, rocks, water around it and a sky
+- a little village of at least 5 houses
+- 3 other "players" with floating name tags who wander around
+- a wolf enemy with a health bar; press Space near it to attack, show damage numbers, it fights back
+- a quest tracker in the corner ("Defeat the wolf") that updates when you win
+- a minimap
+If the page is opened with ?demo in the URL, the hero walks around the village on its own, then finds the wolf and fights it, so it can be recorded hands-free.
+Make it look as good as you can. When index.html is done, stop.

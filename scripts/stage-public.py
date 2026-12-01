@@ -22,6 +22,7 @@ FILES = (
           ('edit-first', ('edit-first.zip', 'prompt.txt')),
           ('riemann-home', ('explainer/index.html', 'prompt.txt')),
           ('hydrogen-3d', ('opus/index.html', 'sol/index.html', 'prompt.txt')),
+          ('mmorpg-cost', ('opus-5.5/index.html', 'gpt-6.2-sol/index.html', 'prompt.txt')),
       )
       for name in ('index.html', *files)),
     f'{AUDIT}/sported.html',
