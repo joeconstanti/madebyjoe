@@ -21,6 +21,7 @@ FILES = (
           ('muse-uk', ('muse-uk-starter-sheet.html', 'muse-uk-starter-sheet.pdf', 'prompts.txt')),
           ('1808-sketchbook', ('sketchbook-clue-viewer.zip',)),
           ('edit-first', ('edit-first.zip', 'prompt.txt')),
+          ('code-anime', ('claude-opus-5-5/scene.html', 'gpt-6-2-sol/scene.html', 'PROMPT.txt')),
           ('riemann-home', ('explainer/index.html', 'prompt.txt')),
           ('hydrogen-3d', ('opus/index.html', 'sol/index.html', 'prompt.txt')),
           ('pottery-council', ('pottery-council-kit.zip', 'pottery-studio-brief.md',
