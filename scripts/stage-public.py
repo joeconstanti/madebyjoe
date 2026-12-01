@@ -20,6 +20,7 @@ FILES = (
           ('ffmpeg-speaker-crop', ('crop-path.json', 'run-recipe.txt')),
           ('drive-any-town', ('anyroad.html', 'prompt.txt')),
           ('muse-uk', ('muse-uk-starter-sheet.html', 'muse-uk-starter-sheet.pdf', 'prompts.txt')),
+          ('1808-sketchbook', ('sketchbook-clue-viewer.zip',)),
           ('edit-first', ('edit-first.zip', 'prompt.txt')),
           ('riemann-home', ('explainer/index.html', 'prompt.txt')),
           ('hydrogen-3d', ('opus/index.html', 'sol/index.html', 'prompt.txt')),

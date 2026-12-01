@@ -162,6 +162,41 @@
   font-size: .85em;
 }
 
+.resource-clues details {
+  border-block-start: 1px solid var(--line);
+}
+
+.resource-clues summary {
+  padding: .8rem .15rem;
+  min-height: 48px;
+  font-size: clamp(1.05rem, 1.55vw, 1.4rem);
+  cursor: pointer;
+}
+
+.resource-clues summary::marker,
+.resource-clues summary:hover,
+.resource-clues a:hover {
+  color: var(--signal);
+}
+
+.resource-clues details > div {
+  display: grid;
+  gap: .75rem;
+  max-width: 60ch;
+  padding: 0 .15rem 1.15rem;
+  color: var(--muted);
+}
+
+.resource-clues a {
+  color: var(--paper);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.resource-download {
+  margin-top: clamp(1.6rem, 3vw, 2.6rem);
+}
+
 @media (max-width: 760px) {
   .resource-layout > .resource-title,
   .resource-intro,
