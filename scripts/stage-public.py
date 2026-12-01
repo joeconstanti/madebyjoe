@@ -22,6 +22,8 @@ FILES = (
           ('edit-first', ('edit-first.zip', 'prompt.txt')),
           ('riemann-home', ('explainer/index.html', 'prompt.txt')),
           ('hydrogen-3d', ('opus/index.html', 'sol/index.html', 'prompt.txt')),
+          ('pottery-council', ('pottery-council-kit.zip', 'pottery-studio-brief.md',
+                              'council-result.md', 'worksheet.md', 'headline-test.csv')),
       )
       for name in ('index.html', *files)),
     f'{AUDIT}/sported.html',
