@@ -1,0 +1,1192 @@
+{
+  "title": "Nano Banana 3 Prompt Library",
+  "description": "120 copy-ready starting points for photo edits, product shots, layers, stickers, character consistency, and more. Each prompt names the input and gives you one way to check the result.",
+  "sources": [
+    {
+      "id": "launch",
+      "title": "Google Nano Banana 3 launch and visual demos",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "id": "gemini",
+      "title": "Google’s new image editor in Gemini",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
+    {
+      "id": "flow",
+      "title": "Nano Banana 3 tools in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+    },
+    {
+      "id": "api",
+      "title": "Google Cloud developer examples",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3"
+    }
+  ],
+  "categories": [
+    {
+      "id": "precision-edits",
+      "title": "Precision edits",
+      "description": "Make a small change and check the parts you meant to keep."
+    },
+    {
+      "id": "products",
+      "title": "Product photography",
+      "description": "Reuse the same product across scenes and crops."
+    },
+    {
+      "id": "graphic-design",
+      "title": "Graphics and typography",
+      "description": "Design readable layouts and check every word."
+    },
+    {
+      "id": "characters",
+      "title": "Characters and continuity",
+      "description": "Keep one approved design readable across shots."
+    },
+    {
+      "id": "storyboards",
+      "title": "Storyboards and video inputs",
+      "description": "Plan shots as images, then check continuity before animating."
+    },
+    {
+      "id": "interiors",
+      "title": "Rooms and architecture",
+      "description": "Change an interior while preserving its geometry."
+    },
+    {
+      "id": "layers",
+      "title": "Layers, PNG and vectors",
+      "description": "Turn art into editable parts and inspect the actual export."
+    },
+    {
+      "id": "stickers",
+      "title": "Stickers and cut-outs",
+      "description": "Make assets that work on a real background."
+    },
+    {
+      "id": "game-art",
+      "title": "Game art",
+      "description": "Build consistent sprites, tiles and props for a prototype."
+    },
+    {
+      "id": "brand-systems",
+      "title": "Style and brand systems",
+      "description": "Carry visual decisions across formats with reference-led prompts."
+    },
+    {
+      "id": "restoration",
+      "title": "Restoration and cleanup",
+      "description": "Protect identity and detail while making controlled repairs."
+    },
+    {
+      "id": "rapid-workflows",
+      "title": "Quick workflows and checks",
+      "description": "Run small comparisons and keep useful test records."
+    }
+  ],
+  "prompts": [
+    {
+      "id": "move-the-table-lamp",
+      "title": "Move the table lamp",
+      "category": "precision-edits",
+      "mode": "Edit",
+      "input": "One interior photo with a lamp and visible cast shadows",
+      "prompt": "Move the table lamp to the right edge of the same tabletop. Preserve the camera, room geometry, daylight direction and all other objects. Update only the lamp’s contact and cast shadows.",
+      "check": "Check that the lamp touches the tabletop and the vacant spot no longer has its old shadow."
+    },
+    {
+      "id": "remove-a-shelf-bracket",
+      "title": "Remove a shelf bracket",
+      "category": "precision-edits",
+      "mode": "Edit",
+      "input": "An interior photo with a clearly visible unused bracket",
+      "prompt": "Remove only the unused metal bracket below the middle shelf. Continue the wall texture through that area and preserve the shelf edge, fasteners on the other brackets and nearby objects.",
+      "check": "Compare the shelf edge and wall grain at the repaired area."
+    },
+    {
+      "id": "straighten-a-crooked-frame",
+      "title": "Straighten a crooked frame",
+      "category": "precision-edits",
+      "mode": "Edit",
+      "input": "A room photo with a tilted picture frame",
+      "prompt": "Rotate the target frame until it aligns with the adjacent door frame in perspective. Keep its artwork, wall position and frame thickness. Repair the small areas revealed by the rotation.",
+      "check": "Check the adjacent wall and artwork have stayed consistent."
+    },
+    {
+      "id": "swap-one-material",
+      "title": "Swap one material",
+      "category": "precision-edits",
+      "mode": "Edit",
+      "input": "A photo of a chair with a fabric seat and a wooden frame",
+      "prompt": "Change only the seat upholstery to a closely woven ochre wool. Keep the stitching, seat silhouette, leg finish and camera position. Retain shadows at the join with the wood.",
+      "check": "Inspect the fabric edge for colour bleed onto the wood."
+    },
+    {
+      "id": "replace-an-empty-pot",
+      "title": "Replace an empty pot",
+      "category": "precision-edits",
+      "mode": "Edit",
+      "input": "A photo of a room with an empty plant pot",
+      "prompt": "Place a compact fern in the empty pot on the right. Match the window light. Keep the pot finish, surrounding furniture and wall pattern fixed. Add a believable shadow within the pot.",
+      "check": "Check the stems meet the soil and the original pot rim stays sharp."
+    },
+    {
+      "id": "hide-an-address",
+      "title": "Hide an address",
+      "category": "precision-edits",
+      "mode": "Edit",
+      "input": "A photo that contains an address label you own",
+      "prompt": "Replace the address area on the front sticker with unprinted paper of the same colour. Leave the sticker outline and the box texture. Do a manual privacy check of the saved image after editing.",
+      "check": "Look for partial lettering in the sticker, reflections, and other parts of the image."
+    },
+    {
+      "id": "open-just-one-drawer",
+      "title": "Open just one drawer",
+      "category": "precision-edits",
+      "mode": "Edit",
+      "input": "A front three-quarter view of a cabinet",
+      "prompt": "Open the top drawer by five centimetres while leaving the bottom two drawers closed. Match the cabinet’s perspective and material. Preserve the drawer pull, seams, floor and wall.",
+      "check": "Check the exposed side aligns with the cabinet rails and the cabinet height stays fixed."
+    },
+    {
+      "id": "match-a-curtain-hue",
+      "title": "Match a curtain hue",
+      "category": "precision-edits",
+      "mode": "Edit",
+      "input": "One room photo and a close-up fabric swatch",
+      "prompt": "Change the curtain colour to match the supplied swatch. Keep the direction and depth of the folds and the light passing through them. Preserve the window, wall and floor colours.",
+      "check": "Compare the midtone fabric to the swatch and check the wall for spill."
+    },
+    {
+      "id": "resize-one-wall-sign",
+      "title": "Resize one wall sign",
+      "category": "precision-edits",
+      "mode": "Edit",
+      "input": "A wall photo with one sign mounted near a doorway",
+      "prompt": "Make the sign about one quarter smaller around its centre. Retain the exact words, perspective and wall texture. Repair the wall revealed around the sign.",
+      "check": "Compare the words letter by letter and check the sign’s mounting point."
+    },
+    {
+      "id": "repair-a-small-backdrop-crease",
+      "title": "Repair a small backdrop crease",
+      "category": "precision-edits",
+      "mode": "Edit",
+      "input": "A portrait or product photo with a crease in a paper sweep",
+      "prompt": "Remove the narrow crease on the lower left of the backdrop. Follow the surrounding lighting gradient and keep the subject, base shadow, edges and fabric untouched.",
+      "check": "Toggle original and edit to spot any change near the subject’s outline."
+    },
+    {
+      "id": "three-surfaces-for-one-product",
+      "title": "Three surfaces for one product",
+      "category": "products",
+      "mode": "Multi-turn",
+      "input": "A clean reference photo of your product",
+      "prompt": "Create one product image on lightly textured limestone. Copy the object’s silhouette, proportions, seams and visible label. In later turns I will ask for other surfaces. Keep the camera and focal length consistent.",
+      "check": "Compare the bottle shape and label placement before making the next variant."
+    },
+    {
+      "id": "update-a-colourway",
+      "title": "Update a colourway",
+      "category": "products",
+      "mode": "Edit",
+      "input": "A product photo with a coloured body and neutral details",
+      "prompt": "Make the product body an ink blue colourway. Preserve the metal hardware, printed marks, silhouette and studio setup. Change the reflected body colour where it reaches the tabletop.",
+      "check": "Check the finish still shows the original texture and highlights."
+    },
+    {
+      "id": "turn-a-flat-lay-into-a-listing-shot",
+      "title": "Turn a flat lay into a listing shot",
+      "category": "products",
+      "mode": "Reference",
+      "input": "A top-down product photo and a side reference",
+      "prompt": "Show the same product in a clean three-quarter studio view on a warm neutral background. Use the side reference for depth and details. Keep the reference proportions and markings. Leave margin for a square crop.",
+      "check": "Look for invented sides or markings and flag them before listing."
+    },
+    {
+      "id": "clear-the-ecommerce-background",
+      "title": "Clear the ecommerce background",
+      "category": "products",
+      "mode": "Edit",
+      "input": "A centred product photo on a busy background",
+      "prompt": "Isolate the full product on a plain very light grey backdrop. Retain the openings, clear materials and crisp edges. Create a soft contact shadow beneath it. Keep the original view and product scale.",
+      "check": "Zoom in on cut-outs and transparent edges."
+    },
+    {
+      "id": "create-a-textured-macro",
+      "title": "Create a textured macro",
+      "category": "products",
+      "mode": "Reference",
+      "input": "A product photo and a separate sharp detail photo",
+      "prompt": "Create a close-up of the supplied texture and stitching on the same product. Keep the number, direction and spacing of seams from the reference. Use gentle side light and modest depth of field.",
+      "check": "Compare seam direction and material to the detail reference."
+    },
+    {
+      "id": "set-up-a-scale-reference",
+      "title": "Set up a scale reference",
+      "category": "products",
+      "mode": "Reference",
+      "input": "A product photo plus verified width and height measurements",
+      "prompt": "Place the product beside a plain ruler as a visual size reference. Use the written dimensions as a composition guide and leave the ruler unnumbered. Keep the product geometry fixed. I will add verified markings manually.",
+      "check": "Measure or label scale separately before use in a product listing."
+    },
+    {
+      "id": "make-a-backlit-skincare-shot",
+      "title": "Make a backlit skincare shot",
+      "category": "products",
+      "mode": "Reference",
+      "input": "A photo of an owned translucent bottle",
+      "prompt": "Put the bottle on a dark charcoal plinth and light it from behind with soft golden daylight. Preserve its cap profile, label, fill level and thickness. Add only a narrow highlight along the translucent edge.",
+      "check": "Check the original label remains readable and the cap does not change."
+    },
+    {
+      "id": "power-off-a-device",
+      "title": "Power off a device",
+      "category": "products",
+      "mode": "Edit",
+      "input": "A device render with its screen lit",
+      "prompt": "Turn the screen off. Show dark glass with a faint studio reflection matching the ambient light. Keep the bezel width, control layout, desk shadows and all physical labels.",
+      "check": "Check the device body and the button count against the original."
+    },
+    {
+      "id": "arrange-the-kit-on-a-grid",
+      "title": "Arrange the kit on a grid",
+      "category": "products",
+      "mode": "Reference",
+      "input": "Separate photos of four products you own",
+      "prompt": "Arrange all four products on a top-down studio grid with even spacing. Preserve each exact object and avoid adding accessories. Use one soft light direction and leave the top quarter for a headline.",
+      "check": "Count the products and compare each against its own reference."
+    },
+    {
+      "id": "build-a-wide-banner-crop",
+      "title": "Build a wide banner crop",
+      "category": "products",
+      "mode": "Edit",
+      "input": "A square product hero image",
+      "prompt": "Extend the background to a 21:9 composition. Place the existing product in the right third at its present scale. Continue the surface and light gradient without duplicating props. Leave the left side uncluttered for copy.",
+      "check": "Check the original object is intact and the left third holds text legibly."
+    },
+    {
+      "id": "design-a-gig-poster-from-exact-copy",
+      "title": "Design a gig poster from exact copy",
+      "category": "graphic-design",
+      "mode": "Create",
+      "input": "Your verified event title, date, time and venue",
+      "prompt": "Make a portrait gig poster with an oversized headline, restrained photocopy texture and a clear details block. Use exactly this copy: [TITLE], [DATE], [TIME], [VENUE]. Leave the bottom right open for a ticket link.",
+      "check": "Compare all four strings and add any QR code separately."
+    },
+    {
+      "id": "wrap-a-word-around-a-can",
+      "title": "Wrap a word around a can",
+      "category": "graphic-design",
+      "mode": "Edit",
+      "input": "Your own can mockup with a legible short label",
+      "prompt": "Replace the main label with “TIDE”. Retain its baseline, reading direction, print finish, lighting and the dents on the can. Make the letters follow the visible cylinder. Leave the cap and footer untouched.",
+      "check": "Check the spelling and compare the edge of the lettering with the curvature."
+    },
+    {
+      "id": "refract-a-title-through-glass",
+      "title": "Refract a title through glass",
+      "category": "graphic-design",
+      "mode": "Flow/API",
+      "input": "A poster with a clear glass object in front of a text field",
+      "prompt": "Build an editable composition with separate type and foreground glass where supported. Use the title “LOW TIDE”. Distort the visible letters only within the glass silhouette and retain straight letterforms elsewhere.",
+      "check": "Move the type and inspect the distortion. Confirm the export actually contains editable text."
+    },
+    {
+      "id": "make-a-wayfinding-sign",
+      "title": "Make a wayfinding sign",
+      "category": "graphic-design",
+      "mode": "Create",
+      "input": "Exact direction text and two or three destinations",
+      "prompt": "Design a clean indoor wayfinding sign reading “[DESTINATION A]” with a left arrow and “[DESTINATION B]” with an up arrow. Use generous margins, short lines and high contrast. Add no other words.",
+      "check": "Check arrows match the route plan and text reads from a distance."
+    },
+    {
+      "id": "create-a-restaurant-menu-cover",
+      "title": "Create a restaurant menu cover",
+      "category": "graphic-design",
+      "mode": "Create",
+      "input": "Restaurant name, menu label and one brand colour",
+      "prompt": "Make an A4 portrait cover with the exact name “[NAME]” and the word “DINNER”. Set a simple herb illustration under the title. Use [COLOUR] as the accent and leave the lower section empty.",
+      "check": "Check punctuation, contrast and print bleed in a layout tool."
+    },
+    {
+      "id": "retype-one-word-above-a-portrait",
+      "title": "Retype one word above a portrait",
+      "category": "graphic-design",
+      "mode": "Edit",
+      "input": "An owned portrait design with a text heading",
+      "prompt": "Replace the heading with exactly “[NEW HEADING]”. Match the existing position, weight and line count. Keep the person, background and lighting intact; retain readable separation from the hair.",
+      "check": "Inspect the face and hair edges for changes and check the exact copy."
+    },
+    {
+      "id": "design-a-type-only-exhibition-invitation",
+      "title": "Design a type-only exhibition invitation",
+      "category": "graphic-design",
+      "mode": "Create",
+      "input": "Exhibition name, dates and gallery address",
+      "prompt": "Arrange the verified copy as a monochrome invitation. Use a dominant title, a smaller date range and a short address. Rely on type size and spacing to organise content. Leave one blank line for accessibility notes.",
+      "check": "Check all copy and test the smaller text at phone width."
+    },
+    {
+      "id": "turn-one-visual-into-a-story-cover",
+      "title": "Turn one visual into a story cover",
+      "category": "graphic-design",
+      "mode": "Edit",
+      "input": "An existing landscape editorial illustration",
+      "prompt": "Adapt the illustration to a vertical story cover. Retain its main subject and colour palette. Leave the top and bottom safe areas empty. Place the title “[HEADLINE]” in a stable mid-top space.",
+      "check": "View with story UI overlays and make sure nothing important sits under them."
+    },
+    {
+      "id": "place-text-behind-a-portrait",
+      "title": "Place text behind a portrait",
+      "category": "graphic-design",
+      "mode": "Flow/API",
+      "input": "An owned portrait and an exact title",
+      "prompt": "Separate the portrait and backdrop if the editor supports layers. Place “[TITLE]” between them so a small part of each central word is occluded. Keep enough visible letterforms for the title to read.",
+      "check": "Toggle the subject layer and verify the title can be edited."
+    },
+    {
+      "id": "redraw-a-simple-chart-as-an-editorial-graphic",
+      "title": "Redraw a simple chart as an editorial graphic",
+      "category": "graphic-design",
+      "mode": "Create",
+      "input": "A small table of verified values and labels",
+      "prompt": "Create a high-contrast bar graphic with categories in the order supplied. Use the exact values, a zero baseline and consistent scale. Set an empty title line. Do not add benchmark values.",
+      "check": "Rebuild from the numbers in a chart tool if bar lengths do not match."
+    },
+    {
+      "id": "reference-a-character-across-three-shots",
+      "title": "Reference a character across three shots",
+      "category": "characters",
+      "mode": "Multi-turn",
+      "input": "An original character reference sheet",
+      "prompt": "Make a waist-up shot of this same character opening a workshop door. Preserve their face, eye spacing, outfit and silhouette. Retain these details in the next two angles I request.",
+      "check": "Compare the face, outfit fasteners and hands before carrying the frame forward."
+    },
+    {
+      "id": "turn-one-pose-into-a-turnaround",
+      "title": "Turn one pose into a turnaround",
+      "category": "characters",
+      "mode": "Reference",
+      "input": "A full-body character design with visible front details",
+      "prompt": "Create a four-view character turnaround on an unobtrusive background: front, side, back and three-quarter. Apply the same body proportions and clothing seams in each view. Mark unknown back details as design choices in my review notes.",
+      "check": "Check the limbs and waistline align and approve any invented back details."
+    },
+    {
+      "id": "restage-the-lighting",
+      "title": "Restage the lighting",
+      "category": "characters",
+      "mode": "Edit",
+      "input": "Your approved character image",
+      "prompt": "Change the scene to cool dawn light from camera right. Keep the same pose, face, costume and crop. Retain a small warm bounce from below to separate the jaw from the collar.",
+      "check": "Compare the face contour and outline with the approved frame."
+    },
+    {
+      "id": "make-five-expressions-on-a-contact-sheet",
+      "title": "Make five expressions on a contact sheet",
+      "category": "characters",
+      "mode": "Reference",
+      "input": "A front-facing original character portrait",
+      "prompt": "Create five head-only expressions at the same scale: calm, surprised, sceptical, delighted and worried. Keep head shape, hairstyle, eye colour and accessories identical. Use neutral lighting.",
+      "check": "Check head size and feature spacing across rows."
+    },
+    {
+      "id": "change-one-costume-detail",
+      "title": "Change one costume detail",
+      "category": "characters",
+      "mode": "Edit",
+      "input": "A full-body reference with one removable costume item",
+      "prompt": "Replace the scarf with a plain weathered red bandana tied at the same neck position. Preserve the face, body shape, pose and every other garment.",
+      "check": "Check the neck and chin edges and verify no new accessories appeared."
+    },
+    {
+      "id": "maintain-scale-across-a-group",
+      "title": "Maintain scale across a group",
+      "category": "characters",
+      "mode": "Reference",
+      "input": "Reference images for three original characters and a height chart",
+      "prompt": "Place the three characters side by side on one floor plane. Preserve their proportions, relative heights, footwear and colours. Use simple daylight and avoid overlapping limbs.",
+      "check": "Use the height chart to verify the tallest and shortest figures."
+    },
+    {
+      "id": "show-a-character-holding-an-object",
+      "title": "Show a character holding an object",
+      "category": "characters",
+      "mode": "Reference",
+      "input": "An original character reference and a photo of a small prop",
+      "prompt": "Place the exact prop in the character’s right hand, held naturally at chest height. Maintain the prop size, finger placement and character’s core facial features.",
+      "check": "Inspect the hand, occlusion and grip against the reference."
+    },
+    {
+      "id": "reuse-a-character-in-a-new-scene",
+      "title": "Reuse a character in a new scene",
+      "category": "characters",
+      "mode": "Edit",
+      "input": "An approved frame of the character in a quiet setting",
+      "prompt": "Place the character in a rainy bus shelter. Keep their exact outfit, age, build and pose. Add weak cool reflections on the ground while preserving the original focal length.",
+      "check": "Confirm the change in environment has not aged or redesigned the character."
+    },
+    {
+      "id": "match-two-people-across-a-reverse-shot",
+      "title": "Match two people across a reverse shot",
+      "category": "characters",
+      "mode": "Reference",
+      "input": "Two original consenting character references plus a preceding shot",
+      "prompt": "Make a reverse angle from the other side of the table while preserving the established eyelines. Retain the costumes, fixed props and each person’s identity. Keep screen direction consistent.",
+      "check": "Add eye arrows in review to check the subjects still look at each other."
+    },
+    {
+      "id": "create-a-continuity-prop-sheet",
+      "title": "Create a continuity prop sheet",
+      "category": "characters",
+      "mode": "Create",
+      "input": "A description or reference for a recurring story prop",
+      "prompt": "Show this prop from four views at one scale, with the open and closed states side by side. Use a clean workshop surface, fixed light and enough space around each view.",
+      "check": "Verify the hinge, fastening and open-state clearance line up."
+    },
+    {
+      "id": "storyboard-a-one-action-beat",
+      "title": "Storyboard a one-action beat",
+      "category": "storyboards",
+      "mode": "Create",
+      "input": "A one-sentence description of your scene and action",
+      "prompt": "Make a four-frame storyboard for someone discovering a glowing key inside a drawer. Show the closed drawer, opening action, first sight of the key and the character looking up. Maintain screen direction and the same room layout.",
+      "check": "Check that all four steps explain one action without spoken context."
+    },
+    {
+      "id": "make-a-credible-reverse-angle",
+      "title": "Make a credible reverse angle",
+      "category": "storyboards",
+      "mode": "Reference",
+      "input": "A wide master frame with fixed objects and positions",
+      "prompt": "Create a reverse angle within the same room. Reconstruct only the unseen side needed for the shot. Keep the door and windows consistent, and keep subjects on the established 180-degree line.",
+      "check": "Sketch a floor plan to verify the reverse angle is plausible."
+    },
+    {
+      "id": "pull-a-thumbnail-from-a-video-reference",
+      "title": "Pull a thumbnail from a video reference",
+      "category": "storyboards",
+      "mode": "Flow/API",
+      "input": "A supported video input that you own and a description of the crucial action",
+      "prompt": "Create a still thumbnail based on the moment the lid lifts and the object becomes visible. Prioritise the object and the hand position. Avoid text. Keep the visual details faithful to the clip.",
+      "check": "Find the source moment in the video and label generated additions in the edit notes."
+    },
+    {
+      "id": "hold-a-product-through-a-lens-change",
+      "title": "Hold a product through a lens change",
+      "category": "storyboards",
+      "mode": "Reference",
+      "input": "A reference frame of an object and the set around it",
+      "prompt": "Create a tighter lens view of the same product with shallower depth of field. Keep the product orientation, set location, light and any printed details consistent. Move perspective only as a plausible camera move.",
+      "check": "Compare the relative position of the background and the product outline."
+    },
+    {
+      "id": "follow-a-camera-down-a-hallway",
+      "title": "Follow a camera down a hallway",
+      "category": "storyboards",
+      "mode": "Multi-turn",
+      "input": "An approved wide frame of a hallway and the intended endpoint",
+      "prompt": "Create a new still at the first of three camera positions along the hallway, looking toward the exit. Retain the door count, floor pattern and horizon. After approval, move forward one position per turn.",
+      "check": "Check the vanishing point and door alignment at each step."
+    },
+    {
+      "id": "make-a-hand-off-match-cut",
+      "title": "Make a hand-off match cut",
+      "category": "storyboards",
+      "mode": "Reference",
+      "input": "Two scenes and an object to carry between them",
+      "prompt": "Create two ordered stills, one for each scene. Put the same object at matched size and screen position. Keep the grip and handle angle as close as possible. Preserve distinct lighting for each setting.",
+      "check": "Overlay the two frames and compare the object’s handle and contact points."
+    },
+    {
+      "id": "show-a-scene-at-dusk",
+      "title": "Show a scene at dusk",
+      "category": "storyboards",
+      "mode": "Edit",
+      "input": "A daytime storyboard frame with an established camera position",
+      "prompt": "Change the scene to dusk and keep the exact view, actor positions and blocking. Add warm light only from existing windows. Keep the weather and architecture consistent.",
+      "check": "Check all windows and props line up with the daylight plate."
+    },
+    {
+      "id": "demonstrate-a-shot-size-progression",
+      "title": "Demonstrate a shot size progression",
+      "category": "storyboards",
+      "mode": "Multi-turn",
+      "input": "One established subject, set and lighting reference",
+      "prompt": "Create a wide establishing frame, then make a medium frame and a detail of the same hand action in separate turns. Preserve the selected action state until all three frame sizes are approved.",
+      "check": "Check that hand position, props and light direction match before cutting."
+    },
+    {
+      "id": "rebuild-an-object-s-action-chart",
+      "title": "Rebuild an object’s action chart",
+      "category": "storyboards",
+      "mode": "Create",
+      "input": "A brief for a mechanical object and its sequence",
+      "prompt": "Sketch four clearly separate states of a camera shutter lever being pressed and released. Draw the frame and spindle in fixed positions. Keep the visible movement physically plausible.",
+      "check": "Review the hinge and lever path against the real mechanism before using it as instruction."
+    },
+    {
+      "id": "plan-a-storyboard-with-no-spoilers",
+      "title": "Plan a storyboard with no spoilers",
+      "category": "storyboards",
+      "mode": "Create",
+      "input": "A short script and the moment the reveal should occur",
+      "prompt": "Produce four storyboard images for a reveal hidden behind a curtain. Keep the reveal invisible in frames one and two. Show the curtain move in three and the complete object only in four.",
+      "check": "Check earlier frames for silhouettes or text that give away the reveal."
+    },
+    {
+      "id": "try-three-paint-samples",
+      "title": "Try three paint samples",
+      "category": "interiors",
+      "mode": "Multi-turn",
+      "input": "A daylight room photo and three paint swatches",
+      "prompt": "Make the first wall-colour variation using the first swatch. Preserve ceiling, trim and furniture colour. Keep the light and camera fixed so that we can compare the next swatch in a later turn.",
+      "check": "Review the edges around the door and compare daylight with the original."
+    },
+    {
+      "id": "swap-the-floor-finish",
+      "title": "Swap the floor finish",
+      "category": "interiors",
+      "mode": "Edit",
+      "input": "A room photograph and an owned flooring reference",
+      "prompt": "Replace the visible floor with light oak boards using the flooring reference. Run boards along the longest wall and keep their width consistent in perspective. Preserve joins, furniture position and daylight.",
+      "check": "Check board orientation around the furniture and the wall-to-floor seam."
+    },
+    {
+      "id": "move-a-chair-to-make-room",
+      "title": "Move a chair to make room",
+      "category": "interiors",
+      "mode": "Edit",
+      "input": "A room photo showing a desk, chair and walkway",
+      "prompt": "Move the chair fully under the desk without changing its design. Leave the passage visibly clear. Repair the carpet and update the chair’s shadow and occlusion under the desk.",
+      "check": "Check the chair fits without crossing the desk legs."
+    },
+    {
+      "id": "stage-an-empty-corner",
+      "title": "Stage an empty corner",
+      "category": "interiors",
+      "mode": "Edit",
+      "input": "A photo of an empty room corner",
+      "prompt": "Add a low reading chair and one small side table within the available corner. Match the room’s perspective and exterior light. Keep the window and remaining unoccupied floor clear.",
+      "check": "Check placement against the real width of the corner."
+    },
+    {
+      "id": "change-daylight-direction",
+      "title": "Change daylight direction",
+      "category": "interiors",
+      "mode": "Edit",
+      "input": "A room image with a visible window and cast shadow",
+      "prompt": "Treat the window as a late-afternoon source from the right. Rotate the long cast shadows to match. Keep the furniture and all structural features fixed.",
+      "check": "Make sure every cast shadow points in a consistent direction."
+    },
+    {
+      "id": "design-a-simple-store-window",
+      "title": "Design a simple store window",
+      "category": "interiors",
+      "mode": "Reference",
+      "input": "An owned shopfront photo and a photo of the display objects",
+      "prompt": "Plan a small window display that uses the three supplied objects and one matte backdrop. Preserve glazing divisions, entrance and shopfront geometry. Keep the name blank for a verified sign later.",
+      "check": "Check the objects fit the real window width and sight line."
+    },
+    {
+      "id": "generate-a-fixed-camera-lighting-pair",
+      "title": "Generate a fixed-camera lighting pair",
+      "category": "interiors",
+      "mode": "Multi-turn",
+      "input": "A reference room with visible fixture positions",
+      "prompt": "Create a daytime view from this exact camera. In the second turn change only the lighting to evening with the same fixtures on. Preserve furniture, crops and materials across the two views.",
+      "check": "Toggle both views to check a legitimate lighting comparison."
+    },
+    {
+      "id": "design-a-product-display-alcove",
+      "title": "Design a product display alcove",
+      "category": "interiors",
+      "mode": "Create",
+      "input": "Verified dimensions and a list of display objects",
+      "prompt": "Sketch a display alcove with a shallow shelf, a full-height backing panel and one track light. Show the fixtures and leave cable routing visible for later review. Treat dimensions as a visual guide only.",
+      "check": "Validate clearances and structure separately before construction."
+    },
+    {
+      "id": "mend-an-unwanted-reflection",
+      "title": "Mend an unwanted reflection",
+      "category": "interiors",
+      "mode": "Edit",
+      "input": "A room photograph with a distracting reflection in one surface",
+      "prompt": "Remove the reflected shape from the marked glass panel. Keep the main window reflection, natural glare gradient and frame alignment. Match the scene behind the glass.",
+      "check": "Inspect the reflection boundary and avoid changes to nearby windows."
+    },
+    {
+      "id": "compare-two-shelf-layouts",
+      "title": "Compare two shelf layouts",
+      "category": "interiors",
+      "mode": "Multi-turn",
+      "input": "A straight-on photo of an owned built-in shelf",
+      "prompt": "Create a layout with books kept on the left and ceramics concentrated on the right. For a second version, ask for alternating groups. Keep shelf count, wall colour and camera fixed.",
+      "check": "Count the items and check they fit each shelf depth before using as a shopping plan."
+    },
+    {
+      "id": "extract-a-poster-into-useful-layers",
+      "title": "Extract a poster into useful layers",
+      "category": "layers",
+      "mode": "Flow/API",
+      "input": "An original flat poster with clear text, product and backdrop",
+      "prompt": "Separate editable text, product, foreground decoration and background into independent parts using the supported layer tool. Reconstruct the background beneath the product. Keep canvas size and coordinates fixed.",
+      "check": "Toggle each layer and check there is no baked duplicate under it."
+    },
+    {
+      "id": "convert-a-simple-icon-to-vector",
+      "title": "Convert a simple icon to vector",
+      "category": "layers",
+      "mode": "Flow/API",
+      "input": "One owned high-contrast flat icon",
+      "prompt": "Extract a scalable SVG for this icon. Keep openings as real cut-outs and use as few paths as the shape needs. Preserve curves and use a transparent background.",
+      "check": "Inspect the SVG for editable paths instead of an embedded raster."
+    },
+    {
+      "id": "keep-editable-type-on-export",
+      "title": "Keep editable type on export",
+      "category": "layers",
+      "mode": "Flow/API",
+      "input": "A layout image with a two-word title and small subtitle",
+      "prompt": "Create a layered SVG version where the title and subtitle remain separate editable text elements. Preserve approximate sizing and alignment. Export the other parts as separate shapes or layers where supported.",
+      "check": "Open the file in a vector editor and test changing the title."
+    },
+    {
+      "id": "separate-translucent-glass",
+      "title": "Separate translucent glass",
+      "category": "layers",
+      "mode": "Flow/API",
+      "input": "An owned image of a glass object against a backdrop",
+      "prompt": "Extract the glass object as a separate visual element with soft semitransparent edges where supported. Preserve specular highlights and leave the background independent.",
+      "check": "Composite it over black and white to check for unwanted matte edges."
+    },
+    {
+      "id": "pull-out-a-shadow-layer",
+      "title": "Pull out a shadow layer",
+      "category": "layers",
+      "mode": "Flow/API",
+      "input": "A studio product shot with one distinct contact shadow",
+      "prompt": "Extract the product, clean background and contact shadow separately. Align all parts to the source dimensions and keep the shadow soft as it fades.",
+      "check": "Turn the shadow off and check that the product and background remain clean."
+    },
+    {
+      "id": "make-a-png-without-a-matte",
+      "title": "Make a PNG without a matte",
+      "category": "layers",
+      "mode": "Create",
+      "input": "A description of your isolated graphic",
+      "prompt": "Make a vintage field-recorder icon with a transparent background. Leave ten percent padding around the antenna and corners, and keep the outlines crisp.",
+      "check": "Inspect the PNG alpha channel. A grey checker pattern in the image is not transparency."
+    },
+    {
+      "id": "extract-layer-masks-from-a-layout",
+      "title": "Extract layer masks from a layout",
+      "category": "layers",
+      "mode": "Flow/API",
+      "input": "A flat image with distinct foreground, people and background",
+      "prompt": "Create separate masks for the foreground prop and each person plus a clean background. Keep all masks aligned to the original canvas. Use soft edge transitions for hair.",
+      "check": "Overlay the masks on the source at full size to inspect the boundaries."
+    },
+    {
+      "id": "prepare-a-modular-illustration",
+      "title": "Prepare a modular illustration",
+      "category": "layers",
+      "mode": "Create",
+      "input": "A brief for an original illustration with independently reusable pieces",
+      "prompt": "Create a simple weather illustration with four separate elements: cloud, sun, rain and umbrella. Place each fully inside a grid cell, without touching any neighbouring element. Use a consistent stroke.",
+      "check": "Each piece should crop independently with comfortable padding."
+    },
+    {
+      "id": "extract-a-cartographic-symbol",
+      "title": "Extract a cartographic symbol",
+      "category": "layers",
+      "mode": "Flow/API",
+      "input": "An original scanned outline of one map symbol",
+      "prompt": "Convert only the symbol into a clean SVG silhouette with closed paths and no page texture. Keep the shape and hole geometry faithful to the source.",
+      "check": "Check at 16 px and large size and remove excess path points manually if needed."
+    },
+    {
+      "id": "rebuild-a-coloured-mark-in-two-layers",
+      "title": "Rebuild a coloured mark in two layers",
+      "category": "layers",
+      "mode": "Flow/API",
+      "input": "An original two-colour logo or icon you have permission to edit",
+      "prompt": "Separate the two flat colours into independently editable vector layers. Keep their registration and sharp edges. Do not add a background or change the shape.",
+      "check": "Recolour each layer individually and inspect for unexpected overlaps."
+    },
+    {
+      "id": "build-a-weather-sticker-set",
+      "title": "Build a weather sticker set",
+      "category": "stickers",
+      "mode": "Create",
+      "input": "Four weather states and a preferred palette",
+      "prompt": "Make four isolated stickers: drizzle, wind, fog and bright sun. Use a consistent three-colour palette and white outline. Keep each graphic inside its own square with transparent space around it.",
+      "check": "Check the alpha channel and keep the borders similar in thickness."
+    },
+    {
+      "id": "turn-a-pet-photo-into-a-cut-out",
+      "title": "Turn a pet photo into a cut-out",
+      "category": "stickers",
+      "mode": "Reference",
+      "input": "An owned pet photo with clearly visible fur",
+      "prompt": "Make one friendly sticker from the pet reference. Preserve the coat markings, ears and eye colour. Use a gentle simplified shape and a single white cut border.",
+      "check": "Compare the markings and look for clipped whiskers or a visible base matte."
+    },
+    {
+      "id": "make-luggage-labels",
+      "title": "Make luggage labels",
+      "category": "stickers",
+      "mode": "Create",
+      "input": "A list of three fictional place names and a visual style",
+      "prompt": "Create three separate retro luggage stickers using “[PLACE A]”, “[PLACE B]” and “[PLACE C]”. Keep a shared illustration style but vary the label silhouette. Use exact spellings.",
+      "check": "Check every label before sending to a printer."
+    },
+    {
+      "id": "make-a-transparent-tape-strip",
+      "title": "Make a transparent tape strip",
+      "category": "stickers",
+      "mode": "Create",
+      "input": "Your brand palette and a short pattern idea",
+      "prompt": "Create a single short strip of red patterned paper tape with torn ends and no background. Keep the visible texture within the strip. Use slight uneven edge fibres.",
+      "check": "Composite it over a dark photo to check the fibres are transparent."
+    },
+    {
+      "id": "cut-out-a-small-object",
+      "title": "Cut out a small object",
+      "category": "stickers",
+      "mode": "Edit",
+      "input": "A photograph of an owned object with a visible outline",
+      "prompt": "Remove the background around the selected object while retaining fine edges and holes. Keep its original pixels where possible. Export with alpha and five percent padding.",
+      "check": "Inspect over a patterned background to spot fringing."
+    },
+    {
+      "id": "make-a-club-badge-set",
+      "title": "Make a club badge set",
+      "category": "stickers",
+      "mode": "Create",
+      "input": "One club name and three simple fictional motifs",
+      "prompt": "Create three small club badges in a consistent style around the same initials. Feature a mountain, a wave and a tree in distinct silhouettes. No gradients and no tiny detail.",
+      "check": "Check legibility at 24 px and compare the initials to the brief."
+    },
+    {
+      "id": "prepare-a-die-cut-sample",
+      "title": "Prepare a die-cut sample",
+      "category": "stickers",
+      "mode": "Create",
+      "input": "A simple character or object reference",
+      "prompt": "Make a die-cut sticker of the object with a broad continuous white border and no detached islands. Keep the border outside the painted shape and use transparent outer space.",
+      "check": "Check there is a single clean cut contour before production."
+    },
+    {
+      "id": "make-a-ui-reaction-pack",
+      "title": "Make a UI reaction pack",
+      "category": "stickers",
+      "mode": "Create",
+      "input": "Six actions and an app palette",
+      "prompt": "Create independent tiny reaction icons for clap, idea, celebrate, heart, question and saved. Keep all strokes at one weight, align to the same grid and reserve clear space around each icon.",
+      "check": "View at 20 px on both dark and light app backgrounds."
+    },
+    {
+      "id": "isolate-a-hand-drawn-illustration",
+      "title": "Isolate a hand-drawn illustration",
+      "category": "stickers",
+      "mode": "Edit",
+      "input": "A photo of your sketch on white paper",
+      "prompt": "Remove the paper behind the drawing. Keep the pencil pressure, subtle grain and all faint intentional strokes. Preserve the skew unless correcting it is needed for cropping.",
+      "check": "Compare fine pencil lines over a white and a shaded background."
+    },
+    {
+      "id": "create-a-textile-patch-mockup",
+      "title": "Create a textile patch mockup",
+      "category": "stickers",
+      "mode": "Create",
+      "input": "Badge shape, thread colours and exact initials",
+      "prompt": "Show an embroidered patch with “[INITIALS]”, visible stitch direction and a continuous edge. Use [COLOURS]. Set it on an alpha background with no shadow outside the edge.",
+      "check": "Check exact initials and edge continuity in the export."
+    },
+    {
+      "id": "make-a-sprite-atlas",
+      "title": "Make a sprite atlas",
+      "category": "game-art",
+      "mode": "Create",
+      "input": "A character reference and a target tile size",
+      "prompt": "Create 12 sprite frames in a 4×3 grid for a side-view idle, walk and jump prototype. Keep each foot baseline, silhouette and camera view consistent. Separate the frames with transparent gutters.",
+      "check": "Check grid alignment manually before slicing."
+    },
+    {
+      "id": "design-three-inventory-tiers",
+      "title": "Design three inventory tiers",
+      "category": "game-art",
+      "mode": "Create",
+      "input": "An original material or world reference",
+      "prompt": "Make three versions of the same lantern for an inventory UI: plain, reinforced and ornate. Preserve the core silhouette and view angle. Give each a distinct detail readable at 48 px.",
+      "check": "Test each icon at inventory size and make the tiers distinguishable in greyscale."
+    },
+    {
+      "id": "build-a-forest-tile-sheet",
+      "title": "Build a forest tile sheet",
+      "category": "game-art",
+      "mode": "Create",
+      "input": "Your world palette and tile size",
+      "prompt": "Create a top-down tile sheet for a wet forest. Include straight paths, both corners, a crossing and plain moss. Keep illumination and surface scale consistent across tiles.",
+      "check": "Place tiles in a 3×3 test map and check seams before export."
+    },
+    {
+      "id": "suggest-walk-cycle-key-poses",
+      "title": "Suggest walk cycle key poses",
+      "category": "game-art",
+      "mode": "Reference",
+      "input": "A side-profile original character drawing",
+      "prompt": "Draw four key poses of the same character: contact, down, passing and up. Keep feet aligned to a common baseline and body size fixed. Use transparent background and distinct per-frame gutters.",
+      "check": "Check that left and right feet alternate before animating."
+    },
+    {
+      "id": "make-enemy-silhouettes",
+      "title": "Make enemy silhouettes",
+      "category": "game-art",
+      "mode": "Create",
+      "input": "A short description of the original game and its theme",
+      "prompt": "Draw one sheet with six enemy silhouettes. Give each a distinct profile and likely direction of motion. Use no interior lighting details so we can judge readability.",
+      "check": "Test the silhouettes at 32 px and reject shapes that merge into one another."
+    },
+    {
+      "id": "design-a-set-of-status-symbols",
+      "title": "Design a set of status symbols",
+      "category": "game-art",
+      "mode": "Create",
+      "input": "A list of your statuses and gameplay meanings",
+      "prompt": "Make distinct icons for frozen, slowed, shielded, poisoned and stunned. Use shape differences that work even without colour. Keep outer angle and stroke weight consistent.",
+      "check": "Check for ambiguous pairs and test for colour-blind readability."
+    },
+    {
+      "id": "reuse-one-prop-in-isometric-views",
+      "title": "Reuse one prop in isometric views",
+      "category": "game-art",
+      "mode": "Reference",
+      "input": "A reference image of an original game prop",
+      "prompt": "Produce four isometric rotations of the same crate around one vertical axis. Preserve dimensions, handle placement and wood trim. Set a fixed camera angle, scale and light source.",
+      "check": "Overlay corners to make sure grid footprints align."
+    },
+    {
+      "id": "plan-an-animated-door-in-four-states",
+      "title": "Plan an animated door in four states",
+      "category": "game-art",
+      "mode": "Create",
+      "input": "A door brief with hinges and style notes",
+      "prompt": "Make side-by-side sprites of a door closed, one-third open, two-thirds open and fully open. Keep the hinge fixed and maintain the same clean background. Leave space around the swing arc.",
+      "check": "Check dimensions and ensure open frames do not grow in height."
+    },
+    {
+      "id": "design-pickup-props-for-one-level",
+      "title": "Design pickup props for one level",
+      "category": "game-art",
+      "mode": "Create",
+      "input": "A colour palette and a list of four pick-up types",
+      "prompt": "Make separate silhouettes for a battery, key card, spring and map fragment. Use a shared outline weight and angle. Ensure the details reveal each function quickly at game scale.",
+      "check": "Preview in a dark and a bright level before final export."
+    },
+    {
+      "id": "build-a-game-interface-backdrop",
+      "title": "Build a game interface backdrop",
+      "category": "game-art",
+      "mode": "Create",
+      "input": "Game world reference and a screenshot of the UI safe zones",
+      "prompt": "Create an original scene background with detail at the borders and restrained darkness in the middle. Match the world’s materials and palette. Reserve quiet areas behind both menus.",
+      "check": "Check text contrast by placing the real UI over it."
+    },
+    {
+      "id": "make-a-three-image-style-sample",
+      "title": "Make a three-image style sample",
+      "category": "brand-systems",
+      "mode": "Reference",
+      "input": "Up to three references you have permission to use",
+      "prompt": "Create an original staged product scene using the reference palette, soft shadows and material texture. Set all shapes, content and composition from the new brief. Keep the style decisions easy to describe for later edits.",
+      "check": "Compare mood and palette without relying on copied layouts."
+    },
+    {
+      "id": "apply-a-palette-without-repainting-everything",
+      "title": "Apply a palette without repainting everything",
+      "category": "brand-systems",
+      "mode": "Edit",
+      "input": "One design and a verified hex palette",
+      "prompt": "Apply [HEX A] to the accent shapes and [HEX B] to the backdrop. Keep whites, people, product colours and depth cues unchanged. Use [HEX C] only for the small CTA area.",
+      "check": "Sample colour values in an editor if exact brand colour is required."
+    },
+    {
+      "id": "design-a-three-format-campaign",
+      "title": "Design a three-format campaign",
+      "category": "brand-systems",
+      "mode": "Multi-turn",
+      "input": "A campaign brief, verified headline and existing square design",
+      "prompt": "Make an additional 9:16 version using the same palette, style and exact headline. Preserve the content hierarchy and leave room for platform UI. Then adapt the approved vertical layout into 16:9 in a separate turn.",
+      "check": "Check that text stays legible across aspect ratios and product scale holds."
+    },
+    {
+      "id": "make-an-editorial-magazine-cover",
+      "title": "Make an editorial magazine cover",
+      "category": "brand-systems",
+      "mode": "Create",
+      "input": "An original photograph and approved headline copy",
+      "prompt": "Design an editorial front cover around the supplied image and exact title “[TITLE]”. Keep the subject untouched, use one supporting neutral and reserve a quiet area for issue info.",
+      "check": "Check the headline and verify the layout on a phone and at print size."
+    },
+    {
+      "id": "translate-an-illustration-style-to-a-new-topic",
+      "title": "Translate an illustration style to a new topic",
+      "category": "brand-systems",
+      "mode": "Reference",
+      "input": "Owned style references and a new topic brief",
+      "prompt": "Carry the supplied line softness, palette and simple shadow shapes into a new scene of [SUBJECT]. Design a fresh composition and forms. Keep all text blank for external layout.",
+      "check": "Check the new composition and rule out unintended reuse of distinctive objects."
+    },
+    {
+      "id": "visualise-alternate-pack-colourways",
+      "title": "Visualise alternate pack colourways",
+      "category": "brand-systems",
+      "mode": "Multi-turn",
+      "input": "A package mockup and three named palettes",
+      "prompt": "Keep the SKU label, size, typography and camera fixed. Apply palette one only to the approved colour blocks. Once it matches, test palette two and then palette three from the same original.",
+      "check": "Compare each alternative against the base and check text contrast."
+    },
+    {
+      "id": "create-a-consistent-thumbnail-family",
+      "title": "Create a consistent thumbnail family",
+      "category": "brand-systems",
+      "mode": "Create",
+      "input": "Three episode titles and examples of your current thumbnail style",
+      "prompt": "Make thumbnail one for “[TITLE ONE]” with the same reading hierarchy and palette as the reference. Leave a repeatable area for head and product. Use the other titles in separate turns.",
+      "check": "Test title fit at 160 px wide and ensure the subject remains readable."
+    },
+    {
+      "id": "design-a-brand-texture-swatch",
+      "title": "Design a brand texture swatch",
+      "category": "brand-systems",
+      "mode": "Create",
+      "input": "A palette and a texture brief such as paper grain or polished resin",
+      "prompt": "Create a seamless subtle texture tile that supports headline overlays. Keep the strongest texture at a low contrast and avoid any distinct symbols.",
+      "check": "Tile it 3×3 and inspect seam and readability under text."
+    },
+    {
+      "id": "swap-one-hero-background",
+      "title": "Swap one hero background",
+      "category": "brand-systems",
+      "mode": "Edit",
+      "input": "A style-approved hero graphic and a new material reference",
+      "prompt": "Change only the background to the supplied material treatment. Keep the products, typography, layout and contrast relationships visible. Update ambient reflection only where required.",
+      "check": "Overlay sectors to ensure object positions remain fixed."
+    },
+    {
+      "id": "make-a-social-launch-layout-with-room-to-localise",
+      "title": "Make a social launch layout with room to localise",
+      "category": "brand-systems",
+      "mode": "Create",
+      "input": "Approved product art, brand rules and the longest intended headline",
+      "prompt": "Set a spacious launch layout for 1080×1920. Give the headline area enough width for the longest translation. Keep product framing and CTA area consistent and use no text in the source image.",
+      "check": "Place the longest translation into the empty space to verify it fits."
+    },
+    {
+      "id": "clean-dust-without-losing-grain",
+      "title": "Clean dust without losing grain",
+      "category": "restoration",
+      "mode": "Edit",
+      "input": "A scanned photograph you have permission to edit",
+      "prompt": "Remove isolated dust spots while preserving the original grain and sharpness. Keep the crop, tonal curve and all facial detail. Avoid repainting the image globally.",
+      "check": "Compare at 100% and retain the original scan separately."
+    },
+    {
+      "id": "repair-one-page-tear",
+      "title": "Repair one page tear",
+      "category": "restoration",
+      "mode": "Edit",
+      "input": "A scan of an owned unprinted background with a torn corner",
+      "prompt": "Reconstruct the missing paper edge using the neighbouring paper texture. Preserve all of the visible original print. Leave any unknown text fragment blank.",
+      "check": "Check the repaired edge does not invent letters or symbols."
+    },
+    {
+      "id": "grade-a-yellowed-print-gently",
+      "title": "Grade a yellowed print gently",
+      "category": "restoration",
+      "mode": "Edit",
+      "input": "A faded owned photo with a yellow cast",
+      "prompt": "Reduce the yellow cast and restore midtone separation, keeping shadows and highlights recoverable. Preserve clothes, expressions and the original framing.",
+      "check": "Compare skin and deep shadows to the source and retain a faithful version."
+    },
+    {
+      "id": "crop-and-straighten-a-scan",
+      "title": "Crop and straighten a scan",
+      "category": "restoration",
+      "mode": "Edit",
+      "input": "A photograph of an original drawing or hand-made print",
+      "prompt": "Straighten the paper edges and align the full drawing within a clean rectangle. Keep the whole work and untrimmed signed corner visible. Preserve the paper colour and marks.",
+      "check": "Confirm all four edges and the signature are still intact."
+    },
+    {
+      "id": "remove-sensor-spots-from-the-sky",
+      "title": "Remove sensor spots from the sky",
+      "category": "restoration",
+      "mode": "Edit",
+      "input": "A photo with small visible spots in the sky",
+      "prompt": "Remove just the circular spots on the marked sky area. Preserve clouds, the skyline and natural grain. Keep the framing unchanged.",
+      "check": "Zoom past the horizon to check that fine skyline edges were preserved."
+    },
+    {
+      "id": "restore-a-scratched-empty-border",
+      "title": "Restore a scratched empty border",
+      "category": "restoration",
+      "mode": "Edit",
+      "input": "A scan with visible scratches in the outer margin",
+      "prompt": "Repair scratches in the border using adjacent paper values. Restrict the repair to the margin. Preserve all content, paper size and corner details.",
+      "check": "Toggle scans and check repairs stay outside the image area."
+    },
+    {
+      "id": "reduce-glare-on-a-printed-card",
+      "title": "Reduce glare on a printed card",
+      "category": "restoration",
+      "mode": "Edit",
+      "input": "A photograph of a printed card with a mild reflection",
+      "prompt": "Reduce glare over the readable parts of the card while maintaining its original colour and typography. Leave any text obscured beyond recovery for manual transcription.",
+      "check": "Compare known words to the card and mark any remaining unreadable areas."
+    },
+    {
+      "id": "remove-jpeg-ringing-around-text",
+      "title": "Remove JPEG ringing around text",
+      "category": "restoration",
+      "mode": "Edit",
+      "input": "A compressed poster and a separate verified copy transcript",
+      "prompt": "Reduce halos at letter edges, using the verified transcript only to preserve exact text. Retain the layout, type weight and background. Avoid guessing any missing words.",
+      "check": "Run a manual text comparison after the cleanup."
+    },
+    {
+      "id": "recover-a-clean-backdrop-from-a-scan",
+      "title": "Recover a clean backdrop from a scan",
+      "category": "restoration",
+      "mode": "Edit",
+      "input": "An owned print with a worn light background",
+      "prompt": "Even out the backdrop while preserving the edges and texture of the print itself. Keep the sharpness and saturation of the foreground close to the source.",
+      "check": "Compare the edge of the ink at 100% and check for an artificial halo."
+    },
+    {
+      "id": "prepare-a-transparent-archive-cut-out",
+      "title": "Prepare a transparent archive cut-out",
+      "category": "restoration",
+      "mode": "Edit",
+      "input": "An owned archive object photo against a cluttered background",
+      "prompt": "Place the object on a transparent background and preserve visible wear and handwritten marks. Keep the edges with natural unevenness rather than making them smooth.",
+      "check": "Record the source and verify the crop did not erase original physical marks."
+    },
+    {
+      "id": "one-region-edit-audit",
+      "title": "One-region edit audit",
+      "category": "rapid-workflows",
+      "mode": "Edit",
+      "input": "A source image and a copy marked with the target edit region",
+      "prompt": "Apply [CHANGE] only inside the marked region. Keep everything else, including camera, lighting and other printed details. Return a clean version without the marking.",
+      "check": "Toggle with the source and inspect anything near the boundary."
+    },
+    {
+      "id": "test-multi-turn-drift",
+      "title": "Test multi-turn drift",
+      "category": "rapid-workflows",
+      "mode": "Multi-turn",
+      "input": "One reference image with distinctive landmarks",
+      "prompt": "First change the accent colour. In a second turn move one prop. In a third turn restore the first accent colour and retain the prop move. Refer to the first image for untouched details.",
+      "check": "Compare all four versions and log the first unintended change."
+    },
+    {
+      "id": "compare-two-lighting-prompts",
+      "title": "Compare two lighting prompts",
+      "category": "rapid-workflows",
+      "mode": "Create",
+      "input": "Two distinct lighting briefs and one product or subject reference",
+      "prompt": "Create an output with lighting recipe one only: [LIGHTING A]. Duplicate the base reference for recipe two: [LIGHTING B]. Make the shot, crop and subject consistent enough to compare.",
+      "check": "Log differences in subject identity or pose as well as lighting."
+    },
+    {
+      "id": "test-a-single-reference-against-several",
+      "title": "Test a single reference against several",
+      "category": "rapid-workflows",
+      "mode": "Reference",
+      "input": "One primary reference and two supplementary views",
+      "prompt": "Create the requested [IMAGE] using only reference A. Repeat as an independent job with A, B and C. Keep all other instructions the same.",
+      "check": "Compare visual fidelity on one marked detail and give each job an explicit label."
+    },
+    {
+      "id": "make-a-before-and-after-comparison-plate",
+      "title": "Make a before-and-after comparison plate",
+      "category": "rapid-workflows",
+      "mode": "Create",
+      "input": "One original and one verified edited image",
+      "prompt": "Arrange the two supplied images on a comparison plate with matching scale and crop. Label the images only “BEFORE” and “AFTER”. Preserve the artwork itself.",
+      "check": "For an exact pixel comparison construct the plate in your layout editor without AI redrawing."
+    },
+    {
+      "id": "keep-an-asset-ready-for-wide-crop",
+      "title": "Keep an asset ready for wide crop",
+      "category": "rapid-workflows",
+      "mode": "Edit",
+      "input": "A dense thumbnail that needs multiple aspect ratios",
+      "prompt": "Expand the scene left and right with soft continuation. Keep the existing main subject intact and centred within the original crop. Retain the same light and floor plane.",
+      "check": "Overlay both crop guides and verify the subject survives both."
+    },
+    {
+      "id": "check-when-compression-affects-type",
+      "title": "Check when compression affects type",
+      "category": "rapid-workflows",
+      "mode": "Create",
+      "input": "A fixed phrase and a chosen export resolution",
+      "prompt": "Produce two restrained mockups with exactly “[PHRASE]”, one in large type and one in a small legible setting. Hold dimensions, layout and palette stable.",
+      "check": "Export both at the actual platform size and compare the smaller letters."
+    },
+    {
+      "id": "test-removal-and-shadow-repair",
+      "title": "Test removal and shadow repair",
+      "category": "rapid-workflows",
+      "mode": "Edit",
+      "input": "An object photo with a distinctive cast shadow",
+      "prompt": "Remove the object and its cast shadow. Preserve the position and shadows of nearby objects. Reconstruct the exposed floor using existing surface cues.",
+      "check": "Check for a leftover contact shadow and any disappearing neighbouring object."
+    },
+    {
+      "id": "prepare-a-simple-revision-brief",
+      "title": "Prepare a simple revision brief",
+      "category": "rapid-workflows",
+      "mode": "Edit",
+      "input": "A reference image and one target change",
+      "prompt": "Make a first edit of [CHANGE] and preserve the rest of the image. If the resulting crop, colour or small text shifts elsewhere, retry from the original with that specific region marked.",
+      "check": "Only replace the original after matching the target and checking side effects."
+    },
+    {
+      "id": "build-a-small-testing-matrix",
+      "title": "Build a small testing matrix",
+      "category": "rapid-workflows",
+      "mode": "Multi-turn",
+      "input": "Three input references for the same kind of job",
+      "prompt": "Run this prompt separately on each input: change only [TARGET] to [CHANGE] while preserving all other parts. Keep the output size and tools constant and label each result with its input name.",
+      "check": "Track which inputs succeed before scaling the workflow."
+    }
+  ],
+  "featured": [
+    {
+      "id": "move-the-table-lamp",
+      "label": "Move an object and update its shadow",
+      "source": "launch"
+    },
+    {
+      "id": "refract-a-title-through-glass",
+      "label": "Keep type editable behind glass",
+      "source": "launch"
+    },
+    {
+      "id": "extract-a-poster-into-useful-layers",
+      "label": "Split an image into useful layers",
+      "source": "flow"
+    },
+    {
+      "id": "make-a-sprite-atlas",
+      "label": "Plan a game sprite sheet",
+      "source": "launch"
+    }
+  ]
+}

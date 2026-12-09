@@ -30,6 +30,7 @@ FILES = (
           ('pottery-council', ('pottery-council-kit.zip', 'pottery-studio-brief.md',
                               'council-result.md', 'worksheet.md', 'headline-test.csv')),
           ('ffmpeg-speaker-crop', ('crop-path.json', 'run-recipe.txt')),
+          ('nano-banana-3', ('library.css', 'nano-banana-3-prompts.json', 'nano-banana-3-prompts.md')),
       )
       for name in ('index.html', *files)),
     f'{AUDIT}/sported.html',
