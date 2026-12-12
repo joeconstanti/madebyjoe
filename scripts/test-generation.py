@@ -14,7 +14,7 @@ class GenerationTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
-        for name in ('index.html', 'archive.html', 'makersclub.html', '404.html'):
+        for name in ('index.html', 'archive.html', '404.html'):
             shutil.copy2(ROOT / name, self.root / name)
         for name in ('css', 'fonts', 'js', 'media', 'resources', 'projects', 'scripts'):
             shutil.copytree(ROOT / name, self.root / name)

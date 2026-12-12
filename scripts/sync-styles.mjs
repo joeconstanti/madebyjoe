@@ -69,12 +69,11 @@ const resourceGuides = [
   'pottery-council', 'code-anime',
   'ffmpeg-speaker-crop', 'nano-banana-3',
 ].map(slug => `resources/${slug}/index.html`);
-for (const name of ['archive.html', 'makersclub.html', '404.html', 'resources/index.html', ...resourceGuides, ...projectPages]) {
+for (const name of ['archive.html', '404.html', 'resources/index.html', ...resourceGuides, ...projectPages]) {
   const path = new URL(name, root);
   const current = readFileSync(path, 'utf8');
-  const hasSharedFooter = name !== 'makersclub.html';
   if (!headerPattern.test(current)) throw new Error(`Missing shared header in ${name}`);
-  if (footerPattern.test(current) !== hasSharedFooter) {
+  if (!footerPattern.test(current)) {
     throw new Error(`Unexpected shared footer state in ${name}`);
   }
   let pageHeader = secondaryHeader;
@@ -84,7 +83,7 @@ for (const name of ['archive.html', 'makersclub.html', '404.html', 'resources/in
     pageHeader = secondaryHeader.replace('href="/resources/"', 'href="/resources/" aria-current="page"');
   }
   const withHeader = current.replace(headerPattern, () => pageHeader);
-  const generated = hasSharedFooter ? withHeader.replace(footerPattern, () => footer) : withHeader;
+  const generated = withHeader.replace(footerPattern, () => footer);
   pages.push([name, path, current, generated]);
 }
 

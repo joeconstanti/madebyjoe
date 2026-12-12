@@ -10,7 +10,6 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
 CANONICAL = 'https://madebyjoe.co/'
-MAKERSCLUB_CANONICAL = CANONICAL + 'makersclub'
 
 
 class Page(HTMLParser):
@@ -93,7 +92,7 @@ def validate(root=ROOT):
         raise SystemExit(f'Site root is not a directory: {root}')
     page = Page()
     sources = {}
-    for name in ('index.html', 'archive.html', 'makersclub.html', 'css/main.css', 'css/archive.css', 'sitemap.xml', 'robots.txt'):
+    for name in ('index.html', 'archive.html', 'css/main.css', 'css/archive.css', 'sitemap.xml', 'robots.txt'):
         sources[name] = check_local_path(
             root, root / name, page.errors, f'Missing site source: {name} in {root}'
         )
@@ -137,17 +136,12 @@ def validate(root=ROOT):
     }
     directories = {'resources/', 'projects/samsung-space-selfie/',
                    'projects/audi-red-blue/', 'projects/portfolio-dither/'} | resource_routes
-    expected = {CANONICAL, MAKERSCLUB_CANONICAL, CANONICAL + 'archive',
+    expected = {CANONICAL, CANONICAL + 'archive',
                 *(CANONICAL + route for route in directories)}
     if set(locations) != expected or len(locations) != len(expected):
         page.errors.append('Sitemap must list each canonical page and resource hub landing page once')
     if page.canonicals != [CANONICAL]:
         page.errors.append('Expected exactly one homepage canonical matching the sitemap URL in the head')
-    makersclub = Page()
-    makersclub.feed(sources['makersclub.html'].read_text(encoding='utf-8'))
-    if makersclub.canonicals != [MAKERSCLUB_CANONICAL]:
-        makersclub.errors.append('Expected exactly one Makersclub canonical matching the sitemap URL in the head')
-    page.errors.extend(makersclub.errors)
     archive = Page()
     archive.feed(sources['archive.html'].read_text(encoding='utf-8'))
     if archive.canonicals != [CANONICAL + 'archive']:

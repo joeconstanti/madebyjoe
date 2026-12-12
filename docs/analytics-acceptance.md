@@ -97,11 +97,10 @@ processes or if the report is unavailable. Google's
 and [data freshness guide](https://support.google.com/analytics/answer/11198161)
 describe the report and processing windows.
 
-## 5. Resource and workshop actions
+## 5. Resource and contact actions
 
-In the clean visitor session, download `crop-path.json` from the FFmpeg recipe,
-then open the Makersclub deck link. Expect one `resource_download` and one
-`workshop_material_click` respectively. Check `link_domain`, `link_url` and
+In the clean visitor session, download `crop-path.json` from the FFmpeg recipe.
+Expect one `resource_download`. Check `link_domain`, `link_url` and
 the page location. Check `contact_intent` for both clipboard success and the
 mail link fallback. Use DebugView for event details, then use the processed
 campaign report to confirm attribution. Count `contact_intent` as intent to
