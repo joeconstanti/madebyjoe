@@ -157,9 +157,11 @@ def validate(root=ROOT):
         elif url.fragment and unquote(url.fragment) not in archive.ids:
             archive.errors.append(f'Missing archive fragment: {reference}')
     page.errors.extend(archive.errors)
-    for route in sorted(directories):
-        target = check_local_path(root, root / route / 'index.html', page.errors,
-                                  f'Missing sitemap page: /{route}')
+    # The temporary reel is shared by direct link and stays out of the sitemap.
+    landing_pages = {route: root / route / 'index.html' for route in sorted(directories)}
+    landing_pages['reel'] = root / 'reel.html'
+    for route, source in landing_pages.items():
+        target = check_local_path(root, source, page.errors, f'Missing landing page: /{route}')
         if not target:
             continue
         linked = Page()

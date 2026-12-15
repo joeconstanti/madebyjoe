@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 AUDIT = 'clients/audits'
 SPORTED_ASSETS = f'{AUDIT}/sported-assets'
 FILES = (
-    '.htaccess', 'index.html', 'archive.html', '404.html', 'robots.txt', 'sitemap.xml',
+    '.htaccess', 'index.html', 'archive.html', 'reel.html', '404.html', 'robots.txt', 'sitemap.xml',
     'projects/samsung-space-selfie/index.html', 'projects/audi-red-blue/index.html',
     'projects/portfolio-dither/index.html',
     'resources/index.html',
@@ -44,6 +44,10 @@ FILES = (
 DIRECTORIES = ('css', 'fonts', 'img', 'js', 'media')
 
 
+def ignore_working_files(folder, names=()):
+    return {'reel'} if Path(folder) == ROOT / 'media' else set()
+
+
 def stage(destination):
     destination = Path(destination).resolve()
     if destination == ROOT or ROOT in destination.parents or destination in ROOT.parents:
@@ -63,7 +67,12 @@ def stage(destination):
         source = ROOT / name
         paths = [source]
         if source.is_dir() and not source.is_symlink():
-            paths.extend(source.rglob('*'))
+            for child in source.iterdir():
+                if child.name in ignore_working_files(source):
+                    continue
+                paths.append(child)
+                if child.is_dir() and not child.is_symlink():
+                    paths.extend(child.rglob('*'))
         for path in paths:
             if path.is_symlink():
                 raise ValueError(f'Symbolic links are not public assets: {path.relative_to(ROOT)}')
@@ -75,7 +84,8 @@ def stage(destination):
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / name, target)
     for name in DIRECTORIES:
-        shutil.copytree(ROOT / name, destination / name)
+        shutil.copytree(ROOT / name, destination / name,
+                        ignore=ignore_working_files)
     print(f'Staged public files in {destination}')
 
 

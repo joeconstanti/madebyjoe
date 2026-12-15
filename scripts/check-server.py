@@ -90,6 +90,10 @@ def check(base):
     request('/media/v2/aut-pipes.webp', mime='image/webp', revalidate=True)
     request('/media/v2/aut-pipes.mp4', mime='video/mp4', revalidate=True)
     request('/media/v2/aut-pipes.mp4', status=206, mime='video/mp4', byte_range=(0, 15))
+    request('/reel', mime='text/html', revalidate=True, security='document',
+            body_contains=(b'<link rel="canonical" href="https://madebyjoe.co/reel">',
+                           b'/media/showreel/madebyjoe-2026-v18.mp4'))
+    request('/media/showreel/madebyjoe-2026-v18.mp4', status=206, mime='video/mp4', byte_range=(0, 15))
     request('/robots.txt', revalidate=True)
     request('/sitemap.xml', revalidate=True)
     for path in ['/README.md', '/PLAN.md', '/archive/index_v1.html', '/scripts/subset-fonts.py',

@@ -162,6 +162,10 @@ ErrorDocument 404 /404.html
     RewriteRule ^archive(?:\.html|/)$ /archive [R=301,L]
     RewriteRule ^archive$ archive.html [END]
 
+    RewriteCond %{THE_REQUEST} \s/+reel(?:\.html|/)[?\s]
+    RewriteRule ^reel(?:\.html|/)$ /reel [R=301,L]
+    RewriteRule ^reel$ reel.html [END]
+
     # Serve the staged HTML at its extensionless public URL.
     RewriteRule ^clients/audits/sported$ clients/audits/sported.html [END]
 </IfModule>

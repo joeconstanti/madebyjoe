@@ -58,16 +58,20 @@ class HeaderTests(unittest.TestCase):
                     headers['Location'] = 'https://madebyjoe.co/?test=1'
                 elif path not in ('/', '/css/main.css', '/js/main.js', '/media/v2/aut-pipes.webp',
                                   '/media/v2/aut-pipes.mp4', '/robots.txt', '/sitemap.xml',
+                                  '/reel', '/media/showreel/madebyjoe-2026-v18.mp4',
                                   '/404.html', '/img/OG.jpg', '/clients/audits/sported') and not worker:
                     response.code = 404
                 if path == '/definitely-missing-mbj-page' and custom_404:
                     response.body = b'<h1>Page not found</h1><a href="/">Back to madebyjoe</a>'
+                elif path == '/reel':
+                    response.body = (b'<link rel="canonical" href="https://madebyjoe.co/reel">'
+                                     b'<video src="/media/showreel/madebyjoe-2026-v18.mp4"></video>')
                 elif path == '/404.html':
                     response.body = b'<meta name="robots" content="noindex">'
                 elif path == '/clients/audits/sported':
                     response.body = (b'<title>Sported</title>'
                                      b'<link rel="canonical" href="https://madebyjoe.co/clients/audits/sported">')
-                if (path == '/media/v2/aut-pipes.mp4' and request.get_method() == 'GET'
+                if (path.endswith('.mp4') and request.get_method() == 'GET'
                         and request.get_header('Range') == 'bytes=0-15'):
                     response.code = 206
                     headers['Content-Range'] = 'bytes 0-15/925504'

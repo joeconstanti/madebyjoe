@@ -69,7 +69,7 @@ const resourceGuides = [
   'pottery-council', 'code-anime',
   'ffmpeg-speaker-crop', 'nano-banana-3',
 ].map(slug => `resources/${slug}/index.html`);
-for (const name of ['archive.html', '404.html', 'resources/index.html', ...resourceGuides, ...projectPages]) {
+for (const name of ['archive.html', 'reel.html', '404.html', 'resources/index.html', ...resourceGuides, ...projectPages]) {
   const path = new URL(name, root);
   const current = readFileSync(path, 'utf8');
   if (!headerPattern.test(current)) throw new Error(`Missing shared header in ${name}`);

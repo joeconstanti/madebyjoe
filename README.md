@@ -28,10 +28,16 @@ node scripts/sync-styles.mjs
 This embeds first-view CSS, font subsets, the hero renderer, analytics bootstrap
 and enhancement script in `index.html`. Edit the shared header and footer in
 `index.html` and their styles in `css/site-chrome.css`. The same command copies
-the shared markup to the archive and 404 pages. Edit other page
+the shared markup to the archive, reel and 404 pages. Edit other page
 content directly. After
 copy changes, run `python3 scripts/subset-fonts.py` (requires fonttools and brotli),
 then sync again. Keep original fonts as subset sources.
+
+## Showreel
+
+The link-only page is at `/reel` on Apache and `/reel.html` on the Python server.
+Keep edit files in the ignored `media/reel/` folder. Only the playback copy belongs
+in `media/showreel/`. Update the poster and share image together when replacing it.
 
 ## Work archive
 
@@ -127,7 +133,7 @@ stages an explicit public-only directory and uploads that directory with FTP.
 Production uploads are serialized and are not canceled mid-transfer. The workflow
 uses repository FTP secrets; never place credentials in source or logs.
 
-Public files are `.htaccess`, `index.html`, `404.html`, `robots.txt`, `sitemap.xml`, and the
+Public files are `.htaccess`, `index.html`, `archive.html`, `reel.html`, `404.html`, `robots.txt`, `sitemap.xml`, and the
 `css`, `fonts`, `img`, `js`, and `media` directories. The FTP workflow also includes
 `clients/audits/sported.html` and its explicitly listed PNG and Lighthouse metric
 extracts. Agent folders, docs, scripts,

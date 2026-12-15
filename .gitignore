@@ -1,3 +1,6 @@
+# Local reel sources, renders and edit caches
+/media/reel/
+
 # macOS system files
 .DS_Store
 .DS_Store?

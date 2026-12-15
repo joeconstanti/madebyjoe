@@ -1,0 +1,75 @@
+.skip { position: fixed; top: 1rem; left: 1rem; z-index: 51; padding: .5rem; background: var(--ink); }
+.skip:not(:focus) { transform: translateY(-200%); }
+.reel {
+  width: min(100% - 2 * var(--pad), 1600px, max(60vw, (100svh - 218px) * 16 / 9));
+  margin-inline: auto;
+  padding-block: max(86px, 9svh) clamp(50px, 7svh, 100px);
+}
+.reel__title, .reel__credits {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--gap);
+}
+.reel__title { margin-bottom: clamp(16px, 2.5svh, 32px); }
+.reel__title h1 {
+  font-size: clamp(42px, min(6.4vw, 8svh), 106px);
+  font-weight: 450;
+  letter-spacing: -.055em;
+  line-height: .98;
+}
+.reel__title em { color: var(--signal); }
+.reel__title time, .reel__credits {
+  font: 400 var(--fs-mono)/1.4 var(--mono);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.reel__player { position: relative; }
+.reel__player video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: 6px;
+}
+.reel__play {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+}
+.reel__play svg {
+  display: block;
+  width: clamp(60px, 7vw, 108px);
+  margin: auto;
+  box-sizing: border-box;
+  aspect-ratio: 1;
+  border: clamp(18px, 2.1vw, 32px) solid transparent;
+  border-radius: 50%;
+  background: var(--signal);
+  fill: var(--ink);
+  transition: background .2s;
+}
+.reel__play:is(:hover, :focus-visible) svg { background: var(--paper); }
+.reel__credits { margin-top: 16px; flex-wrap: wrap; }
+.reel__credits p { color: var(--mute); }
+.reel__credits a { color: var(--paper); }
+.reel__credits p a { margin-left: .6em; }
+.reel__credits span, .reel__credits a:hover { color: var(--signal); }
+@media (max-width: 760px) {
+  .reel { width: calc(100% - 2 * var(--pad)); padding-block: 116px 72px; }
+  .reel__credits { font-size: 10px; }
+}
+@media (max-width: 760px) and (orientation: portrait) {
+  .reel { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .reel { width: min(100% - 2 * var(--pad), (100svh - 112px) * 16 / 9); padding-top: 58px; }
+  .reel__title { margin-bottom: 10px; }
+  .reel__title h1 { font-size: 30px; }
+}
