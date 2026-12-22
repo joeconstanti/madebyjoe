@@ -151,7 +151,7 @@ ErrorDocument 404 /404.html
     RewriteRule ^clients/audits/sported(?:\.html|/)$ https://madebyjoe.co/clients/audits/sported [R=301,L]
 
     # Send current and legacy Makersclub links directly to Skool.
-    RewriteRule ^(?:makersclub(?:\.html)?|skool)/?$ https://www.skool.com/makersclub-4087/ [R=301,L,QSD]
+    RewriteRule ^(?:makersclub(?:\.html)?|skool)/?$ https://skool.com/makersclub [R=301,L,QSD]
 
     # Preserve paths and query parameters when removing www.
     RewriteCond %{HTTP_HOST} ^www\.madebyjoe\.co(?::[0-9]+)?$ [NC]
