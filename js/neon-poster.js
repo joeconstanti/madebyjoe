@@ -3,6 +3,7 @@
   document.querySelectorAll('.neon-poster').forEach(poster => {
     const video = poster.querySelector('.poster-video');
     const button = poster.closest('article')?.querySelector('.poster-toggle');
+    const smallScreen = video.dataset.smallSrc ? matchMedia('(max-width: 767px)') : null;
     let visible = false;
     let choice;
 
@@ -20,7 +21,11 @@
         video.pause();
         return;
       }
-      if (!video.getAttribute('src')) video.src = video.dataset.src;
+      const source = smallScreen?.matches ? video.dataset.smallSrc : video.dataset.src;
+      if (video.getAttribute('src') !== source) {
+        video.classList.remove('has-frame');
+        video.src = source;
+      }
       video.play().catch(updateButton);
     }
 
@@ -42,6 +47,7 @@
     });
     observer.observe(poster);
     document.addEventListener('visibilitychange', update);
+    smallScreen?.addEventListener('change', update);
     function followMotionPreference() {
       choice = undefined;
       update();

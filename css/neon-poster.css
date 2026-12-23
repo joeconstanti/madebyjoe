@@ -1,6 +1,6 @@
 .neon-poster { position: relative; }
 .neon-poster { overflow: hidden; background: #0d1018; }
-.neon-poster > img { display: block; width: 100%; height: auto; }
+.neon-poster > img, .neon-poster picture img { display: block; width: 100%; height: auto; }
 .neon-poster-tile.entry-art > img {
   aspect-ratio: 8 / 5;
   object-fit: contain;
