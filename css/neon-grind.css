@@ -13,7 +13,7 @@ a:focus-visible, video:focus-visible {
   outline-offset: 5px;
 }
 h1 { margin: 0; }
-h1 img { display: block; width: 100%; height: auto; max-height: 58svh; object-fit: cover; }
+h1 img { display: block; width: 100%; height: auto;  }
 .hero-copy {
   padding: clamp(1.2rem, 5vw, 5rem);
   background: linear-gradient(90deg, #100d16ee, #100d1688), url('../img/neon-grind/blue-line.jpg') center / cover;
@@ -27,8 +27,9 @@ h1 img { display: block; width: 100%; height: auto; max-height: 58svh; object-fi
 .intro { max-width: 37ch; font-size: clamp(1rem, 2vw, 1.35rem); line-height: 1.5; }
 .downloads { display: flex; flex-wrap: wrap; gap: .75rem; }
 .downloads a {
-  display: grid;
-  gap: .2rem;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
   padding: .8rem 1.2rem;
   border: 1px solid var(--accent);
   background: #1a101c;
@@ -192,3 +193,8 @@ body { padding-top: 3.25rem; }
   .city-motion, .rider-options button { transition: none; }
   .rider-media video.active, .rider-title h3.enter { animation: none; }
 }
+
+.downloads svg { flex: 0 0 1.45rem; width: 1.45rem; height: 1.45rem; }
+.downloads a:nth-child(2) svg { color: #79e99b; }
+.downloads a:nth-child(2):hover svg { color: #17613c; }
+.downloads small { display: block; margin-top: .15rem; }

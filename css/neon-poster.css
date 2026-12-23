@@ -1,0 +1,47 @@
+.neon-poster { position: relative; overflow: hidden; isolation: isolate; }
+.neon-poster > img { display: block; }
+.neon-poster-tile.entry-art > img { aspect-ratio: 8 / 5; transform: none; }
+.poster-effects, .poster-effects > span { position: absolute; inset: 0; pointer-events: none; }
+.poster-effects { overflow: hidden; opacity: 0; }
+.neon-poster-tile .poster-effects { inset: 12.67% 0; }
+.neon-poster.is-playing .poster-effects { opacity: 1; }
+.neon-poster .poster-effects > span { animation-play-state: paused; }
+.neon-poster.is-playing .poster-effects > span { animation-play-state: running; }
+.poster-effects > .poster-rain {
+  inset: -30% -6% 0;
+  background:
+    repeating-linear-gradient(103deg, transparent 0 31px, #b8eaff22 32px, transparent 33px 69px),
+    repeating-linear-gradient(103deg, transparent 0 67px, #a4dfff19 68px, transparent 69px 111px);
+  mask-image: repeating-linear-gradient(180deg, transparent 0 15%, #000 20%, transparent 23% 37%);
+  animation: neon-rain .8s linear infinite;
+}
+.poster-title {
+  mask: url('../img/neon-grind/title-mask.png') center / 100% 100%;
+  background: linear-gradient(112deg, transparent 44%, #fff3a9a0 49%, #fff 50%, transparent 54%) -135% 0 / 48% 100% no-repeat;
+  mix-blend-mode: screen;
+  animation: neon-letter-light 6s ease-in-out infinite;
+}
+.poster-lights {
+  background:
+    radial-gradient(ellipse at 59.4% 49.4%, #c4ffffcc, #27ddff5c .75%, transparent 2.2%),
+    radial-gradient(ellipse at 79% 13%, transparent 4%, #ffb23f25 8%, transparent 14%),
+    radial-gradient(circle at 37% 71%, #5fffff9c 0 .12%, transparent .32%),
+    radial-gradient(circle at 88% 39%, #ff6dc8af 0 .1%, transparent .28%),
+    radial-gradient(circle at 9% 82%, #54e8ffaf 0 .12%, transparent .32%);
+  mix-blend-mode: screen;
+  animation: neon-lights 4.1s ease-in-out infinite;
+}
+@keyframes neon-rain { to { transform: translate(-2.15%, 15%); } }
+@keyframes neon-letter-light {
+  0%, 15% { background-position: -135% 0; }
+  43%, 100% { background-position: 180% 0; }
+}
+@keyframes neon-lights {
+  0%, 100% { opacity: .18; }
+  48% { opacity: .35; }
+  53% { opacity: .82; }
+  60% { opacity: .32; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .neon-poster.is-playing .poster-effects { display: none; }
+}

@@ -71,6 +71,8 @@
 
   function setPaused(value) {
     paused = value;
+    document.documentElement.dataset.neonMotion = paused ? 'paused' : 'playing';
+    document.dispatchEvent(new Event('neon-motion-change'));
     toggle.textContent = paused ? 'Play motion' : 'Pause motion';
     if (paused) city.classList.remove('ready');
     updateCity();
