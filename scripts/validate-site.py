@@ -108,6 +108,8 @@ def validate(root=ROOT):
         target = root / unquote(url.path).lstrip('/') if url.path else homepage
         if url.path == '/archive':
             target = sources['archive.html']
+        elif url.path == '/reel':
+            target = root / 'reel.html'
         path = check_local_path(
             root, target, page.errors, f'Missing local asset: {reference}', require_file=resource
         )
@@ -158,7 +160,7 @@ def validate(root=ROOT):
         elif url.fragment and unquote(url.fragment) not in archive.ids:
             archive.errors.append(f'Missing archive fragment: {reference}')
     page.errors.extend(archive.errors)
-    # The temporary reel is shared by direct link and stays out of the sitemap.
+    # The reel is linked from the homepage but is noindex, so it stays out of the sitemap.
     landing_pages = {route: root / route / 'index.html' for route in sorted(directories)}
     landing_pages['neon-grind'] = root / 'neon-grind.html'
     landing_pages['reel'] = root / 'reel.html'
