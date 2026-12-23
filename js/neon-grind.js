@@ -6,7 +6,6 @@
   const title = section.querySelector('h3');
   const index = section.querySelector('.rider-index');
   const count = section.querySelector('.rider-count');
-  const toggle = section.querySelector('.motion-toggle');
   const city = document.querySelector('.city-motion');
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   const colors = ['#ffcb2f', '#ff5834', '#57ead7', '#ff78c6', '#ffe282'];
@@ -71,9 +70,6 @@
 
   function setPaused(value) {
     paused = value;
-    document.documentElement.dataset.neonMotion = paused ? 'paused' : 'playing';
-    document.dispatchEvent(new Event('neon-motion-change'));
-    toggle.textContent = paused ? 'Play motion' : 'Pause motion';
     if (paused) city.classList.remove('ready');
     updateCity();
     updateRider();
@@ -89,9 +85,7 @@
     select(current + (event.key === 'ArrowRight' ? 1 : -1));
     options[current].focus();
   });
-  toggle.addEventListener('click', () => setPaused(!paused));
   preference.addEventListener('change', event => setPaused(event.matches));
-  setPaused(paused);
 
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {

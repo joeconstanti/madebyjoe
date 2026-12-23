@@ -2,11 +2,12 @@
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   document.querySelectorAll('.neon-poster').forEach(poster => {
     const video = poster.querySelector('.poster-video');
-    const button = poster.closest('.poster-frame, article').querySelector('.poster-toggle');
+    const button = poster.closest('article')?.querySelector('.poster-toggle');
     let visible = false;
     let choice;
 
     function updateButton() {
+      if (!button) return;
       const label = video.paused ? 'Play cover animation' : 'Pause cover animation';
       button.textContent = video.paused ? '▶' : 'Ⅱ';
       button.title = label;
@@ -14,8 +15,7 @@
     }
 
     function update() {
-      const defaultMotion = !preference.matches &&
-        document.documentElement.dataset.neonMotion !== 'paused';
+      const defaultMotion = !preference.matches;
       if (!visible || document.hidden || !(choice ?? defaultMotion)) {
         video.pause();
         return;
@@ -24,7 +24,7 @@
       video.play().catch(updateButton);
     }
 
-    button.addEventListener('click', () => {
+    button?.addEventListener('click', () => {
       choice = video.paused;
       update();
     });
@@ -34,7 +34,7 @@
     });
     video.addEventListener('pause', updateButton);
     video.addEventListener('error', () => video.classList.remove('has-frame'));
-    button.hidden = false;
+    if (button) button.hidden = false;
 
     const observer = new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
@@ -47,6 +47,5 @@
       update();
     }
     preference.addEventListener('change', followMotionPreference);
-    document.addEventListener('neon-motion-change', followMotionPreference);
   });
 })();
