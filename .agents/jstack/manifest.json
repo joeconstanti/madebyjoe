@@ -45,6 +45,31 @@
       "kind": "file",
       "sha256": "8319dbce40845ee9e370a0358d4bf395050b0727b79b3f1eb56b3498a34901a2"
     },
+    ".agents/skills/domain-modeling/ADR-FORMAT.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "944c92aa790e8fbdc9199640b170979abb8a34ba8d0fe18c2a01a63bce140ca0"
+    },
+    ".agents/skills/domain-modeling/GLOSSARY-FORMAT.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801"
+    },
+    ".agents/skills/domain-modeling/LICENSE": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    ".agents/skills/domain-modeling/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3"
+    },
+    ".agents/skills/domain-modeling/agents/openai.yaml": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+    },
     ".agents/skills/edit/SKILL.md": {
       "executable": false,
       "kind": "file",
@@ -53,22 +78,47 @@
     ".agents/skills/grill-with-docs/LICENSE": {
       "executable": false,
       "kind": "file",
-      "sha256": "76a245e05c0a0095013255ce936c756222faf20b92b29d22288284d6e24863ab"
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
     },
     ".agents/skills/grill-with-docs/SKILL.md": {
       "executable": false,
       "kind": "file",
-      "sha256": "35d73500f18b58ecd4564826cc9b191985c34ab620df21301c7bbd0cbea92950"
+      "sha256": "7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe"
+    },
+    ".agents/skills/grill-with-docs/agents/openai.yaml": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9"
     },
     ".agents/skills/grill/LICENSE": {
       "executable": false,
       "kind": "file",
-      "sha256": "76a245e05c0a0095013255ce936c756222faf20b92b29d22288284d6e24863ab"
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
     },
     ".agents/skills/grill/SKILL.md": {
       "executable": false,
       "kind": "file",
-      "sha256": "feb728d19d3edf602bc7a387e82d56be7afdd25efc1fcaeb99af9439e4572eba"
+      "sha256": "a258890f2c12ade09caf930f866d9b3d0ad073ddfb73a66fc66ba83987212032"
+    },
+    ".agents/skills/grill/agents/openai.yaml": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b"
+    },
+    ".agents/skills/grilling/LICENSE": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    ".agents/skills/grilling/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2"
+    },
+    ".agents/skills/grilling/agents/openai.yaml": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
     },
     ".agents/skills/pr/SKILL.md": {
       "executable": false,
@@ -123,7 +173,7 @@
     ".agents/skills/update-skills/SKILL.md": {
       "executable": false,
       "kind": "file",
-      "sha256": "23a6ab9a44a5616aa5dea2570436610510bf2790002f4b67515f847fb0a201bf"
+      "sha256": "e9c0a596edd5178afcc98c614d1d7359c3387edbbd3e85ee2864b27816e5b60e"
     },
     ".agents/skills/update-skills/agents/openai.yaml": {
       "executable": false,
@@ -161,6 +211,10 @@
       "kind": "link",
       "target": "../../.agents/skills/doctor"
     },
+    ".claude/skills/domain-modeling": {
+      "kind": "link",
+      "target": "../../.agents/skills/domain-modeling"
+    },
     ".claude/skills/edit": {
       "kind": "link",
       "target": "../../.agents/skills/edit"
@@ -172,6 +226,10 @@
     ".claude/skills/grill-with-docs": {
       "kind": "link",
       "target": "../../.agents/skills/grill-with-docs"
+    },
+    ".claude/skills/grilling": {
+      "kind": "link",
+      "target": "../../.agents/skills/grilling"
     },
     ".claude/skills/pr": {
       "kind": "link",
@@ -233,6 +291,11 @@
       "kind": "file",
       "sha256": "fd22a46e3b91586f8f41d1033ad883f65bd0800b5aa2a372b7b41689701641ea"
     },
+    ".cursor/commands/domain-modeling.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "256f560ebc7b8e8d4b074db17a819cd6c302e4e10956998b6f0a2c00c7ea0750"
+    },
     ".cursor/commands/edit.md": {
       "executable": false,
       "kind": "file",
@@ -247,6 +310,11 @@
       "executable": false,
       "kind": "file",
       "sha256": "0907804ea309089d5ecadad608dc7b445cefcc8219eaab98076a117472771a1f"
+    },
+    ".cursor/commands/grilling.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "fbd50b7ca8bb5b7fbf8e23dc9ad0dfb13c905cea8776acc8863af4c600e02308"
     },
     ".cursor/commands/pr.md": {
       "executable": false,
@@ -314,6 +382,10 @@
       "kind": "link",
       "target": "../../.agents/skills/doctor"
     },
+    ".cursor/skills/domain-modeling": {
+      "kind": "link",
+      "target": "../../.agents/skills/domain-modeling"
+    },
     ".cursor/skills/edit": {
       "kind": "link",
       "target": "../../.agents/skills/edit"
@@ -325,6 +397,10 @@
     ".cursor/skills/grill-with-docs": {
       "kind": "link",
       "target": "../../.agents/skills/grill-with-docs"
+    },
+    ".cursor/skills/grilling": {
+      "kind": "link",
+      "target": "../../.agents/skills/grilling"
     },
     ".cursor/skills/pr": {
       "kind": "link",
@@ -386,6 +462,11 @@
       "kind": "file",
       "sha256": "f9e46870762d3f932d88fce210329d5c2c68eca65aad837ab59390ce4b7a2068"
     },
+    ".gemini/commands/domain-modeling.toml": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a884988293bfbc57409b968a609e17a992f8b7b8ea6ae86ad3aa3b5435e109ca"
+    },
     ".gemini/commands/edit.toml": {
       "executable": false,
       "kind": "file",
@@ -400,6 +481,11 @@
       "executable": false,
       "kind": "file",
       "sha256": "89634fe11c9a82e7d5aea95cbb39238f4edec1803f3980afa98d1b40c034986e"
+    },
+    ".gemini/commands/grilling.toml": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d1a0e0af50321ea1bd69f4e3c018b0a9b246d32150eeb3fe6805c47d249f3bb3"
     },
     ".gemini/commands/pr.toml": {
       "executable": false,
@@ -467,6 +553,10 @@
       "kind": "link",
       "target": "../../.agents/skills/doctor"
     },
+    ".gemini/skills/domain-modeling": {
+      "kind": "link",
+      "target": "../../.agents/skills/domain-modeling"
+    },
     ".gemini/skills/edit": {
       "kind": "link",
       "target": "../../.agents/skills/edit"
@@ -478,6 +568,10 @@
     ".gemini/skills/grill-with-docs": {
       "kind": "link",
       "target": "../../.agents/skills/grill-with-docs"
+    },
+    ".gemini/skills/grilling": {
+      "kind": "link",
+      "target": "../../.agents/skills/grilling"
     },
     ".gemini/skills/pr": {
       "kind": "link",
@@ -539,6 +633,11 @@
       "kind": "file",
       "sha256": "fd22a46e3b91586f8f41d1033ad883f65bd0800b5aa2a372b7b41689701641ea"
     },
+    ".opencode/commands/domain-modeling.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "256f560ebc7b8e8d4b074db17a819cd6c302e4e10956998b6f0a2c00c7ea0750"
+    },
     ".opencode/commands/edit.md": {
       "executable": false,
       "kind": "file",
@@ -553,6 +652,11 @@
       "executable": false,
       "kind": "file",
       "sha256": "0907804ea309089d5ecadad608dc7b445cefcc8219eaab98076a117472771a1f"
+    },
+    ".opencode/commands/grilling.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "fbd50b7ca8bb5b7fbf8e23dc9ad0dfb13c905cea8776acc8863af4c600e02308"
     },
     ".opencode/commands/pr.md": {
       "executable": false,
@@ -620,6 +724,10 @@
       "kind": "link",
       "target": "../../.agents/skills/doctor"
     },
+    ".opencode/skills/domain-modeling": {
+      "kind": "link",
+      "target": "../../.agents/skills/domain-modeling"
+    },
     ".opencode/skills/edit": {
       "kind": "link",
       "target": "../../.agents/skills/edit"
@@ -631,6 +739,10 @@
     ".opencode/skills/grill-with-docs": {
       "kind": "link",
       "target": "../../.agents/skills/grill-with-docs"
+    },
+    ".opencode/skills/grilling": {
+      "kind": "link",
+      "target": "../../.agents/skills/grilling"
     },
     ".opencode/skills/pr": {
       "kind": "link",
@@ -674,6 +786,2457 @@
     }
   },
   "schema": 1,
+  "seo_files": {
+    ".agents/skills/claude-seo/.gitignore": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "cbc5e4b2bea59688f6fcfa91736b577e452b1c32f01bf1d2b00f0cb04666209d"
+    },
+    ".agents/skills/claude-seo/JSTACK-INSTALL.json": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6ecc5c28a4b6e265269fe276466fc7a99929db78461a536b5936d5b3e7592f4c"
+    },
+    ".agents/skills/claude-seo/LICENSE": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a42b3b0253cecea9af810c5207a67b0be8c9a0cfbf52b9302c3d26b063e7a86b"
+    },
+    ".agents/skills/claude-seo/README.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "70ad494bc22ff61906a227722adbb13d0cd92757671cdb6a613a50e0a0f6f3e2"
+    },
+    ".agents/skills/claude-seo/agents/seo-agentic.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e5a1ae655de833ee186beeb72fdadd46b77f271a077f5d588ddcd4849b65aeea"
+    },
+    ".agents/skills/claude-seo/agents/seo-backlinks.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ea6b27ea80c3cc9c1868ca443fc62a1549bad7599115c8f101ae733552d73973"
+    },
+    ".agents/skills/claude-seo/agents/seo-cluster.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "bf5f88329efcaf8e0db2d9ef2aaccd35a83411208d1e4f89ebd410d0e6435b73"
+    },
+    ".agents/skills/claude-seo/agents/seo-content.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a5663882c603d3e98f32971fc9c1f39bf04311a8988f1d8e734028f82f575cff"
+    },
+    ".agents/skills/claude-seo/agents/seo-dataforseo.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6481aea4c73109debab1539d0ad0966c2b73431e21bd8a5c9ce9d7bb83f1f92e"
+    },
+    ".agents/skills/claude-seo/agents/seo-drift.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a0ef8c5a3c014eebf72517805e4dc857272b697617df5dde5e7a8acb872a8a72"
+    },
+    ".agents/skills/claude-seo/agents/seo-ecommerce.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "648bcbba9d2bfd2de3840a9bd8ade22b6236bb4dffcac8af2d70569f0802f305"
+    },
+    ".agents/skills/claude-seo/agents/seo-flow.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "eea8f81469af57f707efdeb32bf58ceeaaedde758f9ce58e421172ce8edcb1fc"
+    },
+    ".agents/skills/claude-seo/agents/seo-geo.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7518733a01ab86cd58134e7927123f17e12d54a1bd73e27af6feb060a78e737a"
+    },
+    ".agents/skills/claude-seo/agents/seo-google.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d484cb53607c8201ca2bcf137d0797f21dd7fd0ffde253d7ad1f4ec0df87d3fa"
+    },
+    ".agents/skills/claude-seo/agents/seo-image-gen.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a700b4f98a6ddf5b6c419bcc392c4bd637afe517a84a45ef4815f9f24a03f9e3"
+    },
+    ".agents/skills/claude-seo/agents/seo-local.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9cb765ff181923baae240c7d19241b8ee30a1f53ec7f1439b03d490969b7b50e"
+    },
+    ".agents/skills/claude-seo/agents/seo-maps.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "af2e09436bd7a6464b2080dcb3da9964d5687ed9ef97ab085f5cd11581219184"
+    },
+    ".agents/skills/claude-seo/agents/seo-performance.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "63f3a32b79159a42cf54a114b4ca1024f00009bfe79867b5e24d23258e41901a"
+    },
+    ".agents/skills/claude-seo/agents/seo-posthog.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0c719c25cb23bcfdf4da080c2aa733d232c297849b73497e975330a567b79732"
+    },
+    ".agents/skills/claude-seo/agents/seo-schema.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a28154d639a721c97b488edd6eb5d71cf1637e94095c7c60ea063901bc404e85"
+    },
+    ".agents/skills/claude-seo/agents/seo-sitemap.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "377b353193be05bef76e348b2964fd7cd709dcce238ddd304ad23bbb365a95d1"
+    },
+    ".agents/skills/claude-seo/agents/seo-sxo.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9f52c5b959308fc2314666658dd7ec298831f4468330cff434c97874d36068cb"
+    },
+    ".agents/skills/claude-seo/agents/seo-technical.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "3d69eb679b120b11aa26704459394c1d16f5078c95ce7cf8e339104937a879e0"
+    },
+    ".agents/skills/claude-seo/agents/seo-visual.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "84d021aacd2011c2decbd139c4d15679144694d2c0a2e9a0f158e37f8928e6c3"
+    },
+    ".agents/skills/claude-seo/assets/cover.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "2f31636addfe29d202380d94f97f48ff7b9b27d17589523b236d19b4fefb29ba"
+    },
+    ".agents/skills/claude-seo/assets/framework.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "2616f676c0fb7724b3b89607abd539deba717755e928b5cd6fdb2bffb5709f63"
+    },
+    ".agents/skills/claude-seo/assets/growth-3-months.png": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "056ec36ff5039223d6dc5b2a8a0f08f0e2e1f9465b90a146e0aa3f5932524d88"
+    },
+    ".agents/skills/claude-seo/assets/readme/btn-hub.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "707131773a25dd92e3be49d1422b9fb5d2f6fef574d13bf27bf1c77618690cf6"
+    },
+    ".agents/skills/claude-seo/assets/readme/btn-pro.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "99c7443ee36286cc1608dadbff0f23fc84ded2605a140769960838ae15844c22"
+    },
+    ".agents/skills/claude-seo/assets/readme/btn-youtube.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7165a437271af2f2e0be290aefd1da46d91641ae331f6f31f1216cb1a36a46a8"
+    },
+    ".agents/skills/claude-seo/assets/readme/homies-tour.jpg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "bcf66286ca6b6b4bf7401107768214fe0eae34ec0559a7354dbb16ea0571bff0"
+    },
+    ".agents/skills/claude-seo/assets/readme/screen.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "416f8ad61d3a799a0675ecab00f07527de696ed94717b3adb5551bd870c766c7"
+    },
+    ".agents/skills/claude-seo/assets/readme/v3/credits.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e895ad3ea19d10857850f4cd27232420f7df34223e7248e5bf0308a722991b8f"
+    },
+    ".agents/skills/claude-seo/assets/readme/v3/hero.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6c794bef65182f0ea7c75a2b5c8b7cf4f858446414bcc05dd5e65c5814d964be"
+    },
+    ".agents/skills/claude-seo/assets/readme/v3/install.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "2e9022369fd8f0de75ef9ab4c5173d138e9710f1304899bae3acd115d6461873"
+    },
+    ".agents/skills/claude-seo/assets/readme/v3/map.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0e631bd7eaa907f4002fc23c7a87df0de89fb69e1e6de11ac1134ae96b41bda7"
+    },
+    ".agents/skills/claude-seo/assets/readme/v3/plat-unix.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "376ff1e5e49434030963d765460cc3d212d1bbb2df3f7a0c6f7c66dfa67fdb37"
+    },
+    ".agents/skills/claude-seo/assets/readme/v3/plat-win.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "560b128d4f7c2eb59e70bded0db77d442bb7fe0a7fd290a06675b4207e42cf6c"
+    },
+    ".agents/skills/claude-seo/assets/readme/v3/shop.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d2073bcda432a87ed7b1e0d10d6773d15e5a77ad70547f631770bd68604c8cc3"
+    },
+    ".agents/skills/claude-seo/assets/readme/v3/team.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0abd9f72890c5850e249d2bb292b453975aa9404b41bb22d07bd11afcf04e4e1"
+    },
+    ".agents/skills/claude-seo/assets/signal-flow.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "24d7da830835f42e9495a9ffac24aff1569837a57e52ac9a190ccefb01a0c740"
+    },
+    ".agents/skills/claude-seo/assets/sub-skills.svg": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "1ad8f2cc3b3e7ae12b784774e2ab689f82ef39622d808c5ab69142f29f1a1a47"
+    },
+    ".agents/skills/claude-seo/data/google-updates.json": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "22aa2c64a99e95c857b1318deba10183a6597da59538555b654f3cdd977bad2b"
+    },
+    ".agents/skills/claude-seo/extensions/ahrefs/docs/AHREFS-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b66544d9ef634e9d95d0c4b194b232a56a4e7c78fe5aace576ce5b7c507315d1"
+    },
+    ".agents/skills/claude-seo/extensions/ahrefs/install.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "37679f2de440e6e0b62d9a9e21acb638c4add29c65da783eafe26065a70d4ecc"
+    },
+    ".agents/skills/claude-seo/extensions/ahrefs/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "075c47fda331746db31f4ece0995bcbfd56ad5de3911845fbacde34606835b82"
+    },
+    ".agents/skills/claude-seo/extensions/ahrefs/skills/seo-ahrefs/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6c73a9e7d338be01f43f5caa0e1ea6e074de9023c47a268919ea68eb391c4e30"
+    },
+    ".agents/skills/claude-seo/extensions/ahrefs/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "4af70833d6e964e0901d23d430b23d6eacdee500dd4301fece09b7d2f8f69b05"
+    },
+    ".agents/skills/claude-seo/extensions/banana/README.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "351b89d4afe6a92cb9f1b1cebb76924244e5566639bccc21de53f6a0938fd47f"
+    },
+    ".agents/skills/claude-seo/extensions/banana/agents/seo-image-gen.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a700b4f98a6ddf5b6c419bcc392c4bd637afe517a84a45ef4815f9f24a03f9e3"
+    },
+    ".agents/skills/claude-seo/extensions/banana/docs/BANANA-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "01cc1c7228812b7eaf2bd85c76a25542cc2adf538bbcd42acfdac6960d5c0179"
+    },
+    ".agents/skills/claude-seo/extensions/banana/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "0fab461c233662630fb8603fbacccb551a18bf654697bccd11be817622caaf81"
+    },
+    ".agents/skills/claude-seo/extensions/banana/references/cost-tracking.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "c86d39096a802044968f3810cda9427bf00e7abc680bba86cc1f296996405cf8"
+    },
+    ".agents/skills/claude-seo/extensions/banana/references/gemini-models.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "70ce6409bef8ea0ed5b301118514109c634d61b5831928714d4c95a8d0a07a94"
+    },
+    ".agents/skills/claude-seo/extensions/banana/references/mcp-tools.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d1b6aca6bbc9fa6f2265c26a519e0ac656ecf366be5f6d4b56bb5e5a9d577343"
+    },
+    ".agents/skills/claude-seo/extensions/banana/references/post-processing.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "73f0ad0fff971ad1ec3abf2710d18eaa1c273ca298342b99af09afbecafa9609"
+    },
+    ".agents/skills/claude-seo/extensions/banana/references/presets.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "074b2a54deae13cf9f1a79915cdad6ecd655658222b53dc10d2d312c637c9693"
+    },
+    ".agents/skills/claude-seo/extensions/banana/references/prompt-adaptation-safety.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b985df3778b253d2de7e4b10ef6b692d56f205ab2ba4df838d42a3442cf387e5"
+    },
+    ".agents/skills/claude-seo/extensions/banana/references/prompt-engineering.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "891189574160c110cb7b146a86033ccb2257f73cc99ad823d281ce993e15ed66"
+    },
+    ".agents/skills/claude-seo/extensions/banana/references/prompt-templates.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "add34be91b831cf97492cddc8f33af16785e672060f042144f9639eb4850788a"
+    },
+    ".agents/skills/claude-seo/extensions/banana/references/seo-image-presets.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6ca2e3fd53a65adb2a8fbd9697ab04c544836a10bd4d5995420416916dc53c5d"
+    },
+    ".agents/skills/claude-seo/extensions/banana/scripts/batch.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "658ef4c496e4ffd3d55ad34b2725291bcc9b2ecc4f72392eb7af42d4109d068e"
+    },
+    ".agents/skills/claude-seo/extensions/banana/scripts/cost_tracker.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "dde30dd80c1597b82122cb34f3cc5c285270bac6fa64405e6352d6259f3b4876"
+    },
+    ".agents/skills/claude-seo/extensions/banana/scripts/edit.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "93b3d880d8d40cab8a9f66cbe86d37bbcc8cb3c1b5943585c4346c29eb8a81ee"
+    },
+    ".agents/skills/claude-seo/extensions/banana/scripts/generate.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "f241298d2e473b301097c06ccb0334361f43c7a86bb44331b9df98d61a6e65c9"
+    },
+    ".agents/skills/claude-seo/extensions/banana/scripts/presets.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "5f5a063fa4b8d340fdb1e3657d40226f30a6a847fc79a55217a02fb5b2657a99"
+    },
+    ".agents/skills/claude-seo/extensions/banana/scripts/setup_mcp.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "8c18f56f7a2597f3ba36c139289c100614741c4b774243235fbd8b340e7e685b"
+    },
+    ".agents/skills/claude-seo/extensions/banana/scripts/validate_setup.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "a1e71a5afdd3fe975b94e9f14dad87d713703a3b030f40f895685cf23221c71b"
+    },
+    ".agents/skills/claude-seo/extensions/banana/skills/seo-image-gen/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/extensions/banana/skills/seo-image-gen/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9b624578db005d630dd8806f683bb34865c84467774b377fe0b308424d526786"
+    },
+    ".agents/skills/claude-seo/extensions/banana/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "794cc9e70efa7e53bf53bb6ed40f306f014d6879ca809c3bf15526e297256ceb"
+    },
+    ".agents/skills/claude-seo/extensions/bing-webmaster/docs/BING-WEBMASTER-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "650add8f8deadedd6d909dc698aaf6a41566e11dfcf59ab718a8dc06d5c03ecb"
+    },
+    ".agents/skills/claude-seo/extensions/bing-webmaster/install.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d659990cc8834a5a003f36cc9206a11506413a01c12225663f4b204770937455"
+    },
+    ".agents/skills/claude-seo/extensions/bing-webmaster/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "a277e2b80cdcf98116365182844807fda701bb1da190f8e8d2dc853abe384ec9"
+    },
+    ".agents/skills/claude-seo/extensions/bing-webmaster/skills/seo-bing/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "32f62d7cf6e1d9c8281abb21538e884ef5c3f68442501c9839ab7f6a04fc1a22"
+    },
+    ".agents/skills/claude-seo/extensions/bing-webmaster/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "37d43a92a072e3645e335298caaa5d393635534a00ba35dadaa2c01e7fb7f2c9"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/README.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7edf8f8440d35a2d2680ab8fe6f9e5f02f5659f35373f2bed52415373c76736b"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/agents/seo-dataforseo.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6481aea4c73109debab1539d0ad0966c2b73431e21bd8a5c9ce9d7bb83f1f92e"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/docs/DATAFORSEO-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a9e0e9bfeaafa343d692d5bc183d8d125a085799040984c7771258c645e8a403"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/field-config.json": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d55349f2f7a349cd6336f3b4d8a22b203377c8b4448e7b6967f50e2391ad952b"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/install.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5ff1fac80a1b2c6ccc434a0cb586d187be72eab88aff2f02f129835301c18489"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "6bdeb2c6bc5727a6a920cced892a7214c55b687d30b3a187bd99130ac59185c8"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/skills/seo-dataforseo/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/skills/seo-dataforseo/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7fba924fcac99f4baba02ccfb6a0708ed2ed648e3deef30965f5edb618384f0a"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/skills/seo-dataforseo/references/cost-tiers.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0605d9494637372ab90cc6774ada62fad0012d145e031027959d9ba44d1e8f69"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/skills/seo-dataforseo/references/tool-catalog.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "1fc02f7ea2d09fe5f40a9392dc17106f23385b02659ab06ee6bce3d718bf33da"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/uninstall.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "96f2181876bd7fa7736d390861164d0a3601c8d6b122fd46a80bfd8cdd6d9cab"
+    },
+    ".agents/skills/claude-seo/extensions/dataforseo/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "b8b14b05361f24bfa574edccba44ebd9cfa729658906b714f27c141b6d2f92eb"
+    },
+    ".agents/skills/claude-seo/extensions/firecrawl/README.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e3846e2318fb34fda75f0ca804c18b675fed5cb3c1f30093557c8242836ff39a"
+    },
+    ".agents/skills/claude-seo/extensions/firecrawl/docs/FIRECRAWL-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a48073a659934e8cfa1832617484a939f12158599cce0301dc7a54c6c84e8124"
+    },
+    ".agents/skills/claude-seo/extensions/firecrawl/install.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "91d61c9a13e7345fa1fcc26d64d61258fe16adaf8f37a0125c0d15d189bcec29"
+    },
+    ".agents/skills/claude-seo/extensions/firecrawl/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "5b611a5600fe46ca98c0afd1cb1160fe435023bc49764b4fe4ba0f1017017d3e"
+    },
+    ".agents/skills/claude-seo/extensions/firecrawl/skills/seo-firecrawl/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/extensions/firecrawl/skills/seo-firecrawl/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "22e4f11d677d283fd3df1fff608028b01a758a4601496903340ae32203c7834c"
+    },
+    ".agents/skills/claude-seo/extensions/firecrawl/uninstall.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "14d93fc7bfb427bce17cff044472790909441f1b540e1379092e123f51521187"
+    },
+    ".agents/skills/claude-seo/extensions/firecrawl/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "1f007a0be0c7ac01919a8bb258eed7e2d023f7bf0e36069b907a5e9d55475888"
+    },
+    ".agents/skills/claude-seo/extensions/matomo/agents/seo-matomo.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "294d3453372c6e5ba6ec1121486bfa690138b67842d356a8c25919766613ae37"
+    },
+    ".agents/skills/claude-seo/extensions/matomo/docs/MATOMO-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6abe449972449c6ab9f584e81174dc5282e082a1fe114795068b81021b614015"
+    },
+    ".agents/skills/claude-seo/extensions/matomo/install.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f79d25be34b01d350b6d71b1f9cff598fab5cc062b07e53f2607f0d96934bef2"
+    },
+    ".agents/skills/claude-seo/extensions/matomo/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "48c03a40f61dde04ac0a5dbfd43421bbe7e0f2295813733411e2ff5c3118242e"
+    },
+    ".agents/skills/claude-seo/extensions/matomo/skills/seo-matomo/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6a2a0c8d803a5eb70146639f97ddd5d3b7e789a97e547a44746bbdfc91959836"
+    },
+    ".agents/skills/claude-seo/extensions/matomo/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "49dc3ecf3bd2bee29d762ee5d7a0a1169341d66b22b71f195d4dc12191dba935"
+    },
+    ".agents/skills/claude-seo/extensions/posthog/agents/seo-posthog.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0c719c25cb23bcfdf4da080c2aa733d232c297849b73497e975330a567b79732"
+    },
+    ".agents/skills/claude-seo/extensions/posthog/docs/POSTHOG-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e8395d9ac9bb39bc2261dc1e4bb3d8526f635b5d987be33284137620ba5796c7"
+    },
+    ".agents/skills/claude-seo/extensions/posthog/install.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "72ab46220128ca73cdc1be54cd493c406f676f1057f1f36e482fa9adabb4767e"
+    },
+    ".agents/skills/claude-seo/extensions/posthog/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "081ac986909e33c65bd7d1a4ba85571df0e9f4b8d834f876797392baa36d1306"
+    },
+    ".agents/skills/claude-seo/extensions/posthog/skills/seo-posthog/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "012a7723084607e35a7f9e3013043b95972910a73adf5e145d65b4656a3c1cb0"
+    },
+    ".agents/skills/claude-seo/extensions/posthog/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "6e6bb4ec8a65e0fb9d8cf2be77c5efd98623fe630382cbb030a5d3a06612c98d"
+    },
+    ".agents/skills/claude-seo/extensions/profound/docs/PROFOUND-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e8d3c466ee22e1678b6da51a0f160b74e5b57eb443897f302a9dd33f89fe40cd"
+    },
+    ".agents/skills/claude-seo/extensions/profound/install.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "102534a4c994e0ff017c6faaabbef0568f5550d3e54c9b4f371401701279f2be"
+    },
+    ".agents/skills/claude-seo/extensions/profound/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "6c88b717ed0176c130ca958f4de2471d5c34f95ac1e7f4d14cc462211f894da6"
+    },
+    ".agents/skills/claude-seo/extensions/profound/skills/seo-profound/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5ff4c91e92627722f98bfafef994bc377061fd9680434b0177e2f2c7c3472791"
+    },
+    ".agents/skills/claude-seo/extensions/profound/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "82c9e745599d3bb4364c67035450e1822b57b23c78bcdfb6e6981b93b79974df"
+    },
+    ".agents/skills/claude-seo/extensions/seranking/docs/SERANKING-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "489b346879ec58c303e4d9438b0da7b7a1e81267c4da5e40262e0aef2cbc9be2"
+    },
+    ".agents/skills/claude-seo/extensions/seranking/install.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d06053c443ecef99a40ac23fe8dc062fb2ed6a4ace7405c400331a67ec69da47"
+    },
+    ".agents/skills/claude-seo/extensions/seranking/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "aa467a1a2e4f5d840ca5b7a8666316c21e7f31bd92a2b396a3621ac39ce7c1ae"
+    },
+    ".agents/skills/claude-seo/extensions/seranking/skills/seo-seranking/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "01c8a8b83cfdc2b296424ed75aee4a319f4308287b4d65858ab798d55bfee1ae"
+    },
+    ".agents/skills/claude-seo/extensions/seranking/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "270e0b5a8f812c3c233c20fa1d175bbc75f65fbd89057028ed6e8eb02006210e"
+    },
+    ".agents/skills/claude-seo/extensions/shopify/.shopify-env.example": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "42dd52b6d57dfafe6904b757f6a3aecbdbd7edc2dfc30a8b326151d33449bb81"
+    },
+    ".agents/skills/claude-seo/extensions/shopify/docs/SHOPIFY-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "96e09123dafe9d9d939e4b6c2cb5f0ef99991ad5f2e9eb83a9016274e7cc85b6"
+    },
+    ".agents/skills/claude-seo/extensions/shopify/install.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "614c9c5bab34b768ca4945d800e50ce567545d1b7962769d9a281e2c6b1840cb"
+    },
+    ".agents/skills/claude-seo/extensions/shopify/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "c310e74ac3b590d60ec2fa978f2fedd35ecad3dd2ffc5152f8e31a050cea879a"
+    },
+    ".agents/skills/claude-seo/extensions/shopify/skills/seo-shopify/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b9a0615288419b953482a2c904cd047c4a975a19b39656df3a73ada85dca0a5e"
+    },
+    ".agents/skills/claude-seo/extensions/shopify/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "191423eedead7bff506ef3764dc2fe8a7863d6c870fddd3bb3e9d0f6f6b62d01"
+    },
+    ".agents/skills/claude-seo/extensions/unlighthouse/docs/UNLIGHTHOUSE-SETUP.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6bb8f8dbb45b608efba9b043cad08e480d11aec87a41c9a86f65132134e409ab"
+    },
+    ".agents/skills/claude-seo/extensions/unlighthouse/install.ps1": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "85cea5fc48d4faddda4358b405a1e26e59e7fdbfffbc7ddafa66385ed066e4fa"
+    },
+    ".agents/skills/claude-seo/extensions/unlighthouse/install.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "8ff735d8456adba92dc639a3d5dc4fdf2c1b6d4d1726785a33291679b5aec67a"
+    },
+    ".agents/skills/claude-seo/extensions/unlighthouse/skills/seo-unlighthouse/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c30de400501c547c6b16a375f5ed34088259c2829ebc01a72950a5d9eeea815"
+    },
+    ".agents/skills/claude-seo/extensions/unlighthouse/uninstall.sh": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "a23d393886cc21101b9b469e61214905d437d95bf739d8080f9944dfc9eea31b"
+    },
+    ".agents/skills/claude-seo/requirements.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "693fd9a043dad3f10f99e82bf70ef36214a67b8fcd1481b26f25e5897dc1c500"
+    },
+    ".agents/skills/claude-seo/runtime-plugin.json": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d4ed15cbd15546905a381d90ac690d8ffb51a6054866d03c7a0d59e5d339e27d"
+    },
+    ".agents/skills/claude-seo/schema/templates.json": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "4bb417070cd51d0a5d91d54cda1af52bd88742bd868adfe2654e088d07fdda13"
+    },
+    ".agents/skills/claude-seo/scripts/agent_ux_check.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "240d6bdd4fde7b5197089d097ff75f0c868bd3a45194e890e5d7d46b934b893e"
+    },
+    ".agents/skills/claude-seo/scripts/agentic_check.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "658f4160f6d2107c80291b081f55375ea3c546bdb09e1df8a9c77c7468a19506"
+    },
+    ".agents/skills/claude-seo/scripts/agentic_fix.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "54d8b2270fd303edb794bc00c395dad41764855461dfbb871b4fddde8ce5161d"
+    },
+    ".agents/skills/claude-seo/scripts/analyze_visual.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "27715506b96bf554ce9fb73eedf94f33a2036471238efd43f9f8f057b5227738"
+    },
+    ".agents/skills/claude-seo/scripts/backlinks_auth.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "cbdfed049ca01e77cf7efcaefc6699c2f74f1ef505300155169be909856385cd"
+    },
+    ".agents/skills/claude-seo/scripts/bing_webmaster.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "eb9d30b3e99e3baa7dba8816da0092838bb1d843c905ca72efce9dd9a80983e9"
+    },
+    ".agents/skills/claude-seo/scripts/browser_proxy.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a29d2798eaad051cfabe7e1a8262607ee8dca0bbc131c81a540af5a0393f6a6e"
+    },
+    ".agents/skills/claude-seo/scripts/capture_screenshot.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "cac6977bf087a231e3439bdef117fd09923a66b482f8715633418d7476e5d4a9"
+    },
+    ".agents/skills/claude-seo/scripts/claude-seo": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "ff87975206a143084486c9e381be29b78cf28af4deab6c510abb611d230deb30"
+    },
+    ".agents/skills/claude-seo/scripts/commoncrawl_graph.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b7253f5d8b7b905bdc269dff050f863702a41cfae1b3299480ae7b5683aa966e"
+    },
+    ".agents/skills/claude-seo/scripts/consistency_check.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f83fc0220d5b83f0eb7b66c8da5b584f3a492abd37ea696a8ea34e5595803b0f"
+    },
+    ".agents/skills/claude-seo/scripts/content_humanize.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "8a2b262042ec3b2b3b13d7f1e9072526787cda14e981fb67896ea31e94dbfe8c"
+    },
+    ".agents/skills/claude-seo/scripts/content_quality.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7693c7d0204b39e375f844b321fc042527ae00e582469c67f8cef7da02291eae"
+    },
+    ".agents/skills/claude-seo/scripts/content_verify.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "23a3aaee53d10907239c45bd8caf576225683515335db4c51922581010f870cd"
+    },
+    ".agents/skills/claude-seo/scripts/crux_history.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "107935f1a89f89f3b7bf31a6ce0b5d76e9a6237d424f0abbec0b8b490ac4a672"
+    },
+    ".agents/skills/claude-seo/scripts/dataforseo_costs.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "001d086ea778ec3412455d9a14e7a12eba7688851d079403d40ecb5a6f8763c9"
+    },
+    ".agents/skills/claude-seo/scripts/dataforseo_merchant.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "5e89ff71b416555d0719be7fe389716fc0de5f382d8c4893c9673ad107b80187"
+    },
+    ".agents/skills/claude-seo/scripts/dataforseo_normalize.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "3494f9ab0cd56465814db7a79a648c80bd21d5c722ef7e6c16f83d0c201e1f94"
+    },
+    ".agents/skills/claude-seo/scripts/domain_history.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "2a3fbd057faa1859295139726774dd04f24267cd4979ff79ff1e6680644ee687"
+    },
+    ".agents/skills/claude-seo/scripts/drift_baseline.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "4a82925ab4894cff2a9574cbbc63c128d2a61720e6c668605c795d85642805ad"
+    },
+    ".agents/skills/claude-seo/scripts/drift_compare.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7c257c38f4b282ac7481172e4e1705e3a91456321ec9341e00ca1f8473395ff0"
+    },
+    ".agents/skills/claude-seo/scripts/drift_history.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d31e35b1cc86748535411b2bb39f5d66a909c7b1ddac97f26aa3acc8187b27a1"
+    },
+    ".agents/skills/claude-seo/scripts/drift_report.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d1b522100ef9a3d4b4572e6966a376fabd47faf4d769acd47de6985486d3f540"
+    },
+    ".agents/skills/claude-seo/scripts/fetch_page.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "a6639f420688521e76d421674602ca93655b8b66decf26714bf9d0fde7b225a6"
+    },
+    ".agents/skills/claude-seo/scripts/ga4_report.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b8a21ea55ad1e6325337ecd85e5f41fbac2c8184b802c1f778320a64e36fff5e"
+    },
+    ".agents/skills/claude-seo/scripts/gbp_deprecation_lint.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "cec4d1c5bc102cbf280861b080a6214e8fe48ceb6c4430be3e07241cf7cdd053"
+    },
+    ".agents/skills/claude-seo/scripts/google_auth.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "c22a42a257c41bf565e281486689dc076f188809222396f662b3c5901ba4ecf6"
+    },
+    ".agents/skills/claude-seo/scripts/google_properties.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "efa6a3c4181dcaa02179cf2485d329c49ecdbf9ee0e041024a81a67b5dfafa2f"
+    },
+    ".agents/skills/claude-seo/scripts/google_report.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "2c84c60af7c1f54fbbcfba1cffbf2b359ef22abe3157bc8efc6ef6a8a6416156"
+    },
+    ".agents/skills/claude-seo/scripts/gsc_inspect.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "3432ce4bc2d60ad2397b8a74023df890bdad931e919975dd74b34594e95111aa"
+    },
+    ".agents/skills/claude-seo/scripts/gsc_query.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e3fb7abce98a187f1d4036e4165093a308dabe5f4807f7fdc744daabc3dd3e1b"
+    },
+    ".agents/skills/claude-seo/scripts/indexing_notify.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "52ddf98f2c07d32fda11387ffffd5bcd2e39e738afb15c809dc1622be134d4f5"
+    },
+    ".agents/skills/claude-seo/scripts/indexnow_submit.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "42c563015ed854029741eb1c04114c061288b89f9ad52d0f550a6a108221031a"
+    },
+    ".agents/skills/claude-seo/scripts/iptc_ai_label.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "49277f6c651bbeaa579939ac9dc705861c6351644c2b8e7d915403c67a7b89a8"
+    },
+    ".agents/skills/claude-seo/scripts/keyword_planner.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ebac8380dfccf1258d108095e9b38586d0a20b97e82cddbb21de81202608eebc"
+    },
+    ".agents/skills/claude-seo/scripts/keywordseverywhere_api.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "c2c58f68d75f360e91b09b618d94dae557c8261a11fb8d4493e5009c22c1e4f6"
+    },
+    ".agents/skills/claude-seo/scripts/lcp_subparts.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "92662c91275f4b2b30cfb78939efb3a9bb7e33ae18402336c7cc32e770a0cf06"
+    },
+    ".agents/skills/claude-seo/scripts/lighthouse_agentic.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5ff42f007411e8bed34f35b143f7c7d19f81b26abd99bf8baf981bfa87ddc324"
+    },
+    ".agents/skills/claude-seo/scripts/matomo_auth.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "45f70e9079201bfdad52ba720277f58d12ae15954079d49bf0939906c214b75f"
+    },
+    ".agents/skills/claude-seo/scripts/matomo_report.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "67c1c2183f77e235fc9aff83ee8a55cc8276a4aea444e57946128da7c18b8b42"
+    },
+    ".agents/skills/claude-seo/scripts/metadata_template.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "51b5eecfcf0bb91ca6643cb3675c87b001de9caed44aa898ad2c9b1ac3383070"
+    },
+    ".agents/skills/claude-seo/scripts/moz_api.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0dfa4d0d8c2f92c261d03e4082fb5869f38b4c4356760d037b4dec50aa3692c5"
+    },
+    ".agents/skills/claude-seo/scripts/nlp_analyze.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e53dc87fb863f89994c6365df229d215efb49d6b8817885aa402381063d18377"
+    },
+    ".agents/skills/claude-seo/scripts/page_checks.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "35b0faae3d974391da298d23167e037d4586e4e9a2992424029ce0ee7f21554d"
+    },
+    ".agents/skills/claude-seo/scripts/pagespeed_check.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ce67195ab77e41bc42cf21df83d482c64c5d8939f81df415004e929b5bc20eda"
+    },
+    ".agents/skills/claude-seo/scripts/parasite_risk.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "dc356ea1b42abc814599fa96f67cf4d40bb1dd8558a1f0192a6f0abf8832e13d"
+    },
+    ".agents/skills/claude-seo/scripts/parse_html.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "e4c308cca6b23a0951f531b55af75c737d678bdefd5b197e85db0c1e8c0875fa"
+    },
+    ".agents/skills/claude-seo/scripts/portability_check.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0875531ab12c929dc339a29d48383ac3e04f42db3fdd59a1a28ed657edeaacc1"
+    },
+    ".agents/skills/claude-seo/scripts/preload_check.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "44c00ead146facb464e24f2a86dbd739f7adf298f331c217f855d047e77ecd4f"
+    },
+    ".agents/skills/claude-seo/scripts/profile_paths.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9ec8de34e8f93abccda5b7572691d2a4b0ccee744445b954735bb7764c832d9e"
+    },
+    ".agents/skills/claude-seo/scripts/release_sign.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "97a04488f5f23419422e3c6ba4fa36028e4aa1e7168c87bed851dbbabe616e2b"
+    },
+    ".agents/skills/claude-seo/scripts/render_page.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "1b4a5478f75301928c44baa955bc8fc65f67d9a3f495760bdc9e18e6eea21fe4"
+    },
+    ".agents/skills/claude-seo/scripts/runtime.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "d5009e162e115fbde19ade257cdaea34e58b41a1cd24f14cfe166ba3cc95afff"
+    },
+    ".agents/skills/claude-seo/scripts/schema_ecommerce_validate.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "8393b19bc340ebcb13cb0858bbf0bcc7e5735e5fb8b8d6d2f1bc7b16e1d90e36"
+    },
+    ".agents/skills/claude-seo/scripts/schema_generate.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "355c1d79378e99b603e3a9909d02197943b28f2b353043a32258f7b1b8c51995"
+    },
+    ".agents/skills/claude-seo/scripts/seo_updates.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e4ce5c8e5c684568fa5660efe90fd8b4909927c5413f1b31372b3dc7dc83c9d9"
+    },
+    ".agents/skills/claude-seo/scripts/shopify_crawl.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "98928b21890a08b4025c05213daabb790c4004b3fc5e631cc759835b80c69856"
+    },
+    ".agents/skills/claude-seo/scripts/shopify_env.py": {
+      "executable": true,
+      "kind": "file",
+      "sha256": "f41c158c379838fc4f5daa11222afceb0c7d80bce0f3f98e840a2864bfc07d95"
+    },
+    ".agents/skills/claude-seo/scripts/sitemap_discovery.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "96e4de613bbd8a1b211258a96159157cf0f96b427f01bc27a653f2ee7bcc67bd"
+    },
+    ".agents/skills/claude-seo/scripts/sync_flow.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "df5bad761cc3f9689e8a2477b1241c9a91bd15aa26c8dd6e93a3d4c51b8c2f7d"
+    },
+    ".agents/skills/claude-seo/scripts/transport_check.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "2243aeeccd4c03eeb6db6f532498211d7b13762995b79cf61483ad6dfb2b4970"
+    },
+    ".agents/skills/claude-seo/scripts/ucp_check.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ecc0ea067e6eff3f63af68bc37e63cfa9e55530666e18d298d51492dee86bd5b"
+    },
+    ".agents/skills/claude-seo/scripts/unlighthouse_http_proxy.cjs": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "bc2aadbf0a2b77770591c753c32ee4f940ba02695c5af83d38be0d830e2d6af1"
+    },
+    ".agents/skills/claude-seo/scripts/unlighthouse_run.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ec1d6e67c056f8f5100723d84ace7e6b671726eb10c259817ba13388f23946a0"
+    },
+    ".agents/skills/claude-seo/scripts/url_safety.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "fcadcf1bae09644ab3055bb6a48f9e85b8b01c3c07b50e29c960b96d495b4176"
+    },
+    ".agents/skills/claude-seo/scripts/validate_backlink_report.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "80e2d7b1180dbe95cebadf3ee83410c85afc843fce762ac3ac0feb3ff1a6c2c4"
+    },
+    ".agents/skills/claude-seo/scripts/verify_backlinks.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "97e697a3bef87ad4cbad5f9c28d82aa2c3c42ce344e14d47ee56ea4e465736e2"
+    },
+    ".agents/skills/claude-seo/scripts/verify_release.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "dcc342cd8325ae5a65266363077210fbf08faabe1ebc967fa12ad58b8d08d48d"
+    },
+    ".agents/skills/claude-seo/scripts/youtube_search.py": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a2843b1dad2e6246753d31a0056e0e8532726e2f804ae980c33519a80312a82e"
+    },
+    ".agents/skills/claude-seo/skills/seo-agentic/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-agentic/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a20db09a20c0eda202266edd435991f2f7c6e707900f02e52c4064b039d3b8c2"
+    },
+    ".agents/skills/claude-seo/skills/seo-agentic/references/access-policy.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9562de12060ee12a41bcc959f3820d8be9d7b7a08304d021995dc5e5bc51e0d7"
+    },
+    ".agents/skills/claude-seo/skills/seo-agentic/references/agent-friendly-pages.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6ab00e8d3941ec5bb9fb420f2418ab2853fc57588f5cc98b15512bb61f434e48"
+    },
+    ".agents/skills/claude-seo/skills/seo-agentic/references/discovery-and-markdown.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "bd1fa863e103a77c4303d38a104f20fc4d65b52c424be404f6341d16090cc151"
+    },
+    ".agents/skills/claude-seo/skills/seo-agentic/references/lighthouse-agentic-category.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "3e99f0396f21bff5e7901a7b9c7dd0594d3c866006d0a551775cf189adfc2b1f"
+    },
+    ".agents/skills/claude-seo/skills/seo-agentic/references/vendor-matrix.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "09297792722249a3a73c16c412b2899b3af30e4c8f98ecfe1033443773b27c4e"
+    },
+    ".agents/skills/claude-seo/skills/seo-agentic/references/webmcp.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5e71293f7baae8c04ef443aab43224637d06759170e0fc73422a2ea91fcb12a1"
+    },
+    ".agents/skills/claude-seo/skills/seo-audit/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-audit/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0cb1de0b3fc552ee797ab6d8311a44b9eecd9e9d4af1de893190c41783e35491"
+    },
+    ".agents/skills/claude-seo/skills/seo-backlinks/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-backlinks/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "62c0ec8edf11194a85735764fb5be88f696f26e18aa52793ea4e09a28562b861"
+    },
+    ".agents/skills/claude-seo/skills/seo-bing/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "32f62d7cf6e1d9c8281abb21538e884ef5c3f68442501c9839ab7f6a04fc1a22"
+    },
+    ".agents/skills/claude-seo/skills/seo-cluster/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d671d96d16ebbe120f8d222725ae4fe851a60cb9b014a824ee1ad2d161210e28"
+    },
+    ".agents/skills/claude-seo/skills/seo-cluster/references/execution-workflow.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7e5e067689a2ebe82d0a949a4b9b9c6568fc283e31a6b6e928fbb7677438f0db"
+    },
+    ".agents/skills/claude-seo/skills/seo-cluster/references/hub-spoke-architecture.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5553d9fd80145362073fde96c0c615df4ed9a000bf6f928a71641ec52e85c39b"
+    },
+    ".agents/skills/claude-seo/skills/seo-cluster/references/serp-overlap-methodology.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a0c02dcd394a0cfe4636c02ce03da4ff58dc68b6f55ee0b3b9e36e10f20f7662"
+    },
+    ".agents/skills/claude-seo/skills/seo-cluster/templates/cluster-map.html": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "77070ced4b5b7ec28847ffeadb9a0350296b7b50305c80a5b5b54c0ece1e91f9"
+    },
+    ".agents/skills/claude-seo/skills/seo-competitor-pages/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-competitor-pages/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "8417cd3cea7f051cfb4ddd83580fa06a2b4e9fd2bd5b2996a735c7f84ec5947e"
+    },
+    ".agents/skills/claude-seo/skills/seo-content-brief/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "25bc881ab74d06a365261e004f44c445a78a5241ee322cdeeb4ba7d7669be9b1"
+    },
+    ".agents/skills/claude-seo/skills/seo-content-brief/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9f3d690c2596eca6b78cc5dc8f8c5dbac07c49a444a24dfa63ba938d2105fcdf"
+    },
+    ".agents/skills/claude-seo/skills/seo-content-brief/references/excluded-domains.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "17b3fb0c9f0cd979c949d54a3e88eb7b39b5d3514baaaa0560022b16c3ed32b8"
+    },
+    ".agents/skills/claude-seo/skills/seo-content-brief/references/keyword-density.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "965607f9e79bb472d789485e312faa694a4ab12bd5506af9a073e00e3e84578d"
+    },
+    ".agents/skills/claude-seo/skills/seo-content-brief/references/page-type-templates.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ac638c16ee6ef871d07d8d8172e23a491e11e5e9734f5a5f9ac070631156fd6d"
+    },
+    ".agents/skills/claude-seo/skills/seo-content/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-content/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "71bf8a7733819222c72a252359874e64527728c739a7947a688b433c6be067ec"
+    },
+    ".agents/skills/claude-seo/skills/seo-dataforseo/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-dataforseo/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7fba924fcac99f4baba02ccfb6a0708ed2ed648e3deef30965f5edb618384f0a"
+    },
+    ".agents/skills/claude-seo/skills/seo-dataforseo/references/cost-tiers.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0605d9494637372ab90cc6774ada62fad0012d145e031027959d9ba44d1e8f69"
+    },
+    ".agents/skills/claude-seo/skills/seo-dataforseo/references/tool-catalog.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "1fc02f7ea2d09fe5f40a9392dc17106f23385b02659ab06ee6bce3d718bf33da"
+    },
+    ".agents/skills/claude-seo/skills/seo-drift/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9fe66275f6f442f8b1443df83d778072884a856b7c472eef43a2619d43398df6"
+    },
+    ".agents/skills/claude-seo/skills/seo-drift/references/comparison-rules.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "45b806d8cfbc3d3fa03f2095562c84b26bcbad1359d7c45bba7304849f04fc20"
+    },
+    ".agents/skills/claude-seo/skills/seo-ecommerce/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7eb5b7e9e7abcc3d9b9cc92c3f5f7aa24e01d7db09c2d5522953a297ae145a83"
+    },
+    ".agents/skills/claude-seo/skills/seo-ecommerce/references/marketplace-endpoints.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "8297cc9d8ac533216a9c44b1a8a07ac180736eed7e27e974ea6294e50fb4a310"
+    },
+    ".agents/skills/claude-seo/skills/seo-ecommerce/references/ucp-universal-commerce-protocol.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ce30046ab217cc3f2de429713d54431607ecafb6f5ffa8e8ab28ac726c57d5cd"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a9b8e1f5a2903067a6027b28c20a0195b74103c833ce6079a382d6b7ad5005fd"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/bibliography.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "1f7e5d60194c252a6b38ba1eb78970cdf5bea2f096563c508bfad36f7e445f75"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/flow-framework.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "029c009e0fd5fc77763a530af24a83bf8cf21eb703158317bde8518446af0887"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/flow-prompts.lock": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d71316f8f2542e65990ce3df82f63ac9acd5da74b42325825d8fdb2de8e33030"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/README.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "26e434454595c47c63e3ef5c4c5d975a8a8208ca01887e51ab09a45eb679085a"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/find/content-planning-for-topical-relevance-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0bab3257ca8c588ffe6e96adc97d2201fc1fb4cfd5a8674cfeb97a640ab78ce1"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/find/content-prioritization-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e8d12ec0b02de03de7b0066a1b29b4e5523f49413bb276c3d936ca068f1645b0"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/find/keyword-research-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "3bd3c230f682c65c328324d37dada59a76ca85326bfe97fbf3acf6849e36525d"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/find/keyword-variations-for-topical-relevance-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "18b92580c0de1d0df6a8353efc0fd98864ed9e7090318cd4564cae84f79e2bd1"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/find/prompt-audience-avatar.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "450d58afe2499f7644f947725fcaaf9463931e09d8fdcb93765d25c6e0750d22"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/leverage/backlink-competition-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "88b5a6aca87c0f5ad12ed0a9cec601c23e944db2ff1014502fe7218064249be4"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/ai-homepage-rewrite-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d33e8918c05d99136baf476165a57a94b7cc0c93bf3585d49bb7212d93bb0455"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/claude-deep-research-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "65a9876a959b4aba089e4aac9bb078eb2c487726285f0828535b9178f7410dcb"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/gbp-categories-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f365d29c9bc3be0aa692a4b0f38515a0d75061ace60603285dbd2aed4a180ec8"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/gbp-description-claude-prompt-1.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "80c73c39f7240ba87bdefd19babdde7f15e6dfe0cdebfa490d62dad2c3dc8702"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/gbp-description-claude-prompt-2.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d3ee5d748597d85cbd15b31a0e72a9d67a6f91d65f0f8a750ff7bd5ad0398f00"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/gbp-description-claude-prompt-3.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "3c1eaca3250b854b025729aee39df6593518595eb6d2ec1f9cc24bc927ae3845"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/gbp-services-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a82eebb02b5b5b9d2e02fd21f364dae9641aae69e9a8c2ddfd1ddd975d5ea0aa"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/prompt-generating-a-meta-description.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "82f9d16c7158978c50c7f2ee783d636e6e54c27bde4ae56aa4df0a729710fe6e"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/prompt-generating-a-title-tag.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5db99be445c3d72fdaabf75ca92133981b586d6e48221e8df1bec06233ff62f7"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/prompt-rewriting-existing-homepage.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b0000ade4e79a06e65d568e17a06ec98ababae5b33d16f61f1e101dd3f0b5720"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/local/prompt-rewriting-existing-service-page.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6e24da4f82b486b614e9ca2b4ae4cd8554865aedd6043218334d9dfe245afed3"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/ai-detector-test-follow-up-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "23b75608644f51981e8421e307a1f9c51497587fe01a846828b9142525830fd0"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/ai-supporting-pages-rewrite-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "92e0f8e7fded7438ed86ac58fa9f0c66122308e36903eb064125b0a2e8a10f87"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/basic-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5f8ddce6655b91e3bd23ff0174d0890d46db4c86b2074230793a834c51f87d34"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/blog-post-outline-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "4427a6ffbe45fbfa397cc3e7bb8ff2cc2d1e4652f2b2ddfff2e3ccd299ae79cc"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/blog-post-writing-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e88b8781e6a1f69cc7043fbdd0b79365d87691daa1d0b910957fe61aa8a9964c"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/claude-prompt-1.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ae0f7460bf85ac666af355d4b3960f31a07beb2a009154c2c3c336de45b8afe9"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/claude-prompt-2.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "881278d4c5872b2d2f03eef8df21fb1dbee499acab565d039531f96d455528c3"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/ctr-audit-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "cfe26d1f07bd98f5a98a3e6a825d0127cf7b003519fdfb595c4761393ac143ea"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/follow-up-prompt-1.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d35a7f848aab67df85391acf5f6208bdcea6f51bf454a4e87129446bc928f3f0"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/follow-up-prompt-2.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e8e55404737510c63080c93401a00097058eee7ef40f56f77659cccda29cc984"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/follow-up-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "454d9b9f684f2dfa54530819e2505361b165d54e3d1fa92a1be61367ac5da072"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/paa-question-rewording-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "770b5ba49150b2a48753a7c51d60d3b93c3091fb5aedc24a7c8f41c463517e55"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/prompt-core-30-content-audit.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b58c751c5552592b5e7f0e176c21fb0c509924a7a98bc635e32e1b93e8dff3fd"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/property-content-with-authority-audit-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "4e7a894b86b03a20c4b9b06239fe97f224f680c6ab8d68d942a4e546182b7077"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/reddit-claude-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "be767e88a2b3b6c9a4bbbc4f2f2611e1606babdf9b18163cab8b5050966048ab"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/schema-prompt-1.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a7b3f4fe17f7e0b5257b2cb940a00b005c44e21bfdb13de0d889b4a5cbd6fa09"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/step-1-the-chatgpt-discovery-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "45112ea78038130ff3d29d6e965401d234a4a2a540883e6c625a877defa46e24"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/step-2-the-follow-up-qualifying-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f08df22ed90c0ba1b7b7f529331309161a886fd2e12bf4ff3ec955bb10fd22ee"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/technical-audit-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "51274ab6e21a62892171c53397f935242f55c3726f3d2a11850985839b047ff4"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/visibility-follow-up-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0a76f9075c783957d45ab58cec04f4701f01e235a65e9d97ab7b52f7c10f3201"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/optimize/visiblity-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "769684b2895051491a7eed1eb1ff0e0065d2472cc395fee04fc99eed85df83de"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/win/bofu-page-brief-generator.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "dbbe1d51ef93bdc1918bfab1b0948a0d87500410ea8d6727f088e5e4f937dadf"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/win/conversion-audit-prompt.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "1fb96a2a2c0dcb096389992d14fc12738523c94e2559ebd71a46b8264f2049d7"
+    },
+    ".agents/skills/claude-seo/skills/seo-flow/references/prompts/win/dual-surface-content-scorecard.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9521283c3578d613a9a25f985d609995d92d284f982d0377160a646563fa7c18"
+    },
+    ".agents/skills/claude-seo/skills/seo-geo/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-geo/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5259b7866e606dc386025022e6ed5430414a7ed070254e63e7ac56b506de3dbc"
+    },
+    ".agents/skills/claude-seo/skills/seo-geo/references/google-ai-optimization-guide.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9122a2faa2f9c8acd1099d2ebc3744173c967a14ebdadcea6930aa6743d9e4d5"
+    },
+    ".agents/skills/claude-seo/skills/seo-geo/references/llmstxt-evidence.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6cc60538738ddabdb6da0657d43cd187d63f377140a3d4deed52dac634c344a1"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "4f10027669606f3bbd1f66245cee0a300aacd7cc34aa9663c0cb6c8bd4893fcc"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/assets/templates/cwv-audit-report.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "94e81dd051757c8fe588756206eb83cc2d1c3907a76610862f01a1bcd1c2ac5d"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/assets/templates/gsc-performance-report.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6b1d42af50c7cf052ea071466c0c2dbf7bb8e76c0c7a4891c7d5f559607aba9a"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/assets/templates/indexation-status-report.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "afc337905d82f83659a229382432876edba9bd9af6e589b3e4de4786974f13b3"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/auth-setup.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b8041be37304bdce85ac847471de8d588fdb9be3f3b0ae39363473e66aabedc3"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/crux-history-api.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "73da146d03fa60e8a7d300698c0949c7f1c7ad48acb809d9dc183f0ac8922966"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/dma-consent-mode-v2.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "18ff25a0a9a9679cc5301cc1d76bea25046f6e3991ff2771d7eb2f6419b9aef8"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/ga4-data-api.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b6c29f9d830df1a406339c5776a7aebd648c5d2fd33eb7a2689106c5b3c7bbb9"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/indexing-api.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ff41387f8c7d6de596ffabec7ce86d6dcfd709341007d8847d85331df24f3100"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/keyword-planner-api.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "48e84b9996f053967dd8b42bef1acb7a08f33614aa8d4b78dc9177d5ed14760b"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/nlp-api.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "448da97c9577cbb8940cc78ede177549ed75ab25ec12846cd7bfdfd27fe8fb11"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/pagespeed-crux-api.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "70bd5ad30369caa89f559698acf29b689c317d9c2e8d39ce1260510c2793bdd8"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/rate-limits-quotas.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ad1f7d096e229526c8fe9026a98124a05221f53636eb6023f362dfd5fd3c2f96"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/search-console-api.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "85d81675748e7cb22e4d86c5639b8078dff341dcfabe22dc7b7acd8290e380bc"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/supplementary-apis.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b8937fb31fa09b2c2a09ad2573191183cad219cebafc09136a88eac133cddbc1"
+    },
+    ".agents/skills/claude-seo/skills/seo-google/references/youtube-api.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9db7a517b3f9b3e5191465ebe6168ac3f7b2ce0edd8f605817e2abd65f295d13"
+    },
+    ".agents/skills/claude-seo/skills/seo-hreflang/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-hreflang/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "d09a1e5243739ca59910fa43de8c4495acb166e68b879a4c0d8d385ce43d688e"
+    },
+    ".agents/skills/claude-seo/skills/seo-hreflang/references/content-parity.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b6691601644bfa06393bfdd5144a44e75b8845cef32ce60f9a84ab1b9250c67e"
+    },
+    ".agents/skills/claude-seo/skills/seo-hreflang/references/cultural-profiles.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b9719c15c897af247aa1601dc59b7ef856efd0f5226112f741145091e67166eb"
+    },
+    ".agents/skills/claude-seo/skills/seo-hreflang/references/locale-formats.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f9278680533041a72e3fe7fc29244453a7bf9542e9f25f16da9a5c1590f7b310"
+    },
+    ".agents/skills/claude-seo/skills/seo-hreflang/references/machine-translation-qa.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "451ba1394e1d5e8e9ac40f905eb9467d5feb98e9cc3adfbeb84967854f13ce8b"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "bf8d369e1ba072627d29000c40bb1b8bcc9bcfd1db219dab4c0278ebfcb70454"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/references/cost-tracking.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "68db26647d0dee334a00afbb15d15430633823651349844e9066992ab2631ff6"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/references/gemini-models.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ffc32ac2c2837835feb9eb2e7822a9e410ff39edfcd0e7ec4c5245775a3bd133"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/references/mcp-tools.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "0b26374fa7e059468ff81ffbf78cb6ec9fdde8f38ddef761e47a01634f99c413"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/references/post-processing.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "73f0ad0fff971ad1ec3abf2710d18eaa1c273ca298342b99af09afbecafa9609"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/references/presets.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "074b2a54deae13cf9f1a79915cdad6ecd655658222b53dc10d2d312c637c9693"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/references/prompt-adaptation-safety.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b985df3778b253d2de7e4b10ef6b692d56f205ab2ba4df838d42a3442cf387e5"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/references/prompt-engineering.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "c1730838c7f40d9547b521c935233b60ca253951f26bebd41c8fae2754cdcc6f"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/references/prompt-templates.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "add34be91b831cf97492cddc8f33af16785e672060f042144f9639eb4850788a"
+    },
+    ".agents/skills/claude-seo/skills/seo-image-gen/references/seo-image-presets.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7c806dd2bfdbc683b6b48bbcc5f7e109ab31a26209f308bccfd4b2ae668088a5"
+    },
+    ".agents/skills/claude-seo/skills/seo-images/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-images/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "73992405584cac0fad4f7acf3334e8f70273918a4b6953e88886bec28cbb9ae3"
+    },
+    ".agents/skills/claude-seo/skills/seo-local/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-local/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "6ad1da5afe4aea8a26741b8141d7302013b5f301974651ca1748ee9f51029dd0"
+    },
+    ".agents/skills/claude-seo/skills/seo-maps/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-maps/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "366edaa31a0924cefe31a750667f56430bfdf986dc916b842be381ac0fb186e6"
+    },
+    ".agents/skills/claude-seo/skills/seo-page/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-page/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a04a3dcf3a02740ab459b6000a804b4de5c925356de1236f755200d87f55f5e1"
+    },
+    ".agents/skills/claude-seo/skills/seo-plan/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-plan/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "303103a6d51b0bc87c44506da3da5c590d2fb680fce8f1a937f36f85e87c8216"
+    },
+    ".agents/skills/claude-seo/skills/seo-plan/assets/agency.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "63f159b62a81c91b0570a67eba779c7c9961f0222b15accb8dc4115455d60016"
+    },
+    ".agents/skills/claude-seo/skills/seo-plan/assets/ecommerce.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f25619c871f85542cd1d656598607023b63805ed0f7f030b50d1b09f98563f16"
+    },
+    ".agents/skills/claude-seo/skills/seo-plan/assets/generic.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f6ae9d03d98361ce032d6bf1af60f6d5e124aa46babeb34e24028fb32c7a45f9"
+    },
+    ".agents/skills/claude-seo/skills/seo-plan/assets/local-service.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "310530e66741e7d155e131850009bcc4a3148b9510905227ac09fd0f3fd00ab6"
+    },
+    ".agents/skills/claude-seo/skills/seo-plan/assets/publisher.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "30e3f4b9158053ea01a58e2aff6476f7162ba037b9f3998a68596ea8f6e22694"
+    },
+    ".agents/skills/claude-seo/skills/seo-plan/assets/saas.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "cec7c2e52f65c6e13460793758ae9ae169d861c7507f735f3dd5cb0975a51b1b"
+    },
+    ".agents/skills/claude-seo/skills/seo-posthog/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "012a7723084607e35a7f9e3013043b95972910a73adf5e145d65b4656a3c1cb0"
+    },
+    ".agents/skills/claude-seo/skills/seo-programmatic/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-programmatic/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f2e75072b2ce9cbd212836836eb6d6e583a8ae39bc5e27bdea2d4485c8245d50"
+    },
+    ".agents/skills/claude-seo/skills/seo-schema/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-schema/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e82d6d95f0701f1dbbe22563d054512cd4f18add291d57251a3021f3c9531c89"
+    },
+    ".agents/skills/claude-seo/skills/seo-schema/references/deprecated-types-2024-2026.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "2a47cfa1119322e3a88b19e3275068d2ea41fe95b7bda03a3a6aff5af86d63b1"
+    },
+    ".agents/skills/claude-seo/skills/seo-shopify/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "b9a0615288419b953482a2c904cd047c4a975a19b39656df3a73ada85dca0a5e"
+    },
+    ".agents/skills/claude-seo/skills/seo-sitemap/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-sitemap/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "bb05cbaa8a85cffe977f2bfd51e0d482c95e9311f8af059bd9bf83171284212c"
+    },
+    ".agents/skills/claude-seo/skills/seo-sxo/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "ffdeb051dfe4021f68f69010995cf1cb831d02b590febc01470a30f2147f961a"
+    },
+    ".agents/skills/claude-seo/skills/seo-sxo/references/page-type-taxonomy.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "489c6bdf108e519b482b1ea7ee295f438c0d31d292d7bf904a7371ca48643dae"
+    },
+    ".agents/skills/claude-seo/skills/seo-sxo/references/persona-scoring.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "487955f23af4a089b65b3f89a2df68782e7b8af0c8f14a6b21a6cc3360ee8b34"
+    },
+    ".agents/skills/claude-seo/skills/seo-sxo/references/user-story-framework.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "329ecef0cf1194c3f012f314419bef784c8ef2d08a9f0d2fe0616b5f46c68ae8"
+    },
+    ".agents/skills/claude-seo/skills/seo-sxo/references/wireframe-templates.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "10d9cbe4b0d92346280f5d70dfbf21892a75fefb91ec48db205eb13143690d92"
+    },
+    ".agents/skills/claude-seo/skills/seo-technical/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo-technical/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "bde9ef85c70722733ac12d569b98839851335903028db847fcc7efac10f90661"
+    },
+    ".agents/skills/claude-seo/skills/seo-technical/references/stack-cve-exposure.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "1a6531511f5efeb20f260cb613fd2658954ccafac20e3bbe9c8c63710a1f20f9"
+    },
+    ".agents/skills/claude-seo/skills/seo/LICENSE.txt": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+    },
+    ".agents/skills/claude-seo/skills/seo/SKILL.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f43fb38a338744e2b0da08d428d33753b82c3603a5c76285b070321163103075"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/backlink-quality.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "86a39d009b19f4f17a3dc4461afe209111dc2e8df56b6bd3eecedf5b4a03f742"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/cwv-thresholds.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9648eef3a64534de5353b4168206be3ed8e9a3d7d81a2b0baf31fc1d249b234b"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/eeat-framework.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "7d1f45cc9f42e9208c936af9e0d57dbdf29e52e733b5a8bed6eb65fa19475972"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/eeat-scoring-guide.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "da90342f0c97af529345d7824147c0a19c1a20de57d1470150c8838f5c445228"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/free-backlink-sources.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "64850d59eac6cd4015124b280842993ca97ba38fc51d9520775440a100c49350"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/local-schema-multilocation.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "15fcdea286dde09d6e2633973d67f5040b6dadabf92b8e2f3855f2e301da5524"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/local-schema-types.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "65f4e35e065afb7af24ac130f39f23e536e9ca3268ab81447f34fde143407d4e"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/local-search-behavior.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f7870f17345a7d57e9d42b77ec85834f9aedc5ac5b54da57409e3f77f7fd47ba"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/local-seo-signals.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "a0fd5c9ad9160e076002d8b6d6c904e5e98cae62aa79e6c6b0ecb5c9401f6bae"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/maps-api-endpoints.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e93c055946a1531350a8a92535004127a74c29c66d7d327507f84b24d3490844"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/maps-free-apis.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "18323486ddd52eaa8e86f7f22930fc065f7c9b529352eadda8c27dca44299b91"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/maps-gbp-checklist.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "9c90a6860af5574e7d3f4b47a19a44b83a60d3bf3252a17c78edc533ed0d934a"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/maps-geo-grid.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "3cb7a5bcdac6c812d5a9d37192c7903a1aba4b3759284fabe4d32de9e52069b9"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/quality-gates.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "e6184f0ad6f863a616d935b80b3ad7a8ce681eef545214869045a1c72c04f5e7"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/schema-types.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "f91c11e7ba1a57a84e2c58f9d225d6258b1efeb90cfd8a55bc851938946ef674"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/thinking-framework-validate-act.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "28abb38d3609b62509bb516e82c566921902d15fe6680aa0f1f05886b91c4d37"
+    },
+    ".agents/skills/claude-seo/skills/seo/references/thinking-framework.md": {
+      "executable": false,
+      "kind": "file",
+      "sha256": "fd9fe5c046800fcc0f97a254fc02a2e4add7c5612306190ed4e5417e5c905419"
+    },
+    ".agents/skills/seo": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo"
+    },
+    ".agents/skills/seo-agentic": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-agentic"
+    },
+    ".agents/skills/seo-audit": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-audit"
+    },
+    ".agents/skills/seo-backlinks": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-backlinks"
+    },
+    ".agents/skills/seo-bing": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-bing"
+    },
+    ".agents/skills/seo-cluster": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-cluster"
+    },
+    ".agents/skills/seo-competitor-pages": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-competitor-pages"
+    },
+    ".agents/skills/seo-content": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-content"
+    },
+    ".agents/skills/seo-content-brief": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-content-brief"
+    },
+    ".agents/skills/seo-dataforseo": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-dataforseo"
+    },
+    ".agents/skills/seo-drift": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-drift"
+    },
+    ".agents/skills/seo-ecommerce": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-ecommerce"
+    },
+    ".agents/skills/seo-flow": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-flow"
+    },
+    ".agents/skills/seo-geo": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-geo"
+    },
+    ".agents/skills/seo-google": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-google"
+    },
+    ".agents/skills/seo-hreflang": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-hreflang"
+    },
+    ".agents/skills/seo-image-gen": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-image-gen"
+    },
+    ".agents/skills/seo-images": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-images"
+    },
+    ".agents/skills/seo-local": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-local"
+    },
+    ".agents/skills/seo-maps": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-maps"
+    },
+    ".agents/skills/seo-page": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-page"
+    },
+    ".agents/skills/seo-plan": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-plan"
+    },
+    ".agents/skills/seo-posthog": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-posthog"
+    },
+    ".agents/skills/seo-programmatic": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-programmatic"
+    },
+    ".agents/skills/seo-schema": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-schema"
+    },
+    ".agents/skills/seo-shopify": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-shopify"
+    },
+    ".agents/skills/seo-sitemap": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-sitemap"
+    },
+    ".agents/skills/seo-sxo": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-sxo"
+    },
+    ".agents/skills/seo-technical": {
+      "kind": "link",
+      "target": "claude-seo/skills/seo-technical"
+    },
+    ".claude/skills/seo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo"
+    },
+    ".claude/skills/seo-agentic": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-agentic"
+    },
+    ".claude/skills/seo-audit": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-audit"
+    },
+    ".claude/skills/seo-backlinks": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-backlinks"
+    },
+    ".claude/skills/seo-bing": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-bing"
+    },
+    ".claude/skills/seo-cluster": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-cluster"
+    },
+    ".claude/skills/seo-competitor-pages": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-competitor-pages"
+    },
+    ".claude/skills/seo-content": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-content"
+    },
+    ".claude/skills/seo-content-brief": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-content-brief"
+    },
+    ".claude/skills/seo-dataforseo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-dataforseo"
+    },
+    ".claude/skills/seo-drift": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-drift"
+    },
+    ".claude/skills/seo-ecommerce": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-ecommerce"
+    },
+    ".claude/skills/seo-flow": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-flow"
+    },
+    ".claude/skills/seo-geo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-geo"
+    },
+    ".claude/skills/seo-google": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-google"
+    },
+    ".claude/skills/seo-hreflang": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-hreflang"
+    },
+    ".claude/skills/seo-image-gen": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-image-gen"
+    },
+    ".claude/skills/seo-images": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-images"
+    },
+    ".claude/skills/seo-local": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-local"
+    },
+    ".claude/skills/seo-maps": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-maps"
+    },
+    ".claude/skills/seo-page": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-page"
+    },
+    ".claude/skills/seo-plan": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-plan"
+    },
+    ".claude/skills/seo-posthog": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-posthog"
+    },
+    ".claude/skills/seo-programmatic": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-programmatic"
+    },
+    ".claude/skills/seo-schema": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-schema"
+    },
+    ".claude/skills/seo-shopify": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-shopify"
+    },
+    ".claude/skills/seo-sitemap": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-sitemap"
+    },
+    ".claude/skills/seo-sxo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-sxo"
+    },
+    ".claude/skills/seo-technical": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-technical"
+    },
+    ".cursor/skills/seo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo"
+    },
+    ".cursor/skills/seo-agentic": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-agentic"
+    },
+    ".cursor/skills/seo-audit": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-audit"
+    },
+    ".cursor/skills/seo-backlinks": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-backlinks"
+    },
+    ".cursor/skills/seo-bing": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-bing"
+    },
+    ".cursor/skills/seo-cluster": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-cluster"
+    },
+    ".cursor/skills/seo-competitor-pages": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-competitor-pages"
+    },
+    ".cursor/skills/seo-content": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-content"
+    },
+    ".cursor/skills/seo-content-brief": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-content-brief"
+    },
+    ".cursor/skills/seo-dataforseo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-dataforseo"
+    },
+    ".cursor/skills/seo-drift": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-drift"
+    },
+    ".cursor/skills/seo-ecommerce": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-ecommerce"
+    },
+    ".cursor/skills/seo-flow": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-flow"
+    },
+    ".cursor/skills/seo-geo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-geo"
+    },
+    ".cursor/skills/seo-google": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-google"
+    },
+    ".cursor/skills/seo-hreflang": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-hreflang"
+    },
+    ".cursor/skills/seo-image-gen": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-image-gen"
+    },
+    ".cursor/skills/seo-images": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-images"
+    },
+    ".cursor/skills/seo-local": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-local"
+    },
+    ".cursor/skills/seo-maps": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-maps"
+    },
+    ".cursor/skills/seo-page": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-page"
+    },
+    ".cursor/skills/seo-plan": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-plan"
+    },
+    ".cursor/skills/seo-posthog": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-posthog"
+    },
+    ".cursor/skills/seo-programmatic": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-programmatic"
+    },
+    ".cursor/skills/seo-schema": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-schema"
+    },
+    ".cursor/skills/seo-shopify": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-shopify"
+    },
+    ".cursor/skills/seo-sitemap": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-sitemap"
+    },
+    ".cursor/skills/seo-sxo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-sxo"
+    },
+    ".cursor/skills/seo-technical": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-technical"
+    },
+    ".gemini/skills/seo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo"
+    },
+    ".gemini/skills/seo-agentic": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-agentic"
+    },
+    ".gemini/skills/seo-audit": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-audit"
+    },
+    ".gemini/skills/seo-backlinks": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-backlinks"
+    },
+    ".gemini/skills/seo-bing": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-bing"
+    },
+    ".gemini/skills/seo-cluster": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-cluster"
+    },
+    ".gemini/skills/seo-competitor-pages": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-competitor-pages"
+    },
+    ".gemini/skills/seo-content": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-content"
+    },
+    ".gemini/skills/seo-content-brief": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-content-brief"
+    },
+    ".gemini/skills/seo-dataforseo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-dataforseo"
+    },
+    ".gemini/skills/seo-drift": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-drift"
+    },
+    ".gemini/skills/seo-ecommerce": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-ecommerce"
+    },
+    ".gemini/skills/seo-flow": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-flow"
+    },
+    ".gemini/skills/seo-geo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-geo"
+    },
+    ".gemini/skills/seo-google": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-google"
+    },
+    ".gemini/skills/seo-hreflang": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-hreflang"
+    },
+    ".gemini/skills/seo-image-gen": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-image-gen"
+    },
+    ".gemini/skills/seo-images": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-images"
+    },
+    ".gemini/skills/seo-local": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-local"
+    },
+    ".gemini/skills/seo-maps": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-maps"
+    },
+    ".gemini/skills/seo-page": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-page"
+    },
+    ".gemini/skills/seo-plan": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-plan"
+    },
+    ".gemini/skills/seo-posthog": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-posthog"
+    },
+    ".gemini/skills/seo-programmatic": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-programmatic"
+    },
+    ".gemini/skills/seo-schema": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-schema"
+    },
+    ".gemini/skills/seo-shopify": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-shopify"
+    },
+    ".gemini/skills/seo-sitemap": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-sitemap"
+    },
+    ".gemini/skills/seo-sxo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-sxo"
+    },
+    ".gemini/skills/seo-technical": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-technical"
+    },
+    ".opencode/skills/seo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo"
+    },
+    ".opencode/skills/seo-agentic": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-agentic"
+    },
+    ".opencode/skills/seo-audit": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-audit"
+    },
+    ".opencode/skills/seo-backlinks": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-backlinks"
+    },
+    ".opencode/skills/seo-bing": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-bing"
+    },
+    ".opencode/skills/seo-cluster": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-cluster"
+    },
+    ".opencode/skills/seo-competitor-pages": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-competitor-pages"
+    },
+    ".opencode/skills/seo-content": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-content"
+    },
+    ".opencode/skills/seo-content-brief": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-content-brief"
+    },
+    ".opencode/skills/seo-dataforseo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-dataforseo"
+    },
+    ".opencode/skills/seo-drift": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-drift"
+    },
+    ".opencode/skills/seo-ecommerce": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-ecommerce"
+    },
+    ".opencode/skills/seo-flow": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-flow"
+    },
+    ".opencode/skills/seo-geo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-geo"
+    },
+    ".opencode/skills/seo-google": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-google"
+    },
+    ".opencode/skills/seo-hreflang": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-hreflang"
+    },
+    ".opencode/skills/seo-image-gen": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-image-gen"
+    },
+    ".opencode/skills/seo-images": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-images"
+    },
+    ".opencode/skills/seo-local": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-local"
+    },
+    ".opencode/skills/seo-maps": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-maps"
+    },
+    ".opencode/skills/seo-page": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-page"
+    },
+    ".opencode/skills/seo-plan": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-plan"
+    },
+    ".opencode/skills/seo-posthog": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-posthog"
+    },
+    ".opencode/skills/seo-programmatic": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-programmatic"
+    },
+    ".opencode/skills/seo-schema": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-schema"
+    },
+    ".opencode/skills/seo-shopify": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-shopify"
+    },
+    ".opencode/skills/seo-sitemap": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-sitemap"
+    },
+    ".opencode/skills/seo-sxo": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-sxo"
+    },
+    ".opencode/skills/seo-technical": {
+      "kind": "link",
+      "target": "../../.agents/skills/claude-seo/skills/seo-technical"
+    }
+  },
   "source": "https://github.com/joeconstanti/jstack",
-  "version": "0.5.0"
+  "upstream": {
+    "AgriciDaniel/claude-seo": "468ed5b0d9e3249394783710e54abb02837e326b",
+    "mattpocock/skills": "abeeaf95660ba9e8b7c753eb38f441ca707a8823"
+  },
+  "version": "0.6.0"
 }

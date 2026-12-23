@@ -10,7 +10,7 @@ Gemini CLI, OpenCode, and Pi. Other agents can read the shared skill at
 Read that skill before using Impeccable. Follow the active harness permissions.
 
 - Codex: `$impeccable live`. Other supported agents: `/impeccable live`.
-- Serve this checkout with `python3 -m http.server 8000 --bind 127.0.0.1`.
+- Serve this checkout with `python3 scripts/preview.py`.
   Use `http://localhost:8000/` as the app URL; the live helper uses a separate port.
 - The injection target is `index.html`, configured in `.impeccable/live/config.json`.
   Python does not serve Apache `.htaccess`, so the production CSP does not apply locally.

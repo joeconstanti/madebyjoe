@@ -13,16 +13,20 @@ Read `.agents/jstack/rules.md` first and apply it.
    documented server can use `python3 -m http.server --bind 127.0.0.1`; it
    does not run Apache redirects, headers or production CSP.
 2. **Reuse with care.** Check existing preview tabs and listeners. Reuse a
-   server only after you confirm that it serves this checkout. Do not stop
-   another project's server or assume that a busy default port is this app.
+   server only after you confirm that it runs this checkout's configured
+   command. Do not stop another project's server or assume that a busy
+   default port is this app.
 3. **Start if needed.** Use a free port and a harness-managed terminal or
-   session. Record the command, working directory, session and actual URL. If
+   session. For this project, pass `--port PORT` if the default port is busy.
+   Record the command, working directory, session and actual URL. If
    dependencies are missing, report what setup is needed instead of installing
    them blindly.
 4. **Open.** Use the harness's shared preview tool (in T3: `preview_status`,
-   then `preview_open`). Open the requested route and look at the rendered
-   page and console errors. A ready HTTP port is not a rendered preview. With no
-   preview pane, use an available browser or give the URL, and say so.
+   then `preview_open` with `open: true`). Open the requested route or the
+   homepage. Check the rendered page and console, and confirm the pane is
+   visible. If T3 reports it hidden, request it open again and check the state.
+   Leave the tab on the route you opened. With no preview pane, use an available
+   browser or give the URL, and say so.
 
 Report the URL, source or build mode, and whether the pane opened. Keep a
 requested preview running for the user.
