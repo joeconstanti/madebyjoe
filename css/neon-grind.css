@@ -26,7 +26,7 @@ h1 img { display: block; width: 100%; height: auto;  }
 }
 .intro { max-width: 37ch; font-size: clamp(1rem, 2vw, 1.35rem); line-height: 1.5; }
 .downloads { display: flex; flex-wrap: wrap; gap: .75rem; }
-.downloads a {
+.downloads a, .downloads button {
   display: flex;
   align-items: center;
   gap: .75rem;
@@ -37,8 +37,18 @@ h1 img { display: block; width: 100%; height: auto;  }
   text-decoration: none;
 }
 .downloads a:first-child, .downloads a:hover { background: var(--accent); color: #20111a; }
-.downloads small, .platforms { font-family: ui-monospace, monospace; }
-.platforms { color: #e6cedf; }
+.downloads small { font-family: ui-monospace, monospace; }
+.downloads button {
+  min-height: 3.65rem;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  text-align: left;
+  color: #c0b6c4;
+  border-color: #716679;
+  background: #211b26;
+  cursor: default;
+}
 .gameplay { padding: 2rem clamp(1.2rem, 6vw, 6rem) 4rem; }
 .gameplay h2 { font-size: clamp(1.8rem, 4vw, 3.5rem); margin: 0 0 1rem; }
 video { display: block; width: 100%; max-height: 75vh; background: #08070c; }
