@@ -138,7 +138,7 @@ def validate(root=ROOT):
     }
     directories = {'resources/', 'projects/samsung-space-selfie/',
                    'projects/audi-red-blue/', 'projects/portfolio-dither/'} | resource_routes
-    expected = {CANONICAL, CANONICAL + 'archive', CANONICAL + 'neon-grind',
+    expected = {CANONICAL, CANONICAL + 'archive', CANONICAL + 'neon-grind', CANONICAL + 'reel',
                 *(CANONICAL + route for route in directories)}
     if set(locations) != expected or len(locations) != len(expected):
         page.errors.append('Sitemap must list each canonical page and resource hub landing page once')
@@ -160,7 +160,6 @@ def validate(root=ROOT):
         elif url.fragment and unquote(url.fragment) not in archive.ids:
             archive.errors.append(f'Missing archive fragment: {reference}')
     page.errors.extend(archive.errors)
-    # The reel is linked from the homepage but is noindex, so it stays out of the sitemap.
     landing_pages = {route: root / route / 'index.html' for route in sorted(directories)}
     landing_pages['neon-grind'] = root / 'neon-grind.html'
     landing_pages['reel'] = root / 'reel.html'
