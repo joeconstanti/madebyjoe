@@ -90,7 +90,7 @@ The palette is mostly warm near-black and off-white, with one vivid orange accen
 
 ## Layout
 
-The main composition uses a 12-column grid with a responsive gutter of `clamp(16px, 1.8vw, 28px)` and column gap of `clamp(12px, 1.2vw, 20px)`. Large viewport project chapters can occupy the full viewport and stack; text and media share the grid. The hero fills at least the small viewport height. At narrower widths, columns and spacing adapt to preserve readable copy and prominent media. Section spacing is fluid and generous, with thin rules organizing lists and chapter metadata.
+The main composition uses a 12-column grid with a responsive gutter of `clamp(16px, 1.8vw, 28px)` and column gap of `clamp(12px, 1.2vw, 20px)`. Large viewport project chapters are full-width 16:9 tiles that stack; text and media share the grid. The hero fills at least the small viewport height. At narrower widths, columns and spacing adapt to preserve readable copy and prominent media. Section spacing is fluid and generous, with thin rules organizing lists and chapter metadata.
 
 ## Elevation & Depth
 
@@ -114,7 +114,7 @@ The system is predominantly square-edged and open, with thin rules instead of en
 
 ### Project chapters
 - **Character:** Large media-led showcases.
-- **Layout:** Text and tags sit beside a large video frame on wide screens; adapt at smaller sizes.
+- **Layout:** Text and tags sit beside a large video frame in a 16:9 tile from 1000px wide. Below that, the tile grows with its text and the video frame is 16:9.
 - **Actions:** Pill-shaped links use the current foreground/background colors and reveal the signal accent on hover.
 
 ### Buttons and tags
