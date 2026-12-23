@@ -198,3 +198,28 @@ body { padding-top: 3.25rem; }
 .downloads a:nth-child(2) svg { color: #79e99b; }
 .downloads a:nth-child(2):hover svg { color: #17613c; }
 .downloads small { display: block; margin-top: .15rem; }
+
+.game-details {
+  padding: clamp(2.5rem, 6vw, 6rem);
+  background: #19111e;
+}
+.game-details h2 {
+  margin: 0;
+  font-size: clamp(2.1rem, 5vw, 4.5rem);
+  line-height: 1.06;
+}
+.game-lead {
+  max-width: 58ch;
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  line-height: 1.55;
+}
+.game-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: clamp(1.25rem, 4vw, 3rem);
+  margin-top: 2rem;
+  border-top: 1px solid #57445f;
+  padding-top: 1.5rem;
+}
+.game-features h3 { margin: 0; color: var(--accent); }
+.game-features p { max-width: 42ch; line-height: 1.6; }
