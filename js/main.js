@@ -257,7 +257,7 @@
     // Hero drifts up and fades as you leave it.
     gsap.to('.hero__mark', { yPercent: -35, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
     if (window.heroGL) ScrollTrigger.create({ trigger: '.hero', start: 'top top', end: 'bottom top', onUpdate: (st) => (window.heroGL.scroll = st.progress) });
-    gsap.to('.hero__statement, .hero__meta', { opacity: 0, y: -60, ease: 'none', scrollTrigger: { trigger: '.hero', start: '20% top', end: '80% top', scrub: true } });
+    gsap.to('.hero__intro, .hero__meta', { opacity: 0, y: -60, ease: 'none', scrollTrigger: { trigger: '.hero', start: '20% top', end: '80% top', scrub: true } });
 
     // Footer mark rises.
     gsap.from('.ftr__mark', { yPercent: 40, ease: 'none', scrollTrigger: { trigger: '.ftr', start: 'top bottom', end: 'bottom bottom', scrub: true } });
