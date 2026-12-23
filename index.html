@@ -385,9 +385,9 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .ch__media video { position: absolute; inset: 0; }
 
 
-/* Sticky stack on large screens */
-@media (min-width: 1000px) and (min-height: 640px) {
-  .ch { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+/* 16:9 sticky stack on large screens. A tile taller than the viewport sticks once its bottom edge is visible. */
+@media (min-width: 1000px) {
+  .ch { position: sticky; top: min(0px, calc(100svh - 56.25vw)); aspect-ratio: 16 / 9; overflow: hidden; }
   .ch__inner { height: 100%; min-height: 0; }
   .ch__shade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 5; }
 }
@@ -466,7 +466,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   .ch__top > :nth-child(3) { grid-column: 7 / 13; }
   .ch__text, .ch__media { grid-column: 1 / -1; grid-row: auto; }
   .ch__text { order: 2; }
-  .ch__media { order: 3; aspect-ratio: 16 / 10; }
+  .ch__media { order: 3; aspect-ratio: 16 / 9; }
   .ch__stats { grid-template-columns: repeat(3, 1fr); }
   .brands__list { grid-template-columns: repeat(2, 1fr); }
   .about__intro, .about__body, .about__caps { grid-column: 1 / -1; }
@@ -1137,7 +1137,7 @@ void main(){
     if (started) return;
     started = true;
     await new Promise((resolve) => document.addEventListener('DOMContentLoaded', resolve, { once: true }));
-    for (const src of ['vendor/gsap.min.js', 'vendor/ScrollTrigger.min.js', 'vendor/SplitText.min.js', 'main.js?v=20261124-scroll']) {
+    for (const src of ['vendor/gsap.min.js', 'vendor/ScrollTrigger.min.js', 'vendor/SplitText.min.js', 'main.js?v=20261223-tiles']) {
       const loaded = await new Promise((resolve) => {
         const script = document.createElement('script');
         script.src = 'js/' + src;

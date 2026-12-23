@@ -92,7 +92,7 @@
     if (started) return;
     started = true;
     await new Promise((resolve) => document.addEventListener('DOMContentLoaded', resolve, { once: true }));
-    for (const src of ['vendor/gsap.min.js', 'vendor/ScrollTrigger.min.js', 'vendor/SplitText.min.js', 'main.js?v=20261124-scroll']) {
+    for (const src of ['vendor/gsap.min.js', 'vendor/ScrollTrigger.min.js', 'vendor/SplitText.min.js', 'main.js?v=20261223-tiles']) {
       const loaded = await new Promise((resolve) => {
         const script = document.createElement('script');
         script.src = 'js/' + src;

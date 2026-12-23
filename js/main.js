@@ -20,7 +20,7 @@
   // Chapters are sticky, so their live rect is wrong once stuck. Use their place in the flow.
   const chapters = $$('.ch');
   const chapWrap = $('.chapters');
-  const isStack = () => matchMedia('(min-width: 1000px) and (min-height: 640px)').matches;
+  const isStack = () => matchMedia('(min-width: 1000px)').matches;
   const chapTop = (i) => chapWrap.offsetTop + chapters.slice(0, i).reduce((s, c) => s + c.offsetHeight, 0);
   function targetY(el) {
     const i = chapters.indexOf(el);
@@ -188,10 +188,9 @@
   /* ---------- Scroll animations ---------- */
   let activeChapterVideos = [];
   function setActiveChapter(ch) {
-    const vids = ch ? $$('video', ch) : [];
-    activeChapterVideos.forEach((v) => !vids.includes(v) && pause(v));
+    const vids = $$('video', ch);
     vids.forEach(play);
-    activeChapterVideos = vids;
+    activeChapterVideos = [...new Set([...activeChapterVideos, ...vids])];
   }
 
   function leaveChapter(ch) {
@@ -204,11 +203,8 @@
   const chapterVideoObserver = new IntersectionObserver((entries) => {
     if (isStack() && !reduce) return;
     entries.forEach(({ target, isIntersecting }) => {
-      const videos = $$('video', target);
-      if (isIntersecting) {
-        videos.forEach(play);
-        activeChapterVideos = [...new Set([...activeChapterVideos, ...videos])];
-      } else leaveChapter(target);
+      if (isIntersecting) setActiveChapter(target);
+      else leaveChapter(target);
     });
   }, { rootMargin: '150px 0px' });
   chapters.forEach((chapter) => chapterVideoObserver.observe(chapter));
@@ -284,23 +280,26 @@
     }
 
     // Large screens: sticky stack. Each panel sinks back as the next one slides over it.
-    mm.add('(min-width: 1000px) and (min-height: 640px)', () => {
+    mm.add('(min-width: 1000px)', () => {
       chapters.forEach((ch, i) => {
         const inner = $('.ch__inner', ch);
         let shade = $('.ch__shade', ch);
         if (!shade) { shade = document.createElement('div'); shade.className = 'ch__shade'; ch.append(shade); }
+        // Tiles are 16:9, so they can be shorter or taller than the viewport.
         const H = () => ch.offsetHeight;
+        const enterAt = (part) => chapTop(i) - innerHeight + Math.min(H(), innerHeight) * part;
+        const pinAt = () => chapTop(i) + Math.max(0, H() - innerHeight);
         const tl = introTl(ch);
-        ScrollTrigger.create({ start: () => chapTop(i) - H() * 0.35, onEnter: () => tl.play(), invalidateOnRefresh: true });
+        ScrollTrigger.create({ start: () => enterAt(0.65), onEnter: () => tl.play(), invalidateOnRefresh: true });
 
         // Sticky desktop panels need their flow positions to determine ownership.
         ScrollTrigger.create({
-          start: () => chapTop(i) - H() * 0.9, end: () => chapTop(i) + H() * 0.9, invalidateOnRefresh: true,
+          start: () => enterAt(0.1), end: () => chapTop(i) + H() * 0.9, invalidateOnRefresh: true,
           onToggle: (s) => (s.isActive ? setActiveChapter(ch) : leaveChapter(ch)),
         });
 
         if (i < chapters.length - 1) {
-          gsap.timeline({ scrollTrigger: { start: () => chapTop(i), end: () => chapTop(i) + H(), scrub: true, invalidateOnRefresh: true } })
+          gsap.timeline({ scrollTrigger: { start: pinAt, end: () => chapTop(i) + H(), scrub: true, invalidateOnRefresh: true } })
             .to(inner, { scale: 0.9, yPercent: -4, ease: 'none' }, 0)
             .to(shade, { opacity: 0.65, ease: 'none' }, 0);
         }
@@ -309,7 +308,7 @@
     });
 
     // Small screens: normal flow.
-    mm.add('(max-width: 999px), (max-height: 639px)', () => {
+    mm.add('(max-width: 999px)', () => {
       chapters.forEach((ch) => {
         const tl = introTl(ch);
         ScrollTrigger.create({ trigger: $('.ch__text', ch), start: 'top 85%', once: true, onEnter: () => tl.play() });
