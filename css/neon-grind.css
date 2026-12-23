@@ -3,13 +3,16 @@
   font-family: var(--sans);
   color: #fff6fb;
   background: #100d16;
-  --accent: #ffc576;
+  --accent: #fff131;
+  --logo-ice: #a3f1ff;
+  --logo-cyan: #36e7ff;
+  --logo-pink: #ff3d89;
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
 a { color: inherit; }
 a:focus-visible, video:focus-visible {
-  outline: 3px solid #ffe1a9;
+  outline: 3px solid var(--logo-ice);
   outline-offset: 5px;
 }
 h1 { margin: 0; }
@@ -37,7 +40,60 @@ h1 img { display: block; width: 100%; height: auto;  }
   font-weight: 750;
   text-decoration: none;
 }
-.downloads a:first-child, .downloads a:hover { background: var(--accent); color: #20111a; }
+.downloads a {
+  --button-face: linear-gradient(155deg, #fff991 2%, #fff131 46%, #ffbb20 100%);
+  --button-cut: polygon(9px 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%, 0 9px);
+  position: relative;
+  isolation: isolate;
+  border-color: transparent;
+  background: transparent;
+  color: #170d1c;
+  font-weight: 850;
+}
+.downloads a:nth-child(2) {
+  --button-face: linear-gradient(155deg, #fff 4%, #ecfbff 48%, #8ae5ff 100%);
+}
+.downloads a::before, .downloads a::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+}
+.downloads a::before {
+  z-index: -2;
+  clip-path: var(--button-cut);
+  background:
+    linear-gradient(135deg, var(--logo-cyan) 0 47%, #170d1c 47% 53%, var(--logo-pink) 53%);
+}
+.downloads a::after {
+  z-index: -1;
+  inset: 2px 3px 3px 2px;
+  border: 2px solid transparent;
+  clip-path: var(--button-cut);
+  background:
+    repeating-linear-gradient(127deg, transparent 0 4px, #170d1c24 4px 6px, transparent 6px 10px) right bottom / 19px 13px no-repeat padding-box,
+    var(--button-face) padding-box,
+    linear-gradient(#170d1c, #170d1c) border-box;
+}
+.downloads a:is(:hover, :focus-visible)::before {
+  background: linear-gradient(135deg, var(--logo-pink) 0 47%, #170d1c 47% 53%, var(--logo-cyan) 53%);
+}
+.downloads a:is(:hover, :focus-visible)::after {
+  animation: download-glitch .32s steps(1, end) 1;
+}
+@keyframes download-glitch {
+  14%, 60% {
+    transform: translateX(3px);
+    clip-path: polygon(9px 0, 100% 0, 100% 24%, 94% 24%, 94% 34%, 100% 34%, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%, 0 9px);
+  }
+  35%, 75% {
+    transform: translateX(-2px);
+    clip-path: polygon(9px 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%, 0 64%, 5% 64%, 5% 54%, 0 54%, 0 9px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .downloads a:is(:hover, :focus-visible)::after { animation: none; }
+}
 .downloads button {
   min-height: 3.65rem;
   font-family: inherit;
@@ -207,8 +263,6 @@ body { padding-top: 3.25rem; }
 }
 
 .downloads svg { flex: 0 0 20px; width: 20px; height: 20px; }
-.downloads a:nth-child(2) svg { color: #79e99b; }
-.downloads a:nth-child(2):hover svg { color: #17613c; }
 .downloads small { display: block; margin-top: .15rem; }
 
 .game-details {
@@ -235,6 +289,8 @@ body { padding-top: 3.25rem; }
   padding-top: 1.5rem;
 }
 .game-features h3 { margin: 0; color: var(--accent); }
+.game-features > :nth-child(2) h3 { color: var(--logo-ice); }
+.game-features > :nth-child(3) h3 { color: var(--logo-pink); }
 .game-features p { max-width: 42ch; line-height: 1.6; }
 
 @media (max-width: 539px) {
