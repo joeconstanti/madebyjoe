@@ -136,7 +136,7 @@ def validate(root=ROOT):
     }
     directories = {'resources/', 'projects/samsung-space-selfie/',
                    'projects/audi-red-blue/', 'projects/portfolio-dither/'} | resource_routes
-    expected = {CANONICAL, CANONICAL + 'archive',
+    expected = {CANONICAL, CANONICAL + 'archive', CANONICAL + 'neon-grind',
                 *(CANONICAL + route for route in directories)}
     if set(locations) != expected or len(locations) != len(expected):
         page.errors.append('Sitemap must list each canonical page and resource hub landing page once')
@@ -151,7 +151,8 @@ def validate(root=ROOT):
         if url.scheme or url.netloc:
             continue
         if url.path:
-            target = sources['archive.html'] if url.path == '/archive' else root / unquote(url.path).lstrip('/')
+            aliases = {'/archive': sources['archive.html'], '/neon-grind': root / 'neon-grind.html'}
+            target = aliases.get(url.path, root / unquote(url.path).lstrip('/'))
             check_local_path(root, target, archive.errors,
                              f'Missing local asset: {reference}', require_file=resource)
         elif url.fragment and unquote(url.fragment) not in archive.ids:
@@ -159,6 +160,7 @@ def validate(root=ROOT):
     page.errors.extend(archive.errors)
     # The temporary reel is shared by direct link and stays out of the sitemap.
     landing_pages = {route: root / route / 'index.html' for route in sorted(directories)}
+    landing_pages['neon-grind'] = root / 'neon-grind.html'
     landing_pages['reel'] = root / 'reel.html'
     for route, source in landing_pages.items():
         target = check_local_path(root, source, page.errors, f'Missing landing page: /{route}')

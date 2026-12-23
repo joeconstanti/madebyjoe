@@ -162,6 +162,10 @@ ErrorDocument 404 /404.html
     RewriteRule ^archive(?:\.html|/)$ /archive [R=301,L]
     RewriteRule ^archive$ archive.html [END]
 
+    RewriteCond %{THE_REQUEST} \s/+neon-grind(?:\.html|/)[?\s]
+    RewriteRule ^neon-grind(?:\.html|/)$ /neon-grind [R=301,L]
+    RewriteRule ^neon-grind$ neon-grind.html [END]
+
     RewriteCond %{THE_REQUEST} \s/+reel(?:\.html|/)[?\s]
     RewriteRule ^reel(?:\.html|/)$ /reel [R=301,L]
     RewriteRule ^reel$ reel.html [END]
