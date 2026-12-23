@@ -13,11 +13,13 @@ Requires Python 3.9+ and Node.js 22. No package install or frontend framework is
 needed for normal editing.
 
 ```sh
-python3 -m http.server 8000 --bind 127.0.0.1
+python3 scripts/preview.py
 ```
 
-Open `http://localhost:8000/`. Python does not apply Apache `.htaccess`, so it does
-not prove production headers, redirects or access restrictions.
+Open `http://localhost:8000/`. Use `--port PORT` if port 8000 is busy. The preview
+serves this checkout and maps public routes such as `/archive` to their HTML files.
+It does not apply Apache `.htaccess`, so it does not prove production headers,
+redirects or access restrictions.
 
 Edit `css/main.css`, `js/hero-gl.js` and `js/enhance.js` as source files, then run:
 
@@ -35,7 +37,7 @@ then sync again. Keep original fonts as subset sources.
 
 ## Showreel
 
-The link-only page is at `/reel` on Apache and `/reel.html` on the Python server.
+The link-only page is at `/reel`.
 Keep edit files in the ignored `media/reel/` folder. Only the playback copy belongs
 in `media/showreel/`. Update the poster and share image together when replacing it.
 
@@ -43,7 +45,7 @@ in `media/showreel/`. Update the poster and share image together when replacing 
 
 `archive.html` contains the public work index. Entries include a stable fragment ID,
 a work type, a source, and a link to the original page. The public route is
-`/archive` on Apache. For the Python development server, open `/archive.html`.
+`/archive`.
 
 The archive covers projects, apps, case studies, and creative work from From the
 Root Studio, joe.graphics, Synthetic Labs, and Automate Digital, plus the
