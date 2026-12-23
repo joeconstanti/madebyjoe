@@ -249,11 +249,14 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .hero__meta p { font-size: 14px; line-height: 1.35; }
 .hero__meta .m1 { grid-column: 1 / 4; }
 .hero__meta .m3 { grid-column: 11 / 13; text-align: right; }
+.hero__intro { align-self: center; padding: 6vh var(--pad) 4vh; }
 .hero__statement {
-  align-self: center; padding: 6vh var(--pad) 4vh;
   font: 400 clamp(44px, 7vw, 128px)/.95 var(--sans); letter-spacing: -.055em;
 }
 .hero__statement em { color: var(--signal); }
+.hero__cta { --fg: var(--paper); --bg: var(--ink); --ac: var(--signal); margin-top: clamp(24px, 3.5vh, 40px); }
+.hero__cta:hover { color: var(--bg); }
+.btn.hero__cta:hover i { transform: translateX(3px); }
 
 .hero__mark {
   display: flex; align-items: center; white-space: nowrap; padding: 0 var(--pad);
@@ -582,7 +585,10 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
         <p class="m3"><span class="lbl">(Based)</span>London, UK.<br>Working worldwide.</p>
       </div>
 
-      <h1 class="hero__statement" data-split>Making things that<br><em>move and run.</em></h1>
+      <div class="hero__intro">
+        <h1 class="hero__statement" data-split>Making things that<br><em>move and run.</em></h1>
+        <a class="btn hero__cta" href="/archive"><span>View all work</span><i>→</i></a>
+      </div>
 
       <div class="hero__mark js-fit" aria-hidden="true">
         <span class="mk">made</span><span class="mk">by</span><span class="hero__pill js-pill">
