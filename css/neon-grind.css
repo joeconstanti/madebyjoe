@@ -133,6 +133,7 @@ video { display: block; width: 100%; max-height: 75vh; background: #08070c; }
 }
 body { padding-top: 3.25rem; }
 .hdr a, .ftr a { text-decoration: none; }
+.ftr.neon-footer { background: #000; color: var(--accent); }
 .hero-copy { position: relative; isolation: isolate; overflow: hidden; }
 .city-motion, .rider-media, .rider-media > * {
   position: absolute;
