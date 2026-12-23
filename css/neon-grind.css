@@ -233,3 +233,21 @@ body { padding-top: 3.25rem; }
 }
 .game-features h3 { margin: 0; color: var(--accent); }
 .game-features p { max-width: 42ch; line-height: 1.6; }
+
+@media (max-width: 539px) {
+  .downloads {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .55rem;
+  }
+  .downloads a { grid-column: 1 / -1; min-height: 3.6rem; }
+  .downloads button {
+    flex-direction: column;
+    justify-content: center;
+    gap: .4rem;
+    min-width: 0;
+    padding: .65rem .2rem;
+    text-align: center;
+  }
+  .downloads button small { font-size: .73rem; }
+}
