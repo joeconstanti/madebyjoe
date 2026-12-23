@@ -194,7 +194,7 @@ body { padding-top: 3.25rem; }
   .rider-media video.active, .rider-title h3.enter { animation: none; }
 }
 
-.downloads svg { flex: 0 0 1.45rem; width: 1.45rem; height: 1.45rem; }
+.downloads svg { flex: 0 0 20px; width: 20px; height: 20px; }
 .downloads a:nth-child(2) svg { color: #79e99b; }
 .downloads a:nth-child(2):hover svg { color: #17613c; }
 .downloads small { display: block; margin-top: .15rem; }
