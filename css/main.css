@@ -96,9 +96,14 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   font: 400 clamp(44px, 7vw, 128px)/.95 var(--sans); letter-spacing: -.055em;
 }
 .hero__statement em { color: var(--signal); }
-.hero__cta { --fg: var(--paper); --bg: var(--ink); --ac: var(--signal); margin-top: clamp(24px, 3.5vh, 40px); }
+.hero__ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: clamp(24px, 3.5vh, 40px); }
+.hero__cta { --fg: var(--paper); --bg: var(--ink); --ac: var(--signal); }
 .hero__cta:hover { color: var(--bg); }
 .btn.hero__cta:hover i { transform: translateX(3px); }
+.btn.hero__cta--line { background: none; color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); }
+.btn.hero__cta--line i { background: none; }
+.btn.hero__cta--line:hover { color: var(--bg); box-shadow: none; }
+.btn.hero__cta--line:hover i { background: var(--bg); }
 
 .hero__mark {
   display: flex; align-items: center; white-space: nowrap; padding: 0 var(--pad);
@@ -318,6 +323,9 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   .about__portrait { width: min(35.2vw, 134px); }
   .about__caps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero__pill-label { display: none; }
+}
+@media (max-width: 360px) {
+  .btn.hero__cta { gap: 8px; padding: 14px 12px 14px 16px; }
 }
 
 /* ---------- Reduced motion ---------- */

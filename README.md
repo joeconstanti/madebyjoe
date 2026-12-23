@@ -37,7 +37,7 @@ then sync again. Keep original fonts as subset sources.
 
 ## Showreel
 
-The link-only page is at `/reel`.
+The page is at `/reel`, linked from the homepage hero.
 Keep edit files in the ignored `media/reel/` folder. Only the playback copy belongs
 in `media/showreel/`. Update the poster and share image together when replacing it.
 
