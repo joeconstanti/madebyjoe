@@ -4,6 +4,7 @@
   color: #fff6fb;
   background: #100d16;
   --accent: #fff131;
+  --logo-gold: #ffbb20;
   --logo-ice: #a3f1ff;
   --logo-cyan: #36e7ff;
   --logo-pink: #ff3d89;
@@ -41,7 +42,7 @@ h1 img { display: block; width: 100%; height: auto;  }
   text-decoration: none;
 }
 .downloads a {
-  --button-face: linear-gradient(155deg, #fff991 2%, #fff131 46%, #ffbb20 100%);
+  --button-face: linear-gradient(155deg, #fff991 2%, #fff131 46%, var(--logo-gold) 100%);
   --button-cut: polygon(9px 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%, 0 9px);
   position: relative;
   isolation: isolate;
@@ -133,7 +134,7 @@ video { display: block; width: 100%; max-height: 75vh; background: #08070c; }
 }
 body { padding-top: 3.25rem; }
 .hdr a, .ftr a { text-decoration: none; }
-.ftr.neon-footer { background: #000; color: var(--accent); }
+.ftr.neon-footer { background: #100d16; color: var(--logo-gold); }
 .hero-copy { position: relative; isolation: isolate; overflow: hidden; }
 .city-motion, .rider-media, .rider-media > * {
   position: absolute;
