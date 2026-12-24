@@ -2,8 +2,7 @@
 .neon-poster { overflow: hidden; background: #0d1018; }
 .neon-poster > img, .neon-poster picture img { display: block; width: 100%; height: auto; }
 .neon-poster-tile.entry-art > img {
-  aspect-ratio: 8 / 5;
-  object-fit: contain;
+  aspect-ratio: 16 / 9;
   transform: none;
 }
 .neon-poster > .poster-video {
@@ -18,20 +17,6 @@
   background: transparent;
 }
 .neon-poster > .poster-video.has-frame { opacity: 1; }
-.poster-toggle {
-  position: absolute;
-  z-index: 2;
-  right: .6rem;
-  bottom: .6rem;
-  min-width: 44px;
-  min-height: 44px;
-  border: 1px solid #ffffff9e;
-  border-radius: 50%;
-  background: #0d1018eb;
-  color: #fff;
-  font: 700 .875rem system-ui, sans-serif;
-  cursor: pointer;
-}
-.poster-toggle:focus-visible { outline: 2px solid #ffc576; outline-offset: 3px; }
-.poster-toggle[hidden], .compact #neon-grind .poster-toggle { display: none; }
-#neon-grind .poster-toggle { top: .4rem; bottom: auto; }
+/* Fill the tile from the left so the logo stays whole; only the right side is cropped. */
+.neon-poster-tile.entry-art > img,
+.neon-poster-tile > .poster-video { object-fit: cover; object-position: 3% 50%; }
